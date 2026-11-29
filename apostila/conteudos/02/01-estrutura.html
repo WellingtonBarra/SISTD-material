@@ -1,0 +1,582 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>2.1. Estrutura fundamental | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+
+    <style>
+        .estrutura-preview {
+            display: grid;
+            grid-template-columns: 24% minmax(0, 1fr);
+            grid-template-rows: 52px minmax(0, 1fr);
+            min-height: 360px;
+            border: var(--borda);
+            border-radius: 7px;
+            overflow: hidden;
+            background: var(--creme);
+        }
+
+        .estrutura-menu {
+            grid-row: 1 / 3;
+            background: var(--vermelho);
+            color: var(--creme);
+            padding: 18px 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+            min-width: 0;
+        }
+
+        .estrutura-menu img {
+            width: 100%;
+            max-width: 180px;
+        }
+
+        .estrutura-links {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .estrutura-link {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px;
+            border-radius: 7px;
+            font-size: 12px;
+        }
+
+        .estrutura-link .material-symbols-rounded {
+            font-size: 18px;
+        }
+
+        .estrutura-link.ativo {
+            color: var(--amarelo);
+            background: rgba(250, 240, 225, .12);
+            font-weight: 500;
+        }
+
+        .estrutura-header {
+            grid-column: 2;
+            background: var(--superficie);
+            border-bottom: var(--borda);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 12px 18px;
+            font-size: 12px;
+        }
+
+        .estrutura-conteudo {
+            grid-column: 2;
+            padding: 22px;
+            min-width: 0;
+            background: var(--creme);
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .estrutura-conteudo h3 {
+            color: var(--vermelho);
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        .estrutura-indicadores {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .estrutura-regiao {
+            position: relative;
+        }
+
+        .estrutura-preview[data-destaque="menu"] .estrutura-menu,
+        .estrutura-preview[data-destaque="cabecalho"] .estrutura-header,
+        .estrutura-preview[data-destaque="conteudo"] .estrutura-conteudo {
+            outline: 3px solid var(--amarelo);
+            outline-offset: -3px;
+        }
+
+        .estrutura-preview[data-destaque="menu"] .estrutura-header,
+        .estrutura-preview[data-destaque="menu"] .estrutura-conteudo,
+        .estrutura-preview[data-destaque="cabecalho"] .estrutura-menu,
+        .estrutura-preview[data-destaque="cabecalho"] .estrutura-conteudo,
+        .estrutura-preview[data-destaque="conteudo"] .estrutura-menu,
+        .estrutura-preview[data-destaque="conteudo"] .estrutura-header {
+            opacity: .35;
+        }
+
+        .controle-regiao[aria-pressed="true"] {
+            background: var(--vermelho);
+            color: var(--creme);
+        }
+
+        @media (max-width: 600px) {
+            .estrutura-preview {
+                grid-template-columns: 95px minmax(0, 1fr);
+            }
+
+            .estrutura-menu {
+                padding: 12px 8px;
+            }
+
+            .estrutura-link {
+                padding: 8px 4px;
+                font-size: 9px;
+                gap: 4px;
+            }
+
+            .estrutura-link .material-symbols-rounded {
+                font-size: 15px;
+            }
+
+            .estrutura-conteudo {
+                padding: 12px;
+            }
+
+            .estrutura-header {
+                padding: 8px;
+                font-size: 10px;
+            }
+
+            .estrutura-indicadores {
+                grid-template-columns: 1fr;
+            }
+
+            .estrutura-conteudo h3 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body data-modulo="02" data-subtema="01-estrutura.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-02.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-02.html">Layout</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Estrutura fundamental</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 02 · Seção 2.1</span>
+            <h1>Estrutura fundamental</h1>
+            <p>
+                Organização das regiões permanentes da interface
+                e estabelecimento de uma estrutura compartilhada.
+            </p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Uma estrutura, diferentes funcionalidades</h2>
+
+                <p>
+                    O SISTID é constituído por módulos que possuem
+                    diferentes objetivos, funcionalidades e necessidades
+                    de apresentação de informações.
+                </p>
+
+                <p>
+                    Apesar dessas diferenças, todos deverão compartilhar
+                    uma estrutura fundamental de interface, permitindo
+                    que o usuário reconheça a organização do sistema
+                    independentemente da funcionalidade acessada.
+                </p>
+
+                <p>
+                    A estrutura será organizada em três regiões:
+                    menu lateral, cabeçalho e área de conteúdo.
+                    Cada uma possui uma finalidade específica e
+                    deverá permanecer visualmente identificável.
+                </p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Conheça as três regiões</h2>
+
+                <p>
+                    Utilize os controles para destacar cada região
+                    e compreender sua finalidade dentro do sistema.
+                </p>
+
+                <div class="demonstracao">
+
+                    <div class="estrutura-preview" id="estrutura-preview" data-destaque="todos">
+
+                        <aside class="estrutura-menu estrutura-regiao">
+
+                            <img src="../../../assets/logoregular.png" alt="Logotipo oficial do SISTID">
+
+                            <div class="demo-perfil">
+                                <div class="demo-avatar" style="width:32px;height:32px;font-size:11px">MS</div>
+                                <div class="demo-perfil-texto">
+                                    <span style="font-size:11px;font-weight:500">Maria Silva</span>
+                                    <span style="font-size:9px">Facilitadora</span>
+                                </div>
+                            </div>
+
+                            <div class="estrutura-links">
+
+                                <div class="estrutura-link ativo">
+                                    <span class="material-symbols-rounded">dashboard</span>
+                                    Visão geral
+                                </div>
+
+                                <div class="estrutura-link">
+                                    <span class="material-symbols-rounded">school</span>
+                                    Formação
+                                </div>
+
+                                <div class="estrutura-link">
+                                    <span class="material-symbols-rounded">folder</span>
+                                    Materiais
+                                </div>
+
+                                <div class="estrutura-link">
+                                    <span class="material-symbols-rounded">monitoring</span>
+                                    Indicadores
+                                </div>
+
+                            </div>
+
+                        </aside>
+
+                        <header class="estrutura-header estrutura-regiao">
+
+                            <span>Visão geral</span>
+
+                            <div class="linha" style="flex-wrap:nowrap">
+                                <span class="material-symbols-rounded texto-vermelho" style="font-size:20px">notifications</span>
+                                <span class="demo-avatar" style="width:28px;height:28px;font-size:10px">MS</span>
+                                <span class="material-symbols-rounded" style="font-size:20px">more_vert</span>
+                            </div>
+
+                        </header>
+
+                        <div class="estrutura-conteudo estrutura-regiao">
+
+                            <h3>Visão geral</h3>
+
+                            <p style="font-size:12px">
+                                Acompanhe as informações do módulo.
+                            </p>
+
+                            <div class="estrutura-indicadores">
+
+                                <div class="indicador-exemplo">
+                                    <span class="indicador-label">Participantes</span>
+                                    <div class="indicador-valor" style="font-size:30px">128</div>
+                                </div>
+
+                                <div class="indicador-exemplo">
+                                    <span class="indicador-label">Atividades</span>
+                                    <div class="indicador-valor" style="font-size:30px">46</div>
+                                </div>
+
+                            </div>
+
+                            <div class="caixa coluna">
+                                <h4>Atividades recentes</h4>
+                                <small>Acompanhamento dos registros do módulo.</small>
+                                <hr style="margin:0">
+                                <small>Formação territorial</small>
+                                <hr style="margin:0">
+                                <small>Reunião comunitária</small>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="demonstracao-controles">
+
+                        <button type="button" class="botao botao-secundario controle-regiao" data-regiao="todos" aria-pressed="true">
+                            Visão completa
+                        </button>
+
+                        <button type="button" class="botao botao-secundario controle-regiao" data-regiao="menu" aria-pressed="false">
+                            Menu lateral
+                        </button>
+
+                        <button type="button" class="botao botao-secundario controle-regiao" data-regiao="cabecalho" aria-pressed="false">
+                            Cabeçalho
+                        </button>
+
+                        <button type="button" class="botao botao-secundario controle-regiao" data-regiao="conteudo" aria-pressed="false">
+                            Área de conteúdo
+                        </button>
+
+                    </div>
+
+                    <div class="caixa coluna" aria-live="polite">
+                        <h3 id="titulo-regiao">Estrutura completa</h3>
+                        <p id="descricao-regiao">
+                            As três regiões trabalham em conjunto,
+                            mantendo suas respectivas finalidades
+                            e características visuais.
+                        </p>
+                    </div>
+
+                    <small>
+                        Representação didática em escala reduzida.
+                        Os realces amarelos são utilizados exclusivamente
+                        para identificar as regiões nesta demonstração.
+                    </small>
+
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Finalidade de cada região</h2>
+
+                <div class="caixa coluna">
+
+                    <div class="linha">
+                        <span class="material-symbols-rounded texto-vermelho">left_panel_open</span>
+                        <h3>Menu lateral</h3>
+                    </div>
+
+                    <p>
+                        Região responsável pela identificação institucional,
+                        apresentação do perfil do usuário e navegação
+                        entre as funcionalidades disponíveis.
+                    </p>
+
+                    <p>
+                        Em computadores, deverá permanecer visível
+                        durante a utilização do sistema.
+                    </p>
+
+                </div>
+
+                <div class="caixa coluna">
+
+                    <div class="linha">
+                        <span class="material-symbols-rounded texto-vermelho">top_panel_open</span>
+                        <h3>Cabeçalho</h3>
+                    </div>
+
+                    <p>
+                        Região destinada à identificação da localização
+                        atual do usuário, ao acesso às notificações
+                        e aos controles relacionados ao perfil.
+                    </p>
+
+                    <p>
+                        Deverá permanecer visível independentemente
+                        da movimentação vertical da área de conteúdo.
+                    </p>
+
+                </div>
+
+                <div class="caixa coluna">
+
+                    <div class="linha">
+                        <span class="material-symbols-rounded texto-vermelho">dashboard</span>
+                        <h3>Área de conteúdo</h3>
+                    </div>
+
+                    <p>
+                        Região destinada à apresentação das informações,
+                        indicadores, registros, formulários e demais
+                        funcionalidades específicas de cada página.
+                    </p>
+
+                    <p>
+                        Constitui o principal espaço de liberdade
+                        criativa dos desenvolvedores, respeitando
+                        as diretrizes de padronização visual.
+                    </p>
+
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Relação entre as regiões</h2>
+
+                <p>
+                    As três regiões deverão ocupar posições adjacentes,
+                    formando uma estrutura contínua. Não deverão existir
+                    espaços externos desnecessários entre elas.
+                </p>
+
+                <div class="comparacao">
+
+                    <div class="comparacao-item correto">
+
+                        <div class="comparacao-exemplo">
+
+                            <svg viewBox="0 0 320 200" role="img" aria-label="Layout integrado sem espaços entre as regiões">
+                                <rect width="320" height="200" fill="#FAF0E1"/>
+                                <rect width="76" height="200" fill="#A0191E"/>
+                                <rect x="76" width="244" height="30" fill="#FDF8F2"/>
+                                <rect x="92" y="48" width="212" height="60" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                                <rect x="92" y="120" width="100" height="64" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                                <rect x="204" y="120" width="100" height="64" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                            </svg>
+
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">check_circle</span>
+                            Adequado
+                        </div>
+
+                        <p>
+                            Regiões integradas, com limites internos
+                            destinados aos componentes.
+                        </p>
+
+                    </div>
+
+                    <div class="comparacao-item incorreto">
+
+                        <div class="comparacao-exemplo">
+
+                            <svg viewBox="0 0 320 200" role="img" aria-label="Layout fragmentado com espaços externos">
+                                <rect width="320" height="200" fill="#EADFD1"/>
+                                <rect x="8" y="8" width="68" height="184" rx="7" fill="#A0191E"/>
+                                <rect x="88" y="8" width="224" height="30" rx="7" fill="#FDF8F2"/>
+                                <rect x="88" y="50" width="224" height="142" rx="7" fill="#FAF0E1"/>
+                                <rect x="100" y="62" width="200" height="50" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                                <rect x="100" y="124" width="94" height="56" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                                <rect x="206" y="124" width="94" height="56" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                            </svg>
+
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">cancel</span>
+                            Inadequado
+                        </div>
+
+                        <p>
+                            Separação externa que fragmenta
+                            a estrutura fundamental da interface.
+                        </p>
+
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Continuidade estrutural</h2>
+
+                <p>
+                    A mudança de página ou funcionalidade não deverá
+                    modificar desnecessariamente a posição do menu
+                    lateral ou do cabeçalho.
+                </p>
+
+                <p>
+                    A área de conteúdo será atualizada conforme a
+                    navegação, preservando a organização das demais
+                    regiões e as referências espaciais do usuário.
+                </p>
+
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">info</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>Estrutura compartilhada</h3>
+                        <p>
+                            Cada módulo poderá apresentar informações
+                            diferentes, mas todos deverão ser
+                            reconhecidos como partes do mesmo sistema.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+    <script>
+        const preview = document.getElementById("estrutura-preview");
+
+        const regioes = {
+            todos: {
+                titulo: "Estrutura completa",
+                descricao: "As três regiões trabalham em conjunto, mantendo suas respectivas finalidades e características visuais."
+            },
+            menu: {
+                titulo: "Menu lateral",
+                descricao: "Responsável pela identidade institucional, identificação do usuário e navegação principal."
+            },
+            cabecalho: {
+                titulo: "Cabeçalho",
+                descricao: "Apresenta a localização atual, as notificações e os controles relacionados ao perfil."
+            },
+            conteudo: {
+                titulo: "Área de conteúdo",
+                descricao: "Apresenta as informações e funcionalidades específicas de cada página, permitindo liberdade de composição."
+            }
+        };
+
+        const controles = document.querySelectorAll(".controle-regiao");
+
+        controles.forEach(botao => {
+            botao.addEventListener("click", () => {
+                const regiao = botao.dataset.regiao;
+
+                preview.dataset.destaque = regiao;
+
+                controles.forEach(item => {
+                    item.setAttribute(
+                        "aria-pressed",
+                        String(item === botao)
+                    );
+                });
+
+                document.getElementById("titulo-regiao")
+                    .textContent = regioes[regiao].titulo;
+
+                document.getElementById("descricao-regiao")
+                    .textContent = regioes[regiao].descricao;
+            });
+        });
+    </script>
+
+</body>
+</html>

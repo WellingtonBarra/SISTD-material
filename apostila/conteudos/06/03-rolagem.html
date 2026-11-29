@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>6.3. Rolagem e limites | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/componentes-visuais.css">
+    <link rel="stylesheet" href="../../css/area-conteudo.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+    <script src="../../js/area-conteudo.js" defer></script>
+</head>
+
+<body data-modulo="06" data-subtema="03-rolagem.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-06.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-06.html">Área de conteúdo</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Rolagem e limites</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 06 · Seção 6.3</span>
+            <h1>Rolagem e limites</h1>
+            <p>Movimentação independente do conteúdo, preservação das margens e encerramento das páginas.</p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Uma região de rolagem independente</h2>
+
+                <p>Conforme estabelecido no Módulo 02, a área de conteúdo deverá permitir movimentação vertical independentemente do menu lateral e do cabeçalho.</p>
+
+                <p>O cabeçalho deverá permanecer visível, enquanto os componentes da área de conteúdo poderão se deslocar verticalmente conforme a quantidade de informações apresentadas.</p>
+
+                <p>Essa organização mantém disponíveis as referências de navegação e os controles gerais durante a consulta de conteúdos extensos.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Limites estruturais</h2>
+
+                <div class="ac-laboratorio">
+                    <svg viewBox="0 0 600 350" role="img" aria-label="Regiões permanentes e área de conteúdo com rolagem independente">
+                        <rect width="600" height="350" fill="#FAF0E1" stroke="#DFD4C5"/>
+                        <rect width="130" height="350" fill="#A0191E"/>
+
+                        <text x="16" y="35" font-size="22" font-weight="500" fill="#FAF0E1">SISTID</text>
+
+                        <rect x="12" y="65" width="106" height="26" rx="7" fill="#FAF0E1" opacity=".12"/>
+                        <text x="21" y="82" font-size="12" fill="#FAAA28">Visão geral</text>
+                        <text x="21" y="114" font-size="12" fill="#FAF0E1">Formação</text>
+                        <text x="21" y="145" font-size="12" fill="#FAF0E1">Participantes</text>
+                        <text x="21" y="176" font-size="12" fill="#FAF0E1">Materiais</text>
+
+                        <rect x="130" width="470" height="48" fill="#FDF8F2" stroke="#DFD4C5"/>
+                        <text x="149" y="29" font-size="13" fill="#1E1E1E">Cabeçalho permanente</text>
+
+                        <rect x="151" y="65" width="418" height="265" fill="none" stroke="#A0191E" stroke-dasharray="5 4"/>
+
+                        <text x="169" y="96" font-size="24" font-weight="600" fill="#A0191E">Área de conteúdo</text>
+
+                        <rect x="169" y="115" width="382" height="85" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                        <rect x="169" y="215" width="382" height="85" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+
+                        <rect x="588" y="48" width="8" height="302" fill="#FAF0E1"/>
+                        <rect x="588" y="80" width="8" height="104" rx="4" fill="#C7B8A7"/>
+
+                        <path d="M575 132 V268 M569 140 L575 132 L581 140 M569 260 L575 268 L581 260" fill="none" stroke="#A0191E" stroke-width="1.5"/>
+                    </svg>
+                </div>
+
+                <p>A rolagem deverá ocorrer dentro dos limites da região destinada ao conteúdo. A movimentação dos componentes não deverá alterar a posição das regiões permanentes da interface.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Barra de rolagem e preservação do espaço</h2>
+
+                <p>A barra de rolagem deverá permanecer discreta e localizada na extremidade direita da área de conteúdo.</p>
+
+                <p>Os componentes não deverão ocupar a região destinada à barra, evitando sobreposição ou alterações inesperadas de largura quando a quantidade de conteúdo variar.</p>
+
+                <div class="comparacao">
+                    <div class="comparacao-item correto">
+                        <svg viewBox="0 0 300 190" role="img" aria-label="Barra de rolagem separada dos componentes">
+                            <rect width="300" height="190" fill="#FAF0E1"/>
+                            <rect x="16" y="16" width="260" height="72" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                            <rect x="16" y="102" width="260" height="72" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                            <rect x="292" y="10" width="8" height="76" rx="4" fill="#C7B8A7"/>
+                            <text x="30" y="46" font-size="13" fill="#1E1E1E">Caixa de informação</text>
+                            <text x="30" y="132" font-size="13" fill="#1E1E1E">Caixa de informação</text>
+                        </svg>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">check_circle</span>
+                            Adequado
+                        </div>
+
+                        <p>A margem direita preserva a distância entre os componentes e a barra.</p>
+                    </div>
+
+                    <div class="comparacao-item incorreto">
+                        <svg viewBox="0 0 300 190" role="img" aria-label="Barra de rolagem sobreposta aos componentes">
+                            <rect width="300" height="190" fill="#FAF0E1"/>
+                            <rect x="16" y="16" width="283" height="72" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                            <rect x="16" y="102" width="283" height="72" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                            <rect x="286" width="14" height="190" fill="#1E1E1E" opacity=".15"/>
+                            <rect x="286" y="10" width="14" height="76" rx="5" fill="#A0191E"/>
+                            <text x="30" y="46" font-size="13" fill="#1E1E1E">Caixa de informação</text>
+                            <text x="30" y="132" font-size="13" fill="#1E1E1E">Caixa de informação</text>
+                        </svg>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">cancel</span>
+                            Inadequado
+                        </div>
+
+                        <p>A barra invade os limites das caixas e interfere na leitura da composição.</p>
+                    </div>
+                </div>
+
+                <div class="tabela-container">
+                    <table class="tabela-didatica">
+                        <thead>
+                            <tr><th>Propriedade</th><th>Referência</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Largura</td><td>Aproximadamente 8 px</td></tr>
+                            <tr><td>Cor da barra</td><td>#C7B8A7</td></tr>
+                            <tr><td>Cor da trilha</td><td>#FAF0E1</td></tr>
+                            <tr><td>Arredondamento</td><td>4 px</td></tr>
+                            <tr><td>Posição</td><td>Extremidade direita</td></tr>
+                            <tr><td>Reserva de espaço</td><td>scrollbar-gutter: stable</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>A aparência exata da barra poderá variar conforme o navegador e o sistema operacional. A preservação do espaço dos componentes constitui a diretriz fundamental.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Laboratório de rolagem</h2>
+
+                <p>Utilize a rolagem dentro da área de conteúdo ou do menu lateral. Observe os deslocamentos independentes e a permanência do cabeçalho.</p>
+
+                <div class="ac-laboratorio">
+                    <div id="ac-rolagem-interface"></div>
+
+                    <div class="ac-medidas">
+                        <div class="ac-medida">
+                            <small>Deslocamento do menu</small>
+                            <div class="ac-medida-valor" id="ac-posicao-menu">0 px</div>
+                        </div>
+
+                        <div class="ac-medida">
+                            <small>Deslocamento do conteúdo</small>
+                            <div class="ac-medida-valor" id="ac-posicao-conteudo">0 px</div>
+                        </div>
+                    </div>
+
+                    <div class="ac-composicao-controles">
+                        <button type="button" class="botao botao-secundario" id="ac-rolagem-topo">
+                            <span class="material-symbols-rounded">vertical_align_top</span>
+                            Início do conteúdo
+                        </button>
+
+                        <button type="button" class="botao botao-secundario" id="ac-rolagem-fim">
+                            <span class="material-symbols-rounded">vertical_align_bottom</span>
+                            Fim do conteúdo
+                        </button>
+
+                        <button type="button" class="botao botao-secundario" id="ac-rolagem-rodape">
+                            Visualizar rodapé do menu
+                        </button>
+
+                        <button type="button" class="botao botao-secundario" id="ac-restaurar-rolagem">
+                            <span class="material-symbols-rounded">restart_alt</span>
+                            Restaurar
+                        </button>
+                    </div>
+
+                    <div class="ac-caixa">
+                        <p class="ac-texto" id="ac-estado-rolagem" aria-live="polite"></p>
+                    </div>
+                </div>
+
+                <small>Os valores apresentados correspondem à posição real de rolagem das regiões dentro da demonstração.</small>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Rolagem horizontal</h2>
+
+                <p>A estrutura geral do sistema não deverá apresentar rolagem horizontal. Os componentes precisam reorganizar-se conforme a largura disponível, preservando a legibilidade e o acesso às informações.</p>
+
+                <p>Quando determinada funcionalidade exigir uma superfície horizontal extensa, como uma tabela complexa ou um mapa, a movimentação deverá permanecer restrita ao componente responsável por apresentar essa informação.</p>
+
+                <div class="ac-regra">
+                    <span class="material-symbols-rounded">table_chart</span>
+                    <div class="cv-coluna" style="gap:6px">
+                        <h3 class="cv-subtitulo">Rolagem localizada</h3>
+                        <p class="cv-texto">Uma tabela poderá possuir movimentação horizontal própria quando suas colunas não puderem ser reorganizadas sem perda de informação. A página inteira deverá permanecer dentro dos limites da tela.</p>
+                    </div>
+                </div>
+
+                <p>A simples ocultação do conteúdo que ultrapassa a tela não constitui uma solução adequada. Os desenvolvedores deverão garantir que todas as informações continuem acessíveis.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Encerramento sem rodapé</h2>
+
+                <p>A área de conteúdo deverá terminar após seu último componente, preservando somente a margem inferior estabelecida.</p>
+
+                <div class="comparacao">
+                    <div class="comparacao-item correto">
+                        <div class="cv-pagina">
+                            <div class="cv-caixa">
+                                <h3 class="cv-subtitulo">Último componente</h3>
+                                <p class="cv-texto">Informações complementares da página.</p>
+                            </div>
+                            <div class="ac-texto">Margem inferior preservada.</div>
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">check_circle</span>
+                            Adequado
+                        </div>
+
+                        <p>Encerramento natural após o último componente.</p>
+                    </div>
+
+                    <div class="comparacao-item incorreto">
+                        <div class="cv-pagina">
+                            <div class="cv-caixa">
+                                <h3 class="cv-subtitulo">Último componente</h3>
+                                <p class="cv-texto">Informações complementares da página.</p>
+                            </div>
+                            <div class="ac-rodape-incorreto">
+                                SISTID — Rodapé institucional
+                            </div>
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">cancel</span>
+                            Inadequado
+                        </div>
+
+                        <p>Inclusão indevida de uma segunda região de rodapé.</p>
+                    </div>
+                </div>
+
+                <p>A região institucional reservada ao rodapé encontra-se exclusivamente no menu lateral, conforme as diretrizes estabelecidas no Módulo 03.</p>
+
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">info</span>
+
+                    <div class="nota-didatica-conteudo">
+                        <h3>Encerramento natural</h3>
+                        <p>Não é necessário preencher espaços vazios, adicionar assinaturas ou repetir elementos institucionais para indicar que uma página terminou.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+</body>
+</html>

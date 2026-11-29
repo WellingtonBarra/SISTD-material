@@ -1,0 +1,1078 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>2.4. Comportamento e rolagem | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+
+    <style>
+        .laboratorio-layout {
+            position: relative;
+            display: grid;
+            grid-template-columns: 186px minmax(0, 1fr);
+            height: 480px;
+            min-width: 0;
+            overflow: hidden;
+            background: var(--creme);
+            border: var(--borda);
+            border-radius: 7px;
+        }
+
+        .laboratorio-sidebar {
+            display: flex;
+            flex-direction: column;
+            min-height: 0;
+            padding: 16px 12px;
+            background: var(--vermelho);
+            color: var(--creme);
+            overflow-y: auto;
+            overflow-x: hidden;
+            scrollbar-width: none;
+            scrollbar-gutter: auto;
+            overscroll-behavior: contain;
+        }
+
+        .laboratorio-sidebar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .laboratorio-logo {
+            width: 100%;
+            max-width: 160px;
+            margin-bottom: 22px;
+        }
+
+        .laboratorio-perfil {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 24px;
+        }
+
+        .laboratorio-perfil .demo-avatar {
+            width: 34px;
+            height: 34px;
+            font-size: 11px;
+        }
+
+        .laboratorio-perfil-nome {
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        .laboratorio-perfil-funcao {
+            font-size: 10px;
+        }
+
+        .laboratorio-links {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .laboratorio-link {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 8px;
+            min-height: 38px;
+            border-radius: 7px;
+            font-size: 11px;
+            font-weight: 400;
+        }
+
+        .laboratorio-link .material-symbols-rounded {
+            font-size: 19px;
+        }
+
+        .laboratorio-link.ativo {
+            color: var(--amarelo);
+            background: rgba(250, 240, 225, .12);
+            font-weight: 500;
+        }
+
+        .laboratorio-subpaginas {
+            padding-left: 14px;
+        }
+
+        .laboratorio-inferior {
+            margin-top: 250px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .laboratorio-rodape {
+            padding: 12px 8px;
+            border: 1px solid rgba(250, 240, 225, .4);
+            border-radius: 7px;
+            font-size: 11px;
+        }
+
+        .laboratorio-principal {
+            display: grid;
+            grid-template-rows: 54px minmax(0, 1fr);
+            min-height: 0;
+            min-width: 0;
+        }
+
+        .laboratorio-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 10px 16px;
+            background: var(--superficie);
+            border-bottom: var(--borda);
+            min-width: 0;
+        }
+
+        .laboratorio-localizacao {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 11px;
+            min-width: 0;
+        }
+
+        .laboratorio-header-acoes {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0;
+        }
+
+        .laboratorio-header-acoes .demo-avatar {
+            width: 30px;
+            height: 30px;
+            font-size: 10px;
+        }
+
+        .laboratorio-menu-botao {
+            display: none;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+            border: 0;
+            color: var(--vermelho);
+            padding: 5px;
+            border-radius: 7px;
+        }
+
+        .laboratorio-conteudo {
+            overflow-y: auto;
+            overflow-x: hidden;
+            scrollbar-width: thin;
+            scrollbar-color: var(--contorno-escuro) var(--creme);
+            scrollbar-gutter: stable;
+            overscroll-behavior: contain;
+            min-height: 0;
+            min-width: 0;
+            background: var(--creme);
+        }
+
+        .laboratorio-conteudo::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .laboratorio-conteudo::-webkit-scrollbar-track {
+            background: var(--creme);
+        }
+
+        .laboratorio-conteudo::-webkit-scrollbar-thumb {
+            background: var(--contorno-escuro);
+            border-radius: 4px;
+        }
+
+        .laboratorio-conteudo-interno {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            padding: 22px 18px;
+        }
+
+        .laboratorio-conteudo-interno h3 {
+            font-size: 26px;
+            font-weight: 600;
+            color: var(--vermelho);
+        }
+
+        .laboratorio-conteudo-interno .indicador-exemplo {
+            padding: 16px;
+        }
+
+        .laboratorio-conteudo-interno .indicador-valor {
+            font-size: 32px;
+        }
+
+        .laboratorio-layout.mobile {
+            width: 100%;
+            max-width: 390px;
+            grid-template-columns: minmax(0, 1fr);
+            margin: 0 auto;
+        }
+
+        .laboratorio-layout.mobile .laboratorio-principal {
+            grid-template-rows: 54px minmax(0, 1fr);
+        }
+
+        .laboratorio-layout.mobile .laboratorio-sidebar {
+            position: absolute;
+            inset: 0 auto 0 0;
+            width: 210px;
+            max-width: 85%;
+            z-index: 10;
+            visibility: hidden;
+            transform: translateX(-100%);
+        }
+
+        .laboratorio-layout.mobile.menu-aberto .laboratorio-sidebar {
+            visibility: visible;
+            transform: translateX(0);
+        }
+
+        .laboratorio-layout.mobile .laboratorio-menu-botao {
+            display: inline-flex;
+        }
+
+        .laboratorio-fechar-menu {
+            display: none;
+            align-items: center;
+            align-self: flex-end;
+            justify-content: center;
+            color: var(--creme);
+            background: transparent;
+            border: 0;
+            padding: 5px;
+        }
+
+        .laboratorio-layout.mobile .laboratorio-fechar-menu {
+            display: inline-flex;
+            margin-bottom: 8px;
+        }
+
+        .laboratorio-fundo-menu {
+            position: absolute;
+            inset: 0;
+            z-index: 9;
+            background: var(--sobreposicao);
+            border: 0;
+            display: none;
+        }
+
+        .laboratorio-layout.mobile.menu-aberto .laboratorio-fundo-menu {
+            display: block;
+        }
+
+        .laboratorio-status {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .laboratorio-status-item {
+            padding: 16px;
+            border: var(--borda);
+            border-radius: 7px;
+            background: var(--superficie);
+        }
+
+        .laboratorio-status-valor {
+            font-size: 24px;
+            font-weight: 500;
+            color: var(--vermelho);
+            margin-top: 6px;
+        }
+
+        @media (max-width: 600px) {
+            .laboratorio-layout:not(.mobile) {
+                grid-template-columns: 105px minmax(0, 1fr);
+            }
+
+            .laboratorio-layout:not(.mobile) .laboratorio-sidebar {
+                padding: 10px 7px;
+            }
+
+            .laboratorio-layout:not(.mobile) .laboratorio-link {
+                padding: 8px 3px;
+                font-size: 9px;
+                gap: 4px;
+            }
+
+            .laboratorio-layout:not(.mobile) .laboratorio-link .material-symbols-rounded {
+                font-size: 15px;
+            }
+
+            .laboratorio-layout:not(.mobile) .laboratorio-perfil {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .laboratorio-header {
+                padding: 8px;
+                gap: 5px;
+            }
+
+            .laboratorio-header-acoes {
+                gap: 5px;
+            }
+
+            .laboratorio-localizacao {
+                font-size: 10px;
+            }
+
+            .laboratorio-conteudo-interno {
+                padding: 15px 12px;
+            }
+
+            .laboratorio-conteudo-interno h3 {
+                font-size: 22px;
+            }
+
+            .laboratorio-status-item {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body data-modulo="02" data-subtema="04-comportamento.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-02.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-02.html">Layout</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Comportamento e rolagem</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 02 · Seção 2.4</span>
+            <h1>Comportamento e rolagem</h1>
+            <p>
+                Permanência estrutural, movimentação independente
+                e adaptação às diferentes dimensões de tela.
+            </p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Independência das regiões</h2>
+
+                <p>
+                    O comportamento da interface deverá preservar
+                    o acesso aos elementos de navegação e aos
+                    controles gerais durante a visualização
+                    de conteúdos extensos.
+                </p>
+
+                <p>
+                    A estrutura geral não deverá possuir uma
+                    rolagem única que movimente simultaneamente
+                    o menu lateral, o cabeçalho e a área de conteúdo.
+                </p>
+
+                <p>
+                    Cada região deverá apresentar um comportamento
+                    compatível com sua finalidade.
+                </p>
+
+                <div class="tabela-container">
+
+                    <table class="tabela-didatica">
+
+                        <thead>
+                            <tr>
+                                <th>Região</th>
+                                <th>Comportamento</th>
+                                <th>Barra de rolagem</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Menu lateral</td>
+                                <td>Rolagem independente quando necessária</td>
+                                <td>Oculta</td>
+                            </tr>
+
+                            <tr>
+                                <td>Cabeçalho</td>
+                                <td>Posição permanente</td>
+                                <td>Inexistente</td>
+                            </tr>
+
+                            <tr>
+                                <td>Área de conteúdo</td>
+                                <td>Rolagem vertical independente</td>
+                                <td>Visível quando necessária</td>
+                            </tr>
+
+                            <tr>
+                                <td>Estrutura geral</td>
+                                <td>Ocupação da janela disponível</td>
+                                <td>Inexistente</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Laboratório de comportamento</h2>
+
+                <p>
+                    Movimente o conteúdo e o menu lateral separadamente.
+                    Observe que o cabeçalho permanece na mesma posição.
+                </p>
+
+                <p>
+                    Também é possível alternar entre a representação
+                    desktop e mobile, verificando a abertura e o
+                    fechamento do menu.
+                </p>
+
+                <div class="demonstracao">
+
+                    <div class="demonstracao-controles">
+
+                        <button type="button" id="modo-desktop" class="botao botao-primario" aria-pressed="true">
+                            <span class="material-symbols-rounded">desktop_windows</span>
+                            Desktop
+                        </button>
+
+                        <button type="button" id="modo-mobile" class="botao botao-secundario" aria-pressed="false">
+                            <span class="material-symbols-rounded">smartphone</span>
+                            Mobile
+                        </button>
+
+                        <button type="button" id="restaurar-rolagem" class="botao botao-secundario">
+                            <span class="material-symbols-rounded">restart_alt</span>
+                            Restaurar
+                        </button>
+
+                    </div>
+
+                    <div class="laboratorio-layout" id="laboratorio-layout">
+
+                        <button
+                            type="button"
+                            class="laboratorio-fundo-menu"
+                            id="fundo-menu"
+                            aria-label="Fechar menu lateral"
+                        ></button>
+
+                        <aside class="laboratorio-sidebar" id="laboratorio-sidebar" tabindex="0" aria-label="Demonstração do menu lateral">
+
+                            <button
+                                type="button"
+                                class="laboratorio-fechar-menu"
+                                id="fechar-menu"
+                                aria-label="Fechar menu lateral"
+                            >
+                                <span class="material-symbols-rounded">close</span>
+                            </button>
+
+                            <img class="laboratorio-logo" src="../../../assets/logoregular.png" alt="SISTID">
+
+                            <div class="laboratorio-perfil">
+
+                                <div class="demo-avatar">MS</div>
+
+                                <div>
+                                    <div class="laboratorio-perfil-nome">Maria Silva</div>
+                                    <div class="laboratorio-perfil-funcao">Facilitadora</div>
+                                </div>
+
+                            </div>
+
+                            <div class="laboratorio-links">
+
+                                <div class="laboratorio-link">
+                                    <span class="material-symbols-rounded">home</span>
+                                    Início
+                                </div>
+
+                                <div class="laboratorio-link">
+                                    <span class="material-symbols-rounded">map</span>
+                                    Etnozoneamento
+                                </div>
+
+                                <div class="laboratorio-link ativo">
+                                    <span class="material-symbols-rounded">school</span>
+                                    Formação
+                                    <span class="espacador"></span>
+                                    <span class="material-symbols-rounded">expand_more</span>
+                                </div>
+
+                                <div class="laboratorio-subpaginas">
+
+                                    <div class="laboratorio-link ativo">
+                                        <span class="material-symbols-rounded">dashboard</span>
+                                        Visão geral
+                                    </div>
+
+                                    <div class="laboratorio-link">
+                                        <span class="material-symbols-rounded">menu_book</span>
+                                        Cursos
+                                    </div>
+
+                                    <div class="laboratorio-link">
+                                        <span class="material-symbols-rounded">groups</span>
+                                        Participantes
+                                    </div>
+
+                                    <div class="laboratorio-link">
+                                        <span class="material-symbols-rounded">checklist</span>
+                                        Frequência
+                                    </div>
+
+                                    <div class="laboratorio-link">
+                                        <span class="material-symbols-rounded">folder</span>
+                                        Materiais
+                                    </div>
+
+                                    <div class="laboratorio-link">
+                                        <span class="material-symbols-rounded">chat</span>
+                                        Mensagens
+                                    </div>
+
+                                    <div class="laboratorio-link">
+                                        <span class="material-symbols-rounded">fact_check</span>
+                                        Encerramento
+                                    </div>
+
+                                </div>
+
+                                <div class="laboratorio-link">
+                                    <span class="material-symbols-rounded">assignment</span>
+                                    Projetos
+                                </div>
+
+                                <div class="laboratorio-link">
+                                    <span class="material-symbols-rounded">monitoring</span>
+                                    Indicadores
+                                </div>
+
+                            </div>
+
+                            <div class="laboratorio-inferior">
+
+                                <div class="laboratorio-link">
+                                    <span class="material-symbols-rounded">logout</span>
+                                    Sair da conta
+                                </div>
+
+                                <div class="laboratorio-rodape">
+                                    Rodapé aqui
+                                </div>
+
+                            </div>
+
+                        </aside>
+
+                        <div class="laboratorio-principal">
+
+                            <div class="laboratorio-header">
+
+                                <div class="laboratorio-localizacao">
+
+                                    <button
+                                        class="laboratorio-menu-botao"
+                                        type="button"
+                                        id="abrir-menu"
+                                        aria-label="Abrir menu lateral"
+                                        aria-controls="laboratorio-sidebar"
+                                        aria-expanded="false"
+                                    >
+                                        <span class="material-symbols-rounded">menu</span>
+                                    </button>
+
+                                    <span>Formação · Visão geral</span>
+
+                                </div>
+
+                                <div class="laboratorio-header-acoes">
+
+                                    <span class="material-symbols-rounded texto-vermelho" style="font-size:20px">
+                                        notifications
+                                    </span>
+
+                                    <div class="demo-avatar">MS</div>
+
+                                    <span class="material-symbols-rounded" style="font-size:20px">
+                                        more_vert
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <div class="laboratorio-conteudo" id="laboratorio-conteudo" tabindex="0" aria-label="Área de conteúdo com rolagem independente">
+
+                                <div class="laboratorio-conteudo-interno">
+
+                                    <h3>Visão geral</h3>
+
+                                    <p style="font-size:12px">
+                                        Informações gerais do módulo de formação.
+                                    </p>
+
+                                    <div class="indicador-exemplo">
+                                        <span class="indicador-label">Participantes cadastrados</span>
+                                        <div class="indicador-valor">128</div>
+                                        <small>Total de participantes vinculados ao módulo.</small>
+                                    </div>
+
+                                    <div class="indicador-exemplo">
+                                        <span class="indicador-label">Formações realizadas</span>
+                                        <div class="indicador-valor">46</div>
+                                        <small>Formações registradas no período.</small>
+                                    </div>
+
+                                    <div class="indicador-exemplo">
+                                        <span class="indicador-label">Cursos disponíveis</span>
+                                        <div class="indicador-valor">24</div>
+                                        <small>Cursos disponibilizados aos participantes.</small>
+                                    </div>
+
+                                    <div class="indicador-exemplo">
+                                        <span class="indicador-label">Materiais disponibilizados</span>
+                                        <div class="indicador-valor">86</div>
+                                        <small>Recursos de aprendizagem registrados.</small>
+                                    </div>
+
+                                    <div class="indicador-exemplo">
+                                        <span class="indicador-label">Certificações emitidas</span>
+                                        <div class="indicador-valor">104</div>
+                                        <small>Certificações registradas no sistema.</small>
+                                    </div>
+
+                                    <div class="caixa coluna">
+                                        <h4>Atividades recentes</h4>
+                                        <p>Formação territorial e comunitária.</p>
+                                        <hr style="margin:0">
+                                        <p>Encontro de acompanhamento pedagógico.</p>
+                                        <hr style="margin:0">
+                                        <p>Disponibilização de novos materiais.</p>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="laboratorio-status">
+
+                        <div class="laboratorio-status-item">
+                            <small>Rolagem do menu</small>
+                            <div class="laboratorio-status-valor" id="posicao-menu">0 px</div>
+                        </div>
+
+                        <div class="laboratorio-status-item">
+                            <small>Rolagem do conteúdo</small>
+                            <div class="laboratorio-status-valor" id="posicao-conteudo">0 px</div>
+                        </div>
+
+                    </div>
+
+                    <small>
+                        Os valores representam o deslocamento real
+                        de cada região dentro da demonstração.
+                        A interface está apresentada em escala reduzida.
+                        Os registros são fictícios.
+                    </small>
+
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Barra de rolagem do menu</h2>
+
+                <p>
+                    Quando os elementos de navegação excederem a
+                    altura disponível, o menu deverá permitir
+                    movimentação vertical.
+                </p>
+
+                <p>
+                    Entretanto, sua barra de rolagem não deverá
+                    permanecer visível. A ocultação da barra
+                    não poderá impedir a movimentação pelo mouse,
+                    teclado, touchpad ou tela sensível ao toque.
+                </p>
+
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">info</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>Ocultar não significa bloquear</h3>
+                        <p>
+                            A ausência visual da barra não deverá
+                            impedir o acesso às funcionalidades
+                            localizadas nas regiões inferiores do menu.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Barra de rolagem da área de conteúdo</h2>
+
+                <p>
+                    A área de conteúdo deverá apresentar uma
+                    barra de rolagem discreta quando suas
+                    informações excederem a altura disponível.
+                </p>
+
+                <p>
+                    A barra não deverá sobrepor os componentes
+                    nem provocar alterações inesperadas em
+                    suas dimensões.
+                </p>
+
+                <div class="comparacao">
+
+                    <div class="comparacao-item correto">
+
+                        <div class="comparacao-exemplo">
+
+                            <svg viewBox="0 0 300 210" role="img" aria-label="Barra de rolagem com espaço reservado">
+
+                                <rect width="300" height="210" fill="#FAF0E1"/>
+
+                                <rect x="16" y="16" width="260" height="74" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+
+                                <rect x="16" y="104" width="260" height="74" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+
+                                <rect x="292" width="8" height="210" fill="#FAF0E1"/>
+
+                                <rect x="292" y="18" width="8" height="76" rx="4" fill="#C7B8A7"/>
+
+                                <text x="29" y="43" font-size="13" fill="#1E1E1E">Caixa de informação</text>
+
+                                <text x="29" y="131" font-size="13" fill="#1E1E1E">Caixa de informação</text>
+
+                            </svg>
+
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">check_circle</span>
+                            Adequado
+                        </div>
+
+                        <p>
+                            A barra ocupa uma região própria,
+                            sem interferir nos componentes.
+                        </p>
+
+                    </div>
+
+                    <div class="comparacao-item incorreto">
+
+                        <div class="comparacao-exemplo">
+
+                            <svg viewBox="0 0 300 210" role="img" aria-label="Barra de rolagem sobrepondo caixas de informação">
+
+                                <rect width="300" height="210" fill="#FAF0E1"/>
+
+                                <rect x="16" y="16" width="283" height="74" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+
+                                <rect x="16" y="104" width="283" height="74" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+
+                                <text x="29" y="43" font-size="13" fill="#1E1E1E">Caixa de informação</text>
+
+                                <text x="29" y="131" font-size="13" fill="#1E1E1E">Caixa de informação</text>
+
+                                <rect x="286" width="14" height="210" fill="#1E1E1E" opacity=".15"/>
+
+                                <rect x="286" y="18" width="14" height="76" rx="5" fill="#A0191E"/>
+
+                            </svg>
+
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">cancel</span>
+                            Inadequado
+                        </div>
+
+                        <p>
+                            A barra sobrepõe os limites das caixas
+                            e interfere na organização da página.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="tabela-container">
+
+                    <table class="tabela-didatica">
+
+                        <thead>
+                            <tr>
+                                <th>Propriedade</th>
+                                <th>Referência visual</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Largura</td>
+                                <td>Aproximadamente 8 px</td>
+                            </tr>
+
+                            <tr>
+                                <td>Cor da barra</td>
+                                <td>#C7B8A7</td>
+                            </tr>
+
+                            <tr>
+                                <td>Cor da trilha</td>
+                                <td>#FAF0E1</td>
+                            </tr>
+
+                            <tr>
+                                <td>Arredondamento</td>
+                                <td>4 px</td>
+                            </tr>
+
+                            <tr>
+                                <td>Posicionamento</td>
+                                <td>Extremidade direita</td>
+                            </tr>
+
+                            <tr>
+                                <td>Sobreposição aos componentes</td>
+                                <td>Não permitida</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p>
+                    As propriedades de rolagem podem apresentar
+                    diferenças entre navegadores e sistemas
+                    operacionais. A largura e a aparência da
+                    barra constituem referências visuais,
+                    enquanto a preservação do espaço dos
+                    componentes é a diretriz fundamental.
+                </p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Adaptação aos dispositivos móveis</h2>
+
+                <p>
+                    Em dispositivos móveis, o menu lateral deverá
+                    permanecer inicialmente recolhido.
+                    Sua abertura ocorrerá por meio do símbolo
+                    de menu presente no cabeçalho.
+                </p>
+
+                <p>
+                    Quando aberto, poderá ocupar temporariamente
+                    uma parte da região de visualização.
+                    O usuário deverá possuir uma maneira clara
+                    de encerrá-lo e retornar ao conteúdo.
+                </p>
+
+                <p>
+                    A área de conteúdo deverá reorganizar seus
+                    componentes conforme a largura disponível,
+                    evitando a redução excessiva dos textos
+                    e a rolagem horizontal da página.
+                </p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Conclusão do Módulo 02</h2>
+
+                <p>
+                    A estrutura permanente do SISTID estabelece
+                    uma base compartilhada para a construção
+                    das interfaces.
+                </p>
+
+                <p>
+                    A distribuição das regiões, suas cores,
+                    dimensões e comportamentos deverão permanecer
+                    consistentes entre os módulos, permitindo
+                    que as particularidades de cada funcionalidade
+                    sejam desenvolvidas dentro de uma linguagem
+                    visual comum.
+                </p>
+
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">lightbulb</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>A estrutura orienta a experiência</h3>
+                        <p>
+                            O usuário não deverá reaprender a
+                            organização da interface sempre
+                            que acessar um módulo diferente.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+    <script>
+        const laboratorio = document.getElementById("laboratorio-layout");
+        const sidebar = document.getElementById("laboratorio-sidebar");
+        const conteudo = document.getElementById("laboratorio-conteudo");
+        const desktop = document.getElementById("modo-desktop");
+        const mobile = document.getElementById("modo-mobile");
+        const abrir = document.getElementById("abrir-menu");
+        const fechar = document.getElementById("fechar-menu");
+        const fundo = document.getElementById("fundo-menu");
+        const principal = laboratorio.querySelector(".laboratorio-principal");
+
+        function atualizarPosicoes() {
+            document.getElementById("posicao-menu")
+                .textContent = `${Math.round(sidebar.scrollTop)} px`;
+
+            document.getElementById("posicao-conteudo")
+                .textContent = `${Math.round(conteudo.scrollTop)} px`;
+        }
+
+        function controlarMenu(aberto, devolverFoco = false) {
+            laboratorio.classList.toggle("menu-aberto", aberto);
+            abrir.setAttribute("aria-expanded", String(aberto));
+
+            if (laboratorio.classList.contains("mobile")) {
+                sidebar.inert = !aberto;
+                principal.inert = aberto;
+            } else {
+                sidebar.inert = false;
+                principal.inert = false;
+            }
+
+            if (aberto) {
+                fechar.focus({ preventScroll: true });
+            } else if (devolverFoco && laboratorio.classList.contains("mobile")) {
+                abrir.focus({ preventScroll: true });
+            }
+        }
+
+        function alternarModo(modo) {
+            laboratorio.classList.toggle("mobile", modo === "mobile");
+
+            controlarMenu(false);
+
+            desktop.classList.toggle("botao-primario", modo === "desktop");
+            desktop.classList.toggle("botao-secundario", modo !== "desktop");
+
+            mobile.classList.toggle("botao-primario", modo === "mobile");
+            mobile.classList.toggle("botao-secundario", modo !== "mobile");
+
+            desktop.setAttribute(
+                "aria-pressed",
+                String(modo === "desktop")
+            );
+
+            mobile.setAttribute(
+                "aria-pressed",
+                String(modo === "mobile")
+            );
+
+            sidebar.scrollTop = 0;
+            conteudo.scrollTop = 0;
+
+            atualizarPosicoes();
+        }
+
+        sidebar.addEventListener("scroll", atualizarPosicoes);
+        conteudo.addEventListener("scroll", atualizarPosicoes);
+
+        desktop.addEventListener("click", () => {
+            alternarModo("desktop");
+        });
+
+        mobile.addEventListener("click", () => {
+            alternarModo("mobile");
+        });
+
+        abrir.addEventListener("click", () => {
+            controlarMenu(true);
+        });
+
+        fechar.addEventListener("click", () => {
+            controlarMenu(false, true);
+        });
+
+        fundo.addEventListener("click", () => {
+            controlarMenu(false, true);
+        });
+
+        document.getElementById("restaurar-rolagem")
+            .addEventListener("click", () => {
+                sidebar.scrollTop = 0;
+                conteudo.scrollTop = 0;
+                atualizarPosicoes();
+            });
+
+        document.addEventListener("keydown", evento => {
+            if (
+                evento.key === "Escape" &&
+                laboratorio.classList.contains("menu-aberto")
+            ) {
+                controlarMenu(false, true);
+            }
+        });
+
+        if (window.matchMedia("(max-width: 600px)").matches) {
+            alternarModo("mobile");
+        } else {
+            alternarModo("desktop");
+        }
+    </script>
+
+</body>
+</html>

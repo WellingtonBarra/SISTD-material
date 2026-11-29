@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>4.4. Perfil e opções | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/menu-lateral.css">
+    <link rel="stylesheet" href="../../css/cabecalho.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+    <script src="../../js/cabecalho.js" defer></script>
+</head>
+
+<body data-modulo="04" data-subtema="04-perfil.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-04.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-04.html">Cabeçalho</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Perfil e opções</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 04 · Seção 4.4</span>
+            <h1>Perfil e opções</h1>
+            <p>Identificação do usuário, consistência com o menu lateral e acesso às opções adicionais.</p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Identificação pessoal no cabeçalho</h2>
+
+                <p>O grupo de identificação do usuário deverá permanecer na extremidade direita do cabeçalho, após o símbolo de notificações.</p>
+
+                <p>Assim como no menu lateral, o perfil apresentará um avatar circular, o nome do usuário e a função exercida. Entretanto, suas dimensões serão adaptadas à organização horizontal do cabeçalho.</p>
+
+                <p>As informações exibidas nas duas regiões deverão corresponder ao mesmo usuário e à mesma função ativa.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Anatomia do perfil</h2>
+
+                <div class="demonstracao-visual">
+                    <svg viewBox="0 0 560 190" role="img" aria-label="Estrutura do perfil no cabeçalho">
+                        <rect x="12" y="15" width="536" height="160" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                        <circle cx="85" cy="80" r="30" fill="#FAAA28"/>
+                        <text x="85" y="86" text-anchor="middle" font-size="18" font-weight="500" fill="#1E1E1E">MS</text>
+                        <text x="132" y="75" font-size="21" font-weight="500" fill="#1E1E1E">Maria Silva</text>
+                        <text x="132" y="100" font-size="16" fill="#656565">Facilitadora</text>
+                        <circle cx="355" cy="69" r="2.7" fill="#1E1E1E"/>
+                        <circle cx="355" cy="80" r="2.7" fill="#1E1E1E"/>
+                        <circle cx="355" cy="91" r="2.7" fill="#1E1E1E"/>
+                        <path d="M85 115 V140 M200 108 V140 M355 101 V140" stroke="#A0191E" stroke-dasharray="3 3"/>
+                        <text x="85" y="155" text-anchor="middle" font-size="12" fill="#A0191E">Avatar</text>
+                        <text x="200" y="155" text-anchor="middle" font-size="12" fill="#A0191E">Identificação</text>
+                        <text x="355" y="155" text-anchor="middle" font-size="12" fill="#A0191E">Opções</text>
+                    </svg>
+                </div>
+
+                <div class="tabela-container">
+                    <table class="tabela-didatica">
+                        <thead><tr><th>Elemento</th><th>Referência visual</th></tr></thead>
+                        <tbody>
+                            <tr><td>Avatar</td><td>40 × 40 px · Circular</td></tr>
+                            <tr><td>Fundo das iniciais</td><td>#FAAA28</td></tr>
+                            <tr><td>Iniciais</td><td>14 px · Medium · Preto</td></tr>
+                            <tr><td>Nome</td><td>14 px · Medium · #1E1E1E</td></tr>
+                            <tr><td>Função</td><td>12 px · Regular · #656565</td></tr>
+                            <tr><td>Distância entre nome e função</td><td>4 px</td></tr>
+                            <tr><td>Distância entre avatar e identificação</td><td>12 px</td></tr>
+                            <tr><td>Opções adicionais</td><td>more_vert · 24 px</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Experimente personalizar o perfil</h2>
+
+                <p>Modifique o nome e a função, selecione uma fotografia e observe como as informações serão organizadas. As iniciais serão utilizadas sempre que não houver uma fotografia disponível.</p>
+
+                <div data-laboratorio class="coluna">
+
+                    <div class="cabecalho-laboratorio">
+                        <div id="cabecalho-perfil" data-cabecalho></div>
+
+                        <div class="cabecalho-laboratorio-corpo" style="min-height:230px">
+                            <p data-opcao-selecionada aria-live="polite">Clique nos três pontos para experimentar as opções adicionais.</p>
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="nome-perfil">Nome</label>
+                        <input class="entrada" id="nome-perfil" maxlength="80" value="Maria Silva">
+                    </div>
+
+                    <div class="campo">
+                        <label for="funcao-perfil">Função</label>
+                        <input class="entrada" id="funcao-perfil" maxlength="80" value="Facilitadora">
+                    </div>
+
+                    <div class="campo">
+                        <label for="foto-perfil">Fotografia de perfil</label>
+                        <input class="menu-foto-entrada" type="file" id="foto-perfil" accept="image/png,image/jpeg,image/webp">
+                        <small>A imagem será utilizada localmente, sem envio ao servidor.</small>
+                    </div>
+
+                    <div class="linha">
+                        <button type="button" class="botao botao-secundario" id="remover-foto">Remover fotografia</button>
+
+                        <button type="button" class="botao botao-secundario" id="restaurar-perfil">
+                            <span class="material-symbols-rounded">restart_alt</span>
+                            Restaurar
+                        </button>
+                    </div>
+
+                    <p id="estado-perfil" aria-live="polite"></p>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Opções adicionais</h2>
+
+                <p>O símbolo de três pontos verticais deverá ser utilizado para indicar a existência de opções complementares relacionadas ao perfil.</p>
+
+                <p>As opções efetivamente disponíveis dependerão das funcionalidades e permissões estabelecidas pelo sistema. Não será necessário apresentar todas elas diretamente no cabeçalho.</p>
+
+                <div class="caixa coluna" style="max-width:300px">
+                    <h3>Exemplo de opções</h3>
+
+                    <div class="linha">
+                        <span class="material-symbols-rounded texto-vermelho">person</span>
+                        Meu perfil
+                    </div>
+
+                    <hr style="margin:0">
+
+                    <div class="linha">
+                        <span class="material-symbols-rounded texto-vermelho">settings</span>
+                        Configurações
+                    </div>
+
+                    <hr style="margin:0">
+
+                    <div class="linha">
+                        <span class="material-symbols-rounded texto-vermelho">lock</span>
+                        Segurança
+                    </div>
+                </div>
+
+                <small>As opções acima são sugestões ilustrativas, não uma definição obrigatória das funcionalidades da conta.</small>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Organização adequada</h2>
+
+                <div class="comparacao">
+                    <div class="comparacao-item correto">
+
+                        <div class="caixa">
+                            <div class="cabecalho-modelo-perfil">
+                                <span class="cabecalho-modelo-avatar">MS</span>
+                                <div class="coluna" style="gap:4px">
+                                    <span style="font-weight:500;font-size:14px">Maria Silva</span>
+                                    <small>Facilitadora</small>
+                                </div>
+                                <span class="espacador"></span>
+                                <span class="material-symbols-rounded">more_vert</span>
+                            </div>
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">check_circle</span>
+                            Adequado
+                        </div>
+
+                        <p>Perfil integrado à superfície do cabeçalho, sem caixa adicional envolvendo seus elementos.</p>
+                    </div>
+
+                    <div class="comparacao-item incorreto">
+                        <div class="caixa" style="background:var(--amarelo);border:2px solid var(--vermelho)">
+                            <div class="linha">
+                                <div style="width:48px;height:48px;background:var(--vermelho);color:var(--creme);display:flex;align-items:center;justify-content:center">MS</div>
+                                <div>
+                                    <div style="font-size:18px;font-weight:600">Maria Silva</div>
+                                    <small style="color:var(--preto)">FACILITADORA</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">cancel</span>
+                            Inadequado
+                        </div>
+
+                        <p>Destaque desproporcional, alteração do formato do avatar e contorno desnecessário.</p>
+                    </div>
+                </div>
+
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">info</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>Coerência entre as regiões</h3>
+                        <p>O perfil apresentado no cabeçalho deverá ser reconhecido como uma versão compacta da mesma identificação presente no menu lateral.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+</body>
+</html>

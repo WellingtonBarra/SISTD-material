@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>7.7. Arquivos e mídias | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/componentes-visuais.css">
+    <link rel="stylesheet" href="../../css/interacoes.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+    <script src="../../js/interacoes.js" defer></script>
+</head>
+
+<body data-modulo="07" data-subtema="07-arquivos.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-07.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-07.html">Componentes visuais III</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Arquivos e mídias</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 07 · Seção 7.7</span>
+            <h1>Arquivos e mídias</h1>
+            <p>Seleção, identificação, acompanhamento e gerenciamento de documentos e outros recursos.</p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Seleção não significa envio</h2>
+                <p>A seleção de um arquivo no dispositivo do usuário não constitui, por si só, sua transferência para o servidor.</p>
+                <p>A interface deverá distinguir claramente os estados de seleção, preparação, transferência e conclusão. O usuário não deverá receber uma confirmação de envio antes de o sistema verificar o resultado real da operação.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Estados do arquivo</h2>
+                <div class="iv-coluna">
+                    <div class="iv-arquivo-item">
+                        <span class="material-symbols-rounded">description</span>
+                        <div class="iv-arquivo-info"><span class="iv-arquivo-nome">Relatorio.pdf</span><span class="iv-menor">Selecionado · Aguardando envio</span></div>
+                    </div>
+                    <div class="iv-arquivo-item">
+                        <span class="material-symbols-rounded">upload_file</span>
+                        <div class="iv-arquivo-info"><span class="iv-arquivo-nome">Relatorio.pdf</span><span class="iv-menor">Transferência em andamento · 65%</span><progress class="iv-progresso" value="65" max="100"></progress></div>
+                    </div>
+                    <div class="iv-arquivo-item">
+                        <span class="material-symbols-rounded">check_circle</span>
+                        <div class="iv-arquivo-info"><span class="iv-arquivo-nome">Relatorio.pdf</span><span class="iv-menor">Envio concluído</span></div>
+                    </div>
+                    <div class="iv-arquivo-item">
+                        <span class="material-symbols-rounded">error</span>
+                        <div class="iv-arquivo-info"><span class="iv-arquivo-nome">Relatorio.pdf</span><span class="iv-erro">Falha na transferência. Tente novamente.</span></div>
+                    </div>
+                </div>
+                <small>Representações estáticas de diferentes estados possíveis.</small>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Laboratório de seleção de arquivos</h2>
+                <p>Selecione documentos PDF ou imagens. Também é possível arrastar arquivos para a área indicada e remover individualmente os itens selecionados.</p>
+                <div class="iv-laboratorio">
+                    <div class="iv-arquivo-area" id="iv-arquivos-area">
+                        <span class="material-symbols-rounded texto-vermelho" style="font-size:36px">upload_file</span>
+                        <h3 class="iv-subtitulo">Selecionar documentos e imagens</h3>
+                        <p class="iv-texto">Arraste arquivos para esta região ou utilize o controle abaixo.</p>
+                        <label class="iv-campo" style="width:100%">
+                            <span class="iv-rotulo">Arquivos</span>
+                            <input class="iv-arquivo-entrada" id="iv-arquivos-entrada" type="file" multiple accept=".pdf,.png,.jpg,.jpeg,.webp">
+                        </label>
+                        <span class="iv-menor">PDF, PNG, JPEG ou WEBP. Até cinco arquivos de 10 MB cada nesta demonstração.</span>
+                    </div>
+                    <div class="iv-erro" id="iv-arquivos-erro" role="status"></div>
+                    <div class="iv-arquivo-lista" id="iv-arquivos-lista"></div>
+                    <progress class="iv-progresso" id="iv-arquivos-progresso" value="0" max="100" aria-label="Progresso simulado de transferência" hidden></progress>
+                    <div class="iv-resposta" id="iv-arquivos-resultado" role="status"></div>
+                    <div class="iv-acoes">
+                        <button type="button" class="iv-botao iv-secundario" id="iv-arquivos-limpar">Limpar seleção</button>
+                        <button type="button" class="iv-botao iv-primario" id="iv-arquivos-simular" disabled>Simular transferência</button>
+                    </div>
+                </div>
+                <small>Nenhum arquivo é enviado. As imagens são pré-visualizadas localmente e a barra de progresso representa uma transferência fictícia.</small>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Tipos de recursos e identificação</h2>
+                <div class="tabela-container">
+                    <table class="tabela-didatica">
+                        <thead><tr><th>Tipo</th><th>Representação sugerida</th></tr></thead>
+                        <tbody>
+                            <tr><td>Documento</td><td>Símbolo do formato, nome, tamanho e estado.</td></tr>
+                            <tr><td>Fotografia</td><td>Miniatura, nome e informações pertinentes.</td></tr>
+                            <tr><td>Vídeo</td><td>Identificação do arquivo e prévia quando apropriada.</td></tr>
+                            <tr><td>Áudio</td><td>Identificação e controle de reprodução quando disponível.</td></tr>
+                            <tr><td>Conjunto de arquivos</td><td>Lista organizada com identificação individual.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>As cores reais de fotografias e vídeos não deverão ser modificadas para adequação à paleta institucional. A padronização aplica-se aos componentes que apresentam essas informações.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Validação e responsabilidade</h2>
+                <p>Os formatos aceitos, tamanhos máximos e permissões deverão ser definidos conforme a finalidade de cada funcionalidade e as capacidades do sistema.</p>
+                <p>Os controles de seleção e validação no navegador não substituem verificações no servidor. A implementação definitiva deverá verificar tipos reais de arquivos, limites, autorização e condições de armazenamento seguro.</p>
+                <p>Recursos contendo informações pessoais ou comunitárias deverão respeitar as permissões de acesso estabelecidas para sua utilização.</p>
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">info</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>Retorno fiel à operação</h3>
+                        <p>A interface deverá comunicar o estado real de cada arquivo, sem confundir uma seleção local com um envio efetivamente concluído.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+</body>
+</html>

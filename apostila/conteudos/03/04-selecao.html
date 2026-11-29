@@ -1,0 +1,613 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>3.4. Estados e subpáginas | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/menu-lateral.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+</head>
+
+<body data-modulo="03" data-subtema="04-selecao.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-03.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-03.html">Menu lateral</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Estados e subpáginas</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 03 · Seção 3.4</span>
+            <h1>Estados e subpáginas</h1>
+            <p>
+                Identificação da página atual, expansão
+                de grupos e consistência da navegação.
+            </p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Identificação da página atual</h2>
+
+                <p>
+                    O usuário deverá conseguir reconhecer sua
+                    localização dentro do sistema observando
+                    o estado visual dos atalhos de navegação.
+                </p>
+
+                <p>
+                    A página atualmente acessada deverá apresentar
+                    um destaque específico, diferenciando-se
+                    das demais opções disponíveis.
+                </p>
+
+                <div class="grade grade-2">
+
+                    <div class="coluna">
+
+                        <div class="menu-amostra">
+                            <div class="menu-modelo-atalho">
+                                <span class="material-symbols-rounded">school</span>
+                                Formação
+                            </div>
+                        </div>
+
+                        <h3>Estado padrão</h3>
+
+                        <p>
+                            Símbolo e texto em creme institucional,
+                            peso Regular e fundo transparente.
+                        </p>
+
+                    </div>
+
+                    <div class="coluna">
+
+                        <div class="menu-amostra">
+                            <div class="menu-modelo-atalho ativo">
+                                <span class="material-symbols-rounded">school</span>
+                                Formação
+                            </div>
+                        </div>
+
+                        <h3>Estado selecionado</h3>
+
+                        <p>
+                            Símbolo e texto em amarelo institucional,
+                            peso Medium e fundo claro translúcido.
+                        </p>
+
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Propriedades da seleção</h2>
+
+                <div class="tabela-container">
+
+                    <table class="tabela-didatica">
+
+                        <thead>
+                            <tr>
+                                <th>Propriedade</th>
+                                <th>Padrão</th>
+                                <th>Selecionado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Texto</td>
+                                <td>#FAF0E1</td>
+                                <td>#FAAA28</td>
+                            </tr>
+                            <tr>
+                                <td>Símbolo</td>
+                                <td>#FAF0E1</td>
+                                <td>#FAAA28</td>
+                            </tr>
+                            <tr>
+                                <td>Peso textual</td>
+                                <td>Regular 400</td>
+                                <td>Medium 500</td>
+                            </tr>
+                            <tr>
+                                <td>Fundo</td>
+                                <td>Transparente</td>
+                                <td>Creme com 12% de opacidade</td>
+                            </tr>
+                            <tr>
+                                <td>Contorno</td>
+                                <td>Nenhum</td>
+                                <td>Nenhum</td>
+                            </tr>
+                            <tr>
+                                <td>Arredondamento</td>
+                                <td>7 px</td>
+                                <td>7 px</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p>
+                    O destaque selecionado não deverá possuir
+                    faixas laterais, contornos coloridos,
+                    sombras ou efeitos adicionais.
+                </p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Exemplos de seleção inadequada</h2>
+
+                <div class="grade grade-2">
+
+                    <div class="coluna">
+                        <div class="menu-amostra">
+                            <div class="menu-modelo-atalho ativo">
+                                <span class="material-symbols-rounded">school</span>
+                                Formação
+                            </div>
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">check_circle</span>
+                            Adequado
+                        </div>
+
+                        <p>Fundo translúcido sem elementos adicionais.</p>
+                    </div>
+
+                    <div class="coluna">
+                        <div class="menu-amostra">
+                            <div class="menu-modelo-atalho ativo" style="border-left:4px solid var(--amarelo)">
+                                <span class="material-symbols-rounded">school</span>
+                                Formação
+                            </div>
+                        </div>
+
+                        <div class="comparacao-rotulo texto-vermelho">
+                            <span class="material-symbols-rounded">cancel</span>
+                            Inadequado
+                        </div>
+
+                        <p>Faixa amarela lateral não prevista na padronização.</p>
+                    </div>
+
+                    <div class="coluna">
+                        <div class="menu-amostra">
+                            <div class="menu-modelo-atalho ativo" style="border:1px solid var(--amarelo)">
+                                <span class="material-symbols-rounded">school</span>
+                                Formação
+                            </div>
+                        </div>
+
+                        <div class="comparacao-rotulo texto-vermelho">
+                            <span class="material-symbols-rounded">cancel</span>
+                            Inadequado
+                        </div>
+
+                        <p>Adição de contorno colorido ao estado selecionado.</p>
+                    </div>
+
+                    <div class="coluna">
+                        <div class="menu-amostra">
+                            <div class="menu-modelo-atalho" style="background:var(--amarelo);color:var(--vermelho);font-weight:600;border-radius:20px">
+                                <span class="material-symbols-rounded">school</span>
+                                Formação
+                            </div>
+                        </div>
+
+                        <div class="comparacao-rotulo texto-vermelho">
+                            <span class="material-symbols-rounded">cancel</span>
+                            Inadequado
+                        </div>
+
+                        <p>Alteração do fundo, peso e formato estabelecidos.</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Organização das subpáginas</h2>
+
+                <p>
+                    Quando uma funcionalidade possuir subdivisões,
+                    seu atalho deverá apresentar um símbolo de
+                    expansão no extremo direito, representado
+                    por uma seta em formato de V.
+                </p>
+
+                <p>
+                    Ao expandir o grupo, suas subpáginas deverão
+                    aparecer abaixo do elemento principal,
+                    com um recuo que evidencie a relação hierárquica.
+                </p>
+
+                <div class="comparacao">
+
+                    <div class="coluna">
+
+                        <div class="menu-amostra">
+
+                            <div class="menu-modelo-atalho">
+                                <span class="material-symbols-rounded">school</span>
+                                <span class="menu-modelo-atalho-texto">Formação</span>
+                                <span class="material-symbols-rounded">expand_more</span>
+                            </div>
+
+                        </div>
+
+                        <h3>Grupo recolhido</h3>
+                        <p>As subpáginas não estão visíveis.</p>
+
+                    </div>
+
+                    <div class="coluna">
+
+                        <div class="menu-amostra">
+
+                            <div class="menu-modelo-atalho">
+                                <span class="material-symbols-rounded">school</span>
+                                <span class="menu-modelo-atalho-texto">Formação</span>
+                                <span class="material-symbols-rounded">expand_less</span>
+                            </div>
+
+                            <div class="menu-modelo-subpaginas">
+
+                                <div class="menu-modelo-atalho ativo">
+                                    <span class="material-symbols-rounded">dashboard</span>
+                                    Visão geral
+                                </div>
+
+                                <div class="menu-modelo-atalho">
+                                    <span class="material-symbols-rounded">menu_book</span>
+                                    Cursos
+                                </div>
+
+                                <div class="menu-modelo-atalho">
+                                    <span class="material-symbols-rounded">groups</span>
+                                    Participantes
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <h3>Grupo expandido</h3>
+                        <p>As subpáginas aparecem abaixo do grupo principal.</p>
+
+                    </div>
+
+                </div>
+
+                <p>
+                    Expandir um grupo não significa necessariamente
+                    acessar uma página. A seleção visual deverá
+                    identificar a página efetivamente acessada,
+                    evitando que diferentes destinos pareçam
+                    estar simultaneamente selecionados.
+                </p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Laboratório de navegação</h2>
+
+                <p>
+                    Experimente selecionar os atalhos e expandir
+                    os grupos. Observe a atualização do estado
+                    visual e do indicador de localização.
+                </p>
+
+                <div class="demonstracao-visual">
+
+                    <div class="menu-demonstracao">
+
+                        <aside class="menu-modelo" style="height:590px" tabindex="0" aria-label="Menu lateral interativo">
+
+                            <img class="menu-modelo-logo" src="../../../assets/logoregular.png" alt="SISTID">
+
+                            <div class="menu-modelo-perfil">
+                                <div class="menu-modelo-avatar">MS</div>
+                                <div class="menu-modelo-identificacao">
+                                    <span class="menu-modelo-nome">Maria Silva</span>
+                                    <span class="menu-modelo-funcao">Facilitadora</span>
+                                </div>
+                            </div>
+
+                            <div class="menu-modelo-nav" id="nav-laboratorio">
+
+                                <button type="button" class="menu-modelo-atalho ativo" data-pagina="Início" aria-current="page">
+                                    <span class="material-symbols-rounded">home</span>
+                                    <span class="menu-modelo-atalho-texto">Início</span>
+                                </button>
+
+                                <div class="menu-modelo-grupo">
+
+                                    <button type="button" class="menu-modelo-atalho" data-grupo="formacao" aria-expanded="false" aria-controls="grupo-formacao">
+                                        <span class="material-symbols-rounded">school</span>
+                                        <span class="menu-modelo-atalho-texto">Formação</span>
+                                        <span class="material-symbols-rounded menu-modelo-seta">expand_more</span>
+                                    </button>
+
+                                    <div class="menu-modelo-subpaginas" id="grupo-formacao" hidden>
+
+                                        <button type="button" class="menu-modelo-atalho" data-pagina="Formação · Visão geral">
+                                            <span class="material-symbols-rounded">dashboard</span>
+                                            Visão geral
+                                        </button>
+
+                                        <button type="button" class="menu-modelo-atalho" data-pagina="Formação · Cursos">
+                                            <span class="material-symbols-rounded">menu_book</span>
+                                            Cursos
+                                        </button>
+
+                                        <button type="button" class="menu-modelo-atalho" data-pagina="Formação · Participantes">
+                                            <span class="material-symbols-rounded">groups</span>
+                                            Participantes
+                                        </button>
+
+                                        <button type="button" class="menu-modelo-atalho" data-pagina="Formação · Frequência">
+                                            <span class="material-symbols-rounded">checklist</span>
+                                            Frequência
+                                        </button>
+
+                                        <button type="button" class="menu-modelo-atalho" data-pagina="Formação · Materiais">
+                                            <span class="material-symbols-rounded">folder</span>
+                                            Materiais
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="menu-modelo-grupo">
+
+                                    <button type="button" class="menu-modelo-atalho" data-grupo="projetos" aria-expanded="false" aria-controls="grupo-projetos">
+                                        <span class="material-symbols-rounded">assignment</span>
+                                        <span class="menu-modelo-atalho-texto">Projetos</span>
+                                        <span class="material-symbols-rounded menu-modelo-seta">expand_more</span>
+                                    </button>
+
+                                    <div class="menu-modelo-subpaginas" id="grupo-projetos" hidden>
+
+                                        <button type="button" class="menu-modelo-atalho" data-pagina="Projetos · Registros">
+                                            <span class="material-symbols-rounded">description</span>
+                                            Registros
+                                        </button>
+
+                                        <button type="button" class="menu-modelo-atalho" data-pagina="Projetos · Acompanhamento">
+                                            <span class="material-symbols-rounded">monitoring</span>
+                                            Acompanhamento
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                                <button type="button" class="menu-modelo-atalho" data-pagina="Indicadores">
+                                    <span class="material-symbols-rounded">monitoring</span>
+                                    Indicadores
+                                </button>
+
+                            </div>
+
+                        </aside>
+
+                        <div class="menu-anotacoes">
+
+                            <div class="menu-anotacao">
+                                <small>Indicador de localização</small>
+                                <h3 id="localizacao-atual" aria-live="polite">Início</h3>
+                            </div>
+
+                            <div class="menu-anotacao">
+                                <small>Página selecionada</small>
+                                <h3 id="pagina-atual">Início</h3>
+                                <p>
+                                    O elemento correspondente permanece
+                                    destacado em amarelo.
+                                </p>
+                            </div>
+
+                            <div class="menu-anotacao">
+                                <small>Grupos expandidos</small>
+                                <h3 id="grupos-ativos">Nenhum</h3>
+                                <p>
+                                    A expansão e a seleção são
+                                    comportamentos diferentes.
+                                </p>
+                            </div>
+
+                            <button type="button" id="restaurar-navegacao" class="botao botao-secundario">
+                                <span class="material-symbols-rounded">restart_alt</span>
+                                Restaurar demonstração
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <small>
+                    Os destinos apresentados são fictícios e
+                    simulam a atualização da interface sem
+                    sair desta página da apostila.
+                </small>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Continuidade da seleção</h2>
+
+                <p>
+                    No sistema definitivo, o estado selecionado
+                    deverá corresponder à localização real do
+                    usuário, inclusive após atualizar a página
+                    ou utilizar o histórico do navegador.
+                </p>
+
+                <p>
+                    Quando uma subpágina estiver selecionada,
+                    recomenda-se manter seu grupo principal
+                    expandido para que o usuário consiga
+                    identificar a opção atualmente acessada.
+                </p>
+
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">info</span>
+
+                    <div class="nota-didatica-conteudo">
+                        <h3>Localização reconhecível</h3>
+                        <p>
+                            A seleção deve comunicar onde o usuário
+                            está. A expansão deve comunicar quais
+                            opções estão disponíveis dentro de um grupo.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+    <script>
+        const grupos = Array.from(
+            document.querySelectorAll("[data-grupo]")
+        );
+
+        const paginas = Array.from(
+            document.querySelectorAll("[data-pagina]")
+        );
+
+        function atualizarGrupos() {
+            const abertos = grupos.filter(botao =>
+                botao.getAttribute("aria-expanded") === "true"
+            );
+
+            document.getElementById("grupos-ativos")
+                .textContent = abertos.length
+                    ? abertos.map(botao =>
+                        botao.querySelector(".menu-modelo-atalho-texto").textContent
+                    ).join(", ")
+                    : "Nenhum";
+        }
+
+        function controlarGrupo(botao, aberto) {
+            const painel = document.getElementById(
+                botao.getAttribute("aria-controls")
+            );
+
+            botao.setAttribute("aria-expanded", String(aberto));
+
+            botao.querySelector(".menu-modelo-seta")
+                .textContent = aberto ? "expand_less" : "expand_more";
+
+            painel.hidden = !aberto;
+
+            atualizarGrupos();
+        }
+
+        function selecionarPagina(botao) {
+            paginas.forEach(item => {
+                item.classList.toggle("ativo", item === botao);
+
+                if (item === botao) {
+                    item.setAttribute("aria-current", "page");
+                } else {
+                    item.removeAttribute("aria-current");
+                }
+            });
+
+            const destino = botao.dataset.pagina;
+
+            document.getElementById("localizacao-atual")
+                .textContent = destino;
+
+            document.getElementById("pagina-atual")
+                .textContent = destino.split(" · ").pop();
+
+            const grupo = botao.closest(".menu-modelo-grupo");
+
+            if (grupo) {
+                controlarGrupo(
+                    grupo.querySelector("[data-grupo]"),
+                    true
+                );
+            }
+        }
+
+        grupos.forEach(botao => {
+            botao.addEventListener("click", () => {
+                const aberto = botao.getAttribute("aria-expanded") === "true";
+
+                const painel = document.getElementById(
+                    botao.getAttribute("aria-controls")
+                );
+
+                if (aberto && painel.querySelector(".ativo")) {
+                    return;
+                }
+
+                controlarGrupo(botao, !aberto);
+            });
+        });
+
+        paginas.forEach(botao => {
+            botao.addEventListener("click", () => {
+                selecionarPagina(botao);
+            });
+        });
+
+        document.getElementById("restaurar-navegacao")
+            .addEventListener("click", () => {
+                selecionarPagina(paginas[0]);
+
+                grupos.forEach(botao => {
+                    controlarGrupo(botao, false);
+                });
+            });
+
+        atualizarGrupos();
+    </script>
+
+</body>
+</html>

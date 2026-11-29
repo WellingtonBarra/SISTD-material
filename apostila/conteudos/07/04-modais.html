@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>7.4. Janelas modais | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/componentes-visuais.css">
+    <link rel="stylesheet" href="../../css/interacoes.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+    <script src="../../js/interacoes.js" defer></script>
+</head>
+
+<body data-modulo="07" data-subtema="04-modais.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-07.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-07.html">Componentes visuais III</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Janelas modais</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 07 · Seção 7.4</span>
+            <h1>Janelas modais</h1>
+            <p>Apresentação temporária de atividades específicas sem perder o contexto da página.</p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>O que é uma janela modal?</h2>
+                <p>Uma janela modal é uma região temporária de interação apresentada sobre a interface para realizar uma atividade específica, como cadastrar informações, revisar dados ou confirmar uma operação.</p>
+                <p>Diferentemente do Toast, a janela modal exige atenção e interação antes que o usuário retorne à atividade anterior.</p>
+                <p>Deverá ser utilizada em operações que se beneficiem da preservação do contexto. Atividades muito extensas poderão ser mais adequadas em páginas próprias.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Sobreposição e preservação do menu lateral</h2>
+                <figure class="figura-didatica">
+                    <div class="figura-conteudo">
+                        <svg viewBox="0 0 620 370" width="100%" role="img" aria-label="Modal sobre a região principal sem escurecimento do menu">
+                            <rect width="620" height="370" fill="#FAF0E1"/>
+                            <rect width="140" height="370" fill="#A0191E"/>
+                            <text x="15" y="37" font-size="26" fill="#FAF0E1">SISTID</text>
+                            <rect x="12" y="70" width="116" height="30" rx="7" fill="#FAF0E1" opacity=".12"/>
+                            <text x="25" y="89" font-size="12" fill="#FAAA28">Formação</text>
+                            <text x="25" y="124" font-size="12" fill="#FAF0E1">Participantes</text>
+                            <text x="25" y="159" font-size="12" fill="#FAF0E1">Materiais</text>
+                            <rect x="140" width="480" height="50" fill="#FDF8F2"/>
+                            <text x="156" y="30" font-size="12" fill="#1E1E1E">Formação · Turmas</text>
+                            <rect x="160" y="75" width="440" height="100" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                            <rect x="160" y="190" width="440" height="160" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                            <rect x="140" width="480" height="370" fill="#1E1E1E" opacity=".22"/>
+                            <rect x="180" y="65" width="400" height="250" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                            <text x="200" y="100" font-size="20" font-weight="500" fill="#A0191E">Cadastrar turma</text>
+                            <text x="516" y="99" font-size="13" fill="#A0191E">Voltar</text>
+                            <text x="200" y="143" font-size="13" fill="#1E1E1E">Nome da turma</text>
+                            <rect x="200" y="153" width="360" height="38" rx="7" fill="#FDF8F2" stroke="#C7B8A7"/>
+                            <text x="200" y="217" font-size="13" fill="#1E1E1E">Quantidade de vagas</text>
+                            <rect x="200" y="227" width="360" height="32" rx="7" fill="#FDF8F2" stroke="#C7B8A7"/>
+                            <rect x="456" y="272" width="104" height="30" rx="7" fill="#A0191E"/>
+                            <text x="508" y="291" text-anchor="middle" font-size="12" fill="#FAF0E1">Cadastrar</text>
+                        </svg>
+                    </div>
+                    <figcaption>Representação esquemática da janela modal e da sobreposição restrita à região principal.</figcaption>
+                </figure>
+                <p>A sobreposição deverá atuar sobre o cabeçalho e a área de conteúdo. O menu lateral permanecerá visualmente preservado, mas suas interações deverão ser temporariamente bloqueadas para evitar a saída acidental da atividade.</p>
+                <p>A janela e sua sobreposição deverão surgir e desaparecer conjuntamente. Não será utilizado desfoque do fundo.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Padronização do componente</h2>
+                <div class="tabela-container">
+                    <table class="tabela-didatica">
+                        <thead><tr><th>Propriedade</th><th>Referência</th></tr></thead>
+                        <tbody>
+                            <tr><td>Superfície</td><td>#FDF8F2</td></tr>
+                            <tr><td>Contorno</td><td>1 px · #DFD4C5</td></tr>
+                            <tr><td>Arredondamento</td><td>7 px</td></tr>
+                            <tr><td>Sobreposição</td><td>#1E1E1E com 22% de opacidade</td></tr>
+                            <tr><td>Espaçamento interno sugerido</td><td>24 px</td></tr>
+                            <tr><td>Título</td><td>Vermelho · Medium 500</td></tr>
+                            <tr><td>Controle de retorno</td><td>Voltar, no canto superior direito</td></tr>
+                            <tr><td>Dimensões</td><td>Flexíveis, conforme a atividade</td></tr>
+                            <tr><td>Encerramento automático</td><td>Não permitido</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Laboratório de janela modal</h2>
+                <p>Abra o cadastro, preencha os campos e experimente voltar antes de salvar. O sistema solicitará confirmação antes de descartar informações modificadas.</p>
+                <div class="iv-laboratorio">
+                    <div class="iv-modal-palco">
+                        <aside class="iv-modal-sidebar" id="iv-modal-sidebar">
+                            <img src="../../../assets/logoregular.png" alt="SISTID">
+                            <span class="iv-modal-atalho">Visão geral</span>
+                            <span class="iv-modal-atalho ativo">Formação</span>
+                            <span class="iv-modal-atalho">Participantes</span>
+                            <span class="iv-modal-atalho">Materiais</span>
+                        </aside>
+                        <div class="iv-modal-principal">
+                            <div class="iv-modal-cabecalho" id="iv-modal-cabecalho">
+                                <span>Formação · Turmas</span>
+                                <span class="material-symbols-rounded texto-vermelho">notifications</span>
+                            </div>
+                            <div class="iv-modal-conteudo" id="iv-modal-fundo">
+                                <div class="iv-coluna">
+                                    <h3 class="iv-titulo">Turmas</h3>
+                                    <div class="iv-caixa">
+                                        <h4 class="iv-subtitulo">Turmas cadastradas</h4>
+                                        <p class="iv-texto">Utilize a ação abaixo para iniciar um cadastro.</p>
+                                        <button type="button" class="iv-botao iv-primario" id="iv-modal-abrir">
+                                            <span class="material-symbols-rounded">add</span> Cadastrar turma
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="iv-modal-sobreposicao" id="iv-modal-sobreposicao" hidden>
+                                <div class="iv-modal" id="iv-modal-janela" role="dialog" aria-modal="true" aria-labelledby="iv-modal-titulo">
+                                    <div class="iv-modal-topo">
+                                        <h3 class="iv-titulo" id="iv-modal-titulo">Cadastrar turma</h3>
+                                        <button type="button" class="iv-modal-voltar" id="iv-modal-voltar">
+                                            <span class="material-symbols-rounded">arrow_back</span> Voltar
+                                        </button>
+                                    </div>
+                                    <form class="iv-formulario" id="iv-modal-form">
+                                        <div class="iv-campo">
+                                            <label for="iv-modal-nome">Nome da turma *</label>
+                                            <input class="iv-entrada" id="iv-modal-nome" required maxlength="80">
+                                        </div>
+                                        <div class="iv-campo">
+                                            <label for="iv-modal-vagas">Quantidade de vagas *</label>
+                                            <input class="iv-entrada" id="iv-modal-vagas" type="number" min="1" max="500" required>
+                                        </div>
+                                        <div class="iv-acoes">
+                                            <button type="button" class="iv-botao iv-secundario" id="iv-modal-cancelar">Cancelar</button>
+                                            <button type="submit" class="iv-botao iv-primario">Cadastrar</button>
+                                        </div>
+                                    </form>
+                                    <div class="iv-resposta" id="iv-modal-aviso" hidden>
+                                        <h4 class="iv-subtitulo">Descartar alterações?</h4>
+                                        <p class="iv-texto">As informações preenchidas serão perdidas.</p>
+                                        <div class="iv-acoes">
+                                            <button type="button" class="iv-botao iv-secundario" id="iv-modal-descartar">Descartar</button>
+                                            <button type="button" class="iv-botao iv-primario" id="iv-modal-continuar">Continuar editando</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="iv-resposta" id="iv-modal-resultado" role="status"></div>
+                </div>
+                <small>O laboratório utiliza uma interface reduzida. Em telas muito estreitas, a janela ocupa a região disponível sem apresentar o menu lateral.</small>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Comportamento esperado</h2>
+                <ul>
+                    <li>Não encerrar a janela automaticamente após determinado tempo.</li>
+                    <li>Não descartar dados quando o usuário clicar fora da janela.</li>
+                    <li>Preservar o controle Voltar durante a utilização.</li>
+                    <li>Solicitar confirmação antes de descartar informações modificadas.</li>
+                    <li>Permitir movimentação interna quando o conteúdo exceder a altura disponível.</li>
+                    <li>Manter o foco do teclado dentro da janela enquanto estiver aberta.</li>
+                    <li>Tratar a tecla Escape pela mesma lógica de retorno.</li>
+                    <li>Restaurar o foco ao controle de origem após o fechamento.</li>
+                </ul>
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">info</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>Preservar o contexto</h3>
+                        <p>A janela modal deverá concentrar a interação em uma atividade específica, sem provocar a perda inesperada das informações preenchidas.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+</body>
+</html>

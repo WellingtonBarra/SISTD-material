@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>4.3. Notificações | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/menu-lateral.css">
+    <link rel="stylesheet" href="../../css/cabecalho.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+    <script src="../../js/cabecalho.js" defer></script>
+</head>
+
+<body data-modulo="04" data-subtema="03-notificacoes.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-04.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-04.html">Cabeçalho</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Notificações</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 04 · Seção 4.3</span>
+            <h1>Notificações</h1>
+            <p>Representação visual das notificações e comunicação de novos acontecimentos.</p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Finalidade das notificações</h2>
+
+                <p>O acesso às notificações permitirá ao usuário acompanhar acontecimentos relacionados às suas atividades, permissões e responsabilidades dentro do SISTID.</p>
+
+                <p>O símbolo deverá permanecer na região direita do cabeçalho, imediatamente antes do grupo de identificação do perfil.</p>
+
+                <p>Será utilizado o Material Symbol notifications, em vermelho institucional, mantendo sua posição e suas dimensões independentemente da quantidade de notificações disponíveis.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Estados visuais</h2>
+
+                <div class="grade grade-2">
+                    <div class="caixa coluna">
+                        <div class="linha">
+                            <span class="material-symbols-rounded texto-vermelho" style="font-size:36px">notifications</span>
+                        </div>
+
+                        <h3>Sem novas notificações</h3>
+                        <p>O símbolo permanece em seu estado normal, sem elementos adicionais.</p>
+                    </div>
+
+                    <div class="caixa coluna">
+                        <div style="position:relative;width:42px">
+                            <span class="material-symbols-rounded texto-vermelho" style="font-size:36px">notifications</span>
+                            <span style="position:absolute;top:2px;right:4px;width:9px;height:9px;background:var(--amarelo);border-radius:50%;border:1px solid var(--superficie)"></span>
+                        </div>
+
+                        <h3>Novas notificações</h3>
+                        <p>Um pequeno ponto amarelo indica a existência de acontecimentos ainda não lidos.</p>
+                    </div>
+                </div>
+
+                <p>O destaque deverá permanecer discreto. Não será necessário utilizar movimentos repetitivos, alterações excessivas de tamanho ou contadores de grandes dimensões para chamar a atenção.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Laboratório de notificações</h2>
+
+                <p>Clique no sino para abrir a lista. Selecione uma notificação para marcá-la como lida ou utilize a ação que permite marcar todas.</p>
+
+                <div data-laboratorio class="coluna">
+                    <div class="cabecalho-laboratorio">
+                        <div id="cabecalho-notificacoes" data-cabecalho></div>
+                        <div class="cabecalho-laboratorio-corpo" style="min-height:330px">
+                            <h3>Visão geral</h3>
+                            <div class="caixa coluna">
+                                <small>Notificações não lidas</small>
+                                <div class="indicador-valor" data-total-nao-lidas>2</div>
+                            </div>
+                            <p>Utilize o sino para consultar os acontecimentos disponíveis nesta demonstração.</p>
+                        </div>
+                    </div>
+
+                    <div class="demonstracao-controles">
+                        <button type="button" class="botao botao-primario" id="adicionar-notificacao">
+                            <span class="material-symbols-rounded">add</span>
+                            Simular nova notificação
+                        </button>
+
+                        <button type="button" class="botao botao-secundario" id="restaurar-notificacoes">
+                            <span class="material-symbols-rounded">restart_alt</span>
+                            Restaurar
+                        </button>
+                    </div>
+
+                    <p data-opcao-selecionada aria-live="polite"></p>
+                </div>
+
+                <small>Os acontecimentos apresentados são fictícios. O painel constitui uma sugestão de organização, não uma determinação sobre todas as funcionalidades de notificações do SISTID.</small>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Notificação e Toast não são a mesma coisa</h2>
+
+                <div class="grade grade-2">
+                    <div class="caixa coluna">
+                        <span class="material-symbols-rounded texto-vermelho" style="font-size:32px">notifications</span>
+
+                        <h3>Notificação</h3>
+                        <p>Comunica um acontecimento que poderá ser consultado posteriormente.</p>
+                        <small>Exemplo: um novo material foi disponibilizado.</small>
+                    </div>
+
+                    <div class="caixa coluna" style="background:var(--amarelo-claro)">
+                        <span class="material-symbols-rounded texto-vermelho" style="font-size:32px">chat_bubble</span>
+
+                        <h3>Toast</h3>
+                        <p>Comunica temporariamente o resultado de uma interação ou uma informação imediata.</p>
+                        <small>Exemplo: alterações salvas com sucesso.</small>
+                    </div>
+                </div>
+
+                <p>Uma notificação deverá permanecer acessível conforme as regras de funcionamento do sistema. O Toast, que será abordado no Módulo 05, é uma mensagem temporária que desaparece após seu período de exibição.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Hierarquia e comportamento</h2>
+
+                <ul>
+                    <li>Preservar a posição do símbolo no cabeçalho.</li>
+                    <li>Utilizar o vermelho institucional para o sino.</li>
+                    <li>Utilizar o amarelo para indicar notificações ainda não lidas.</li>
+                    <li>Evitar destaques que prejudiquem a concentração do usuário.</li>
+                    <li>Manter a distinção entre acontecimentos lidos e não lidos.</li>
+                    <li>Comunicar o estado também por texto, sem depender exclusivamente da cor.</li>
+                </ul>
+
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">lightbulb</span>
+
+                    <div class="nota-didatica-conteudo">
+                        <h3>Informar sem interromper</h3>
+                        <p>Uma notificação deverá tornar um acontecimento perceptível sem competir desnecessariamente com a atividade que o usuário está realizando.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+</body>
+</html>

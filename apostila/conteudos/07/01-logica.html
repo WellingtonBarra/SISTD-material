@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>7.1. Lógica de preenchimento | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/componentes-visuais.css">
+    <link rel="stylesheet" href="../../css/interacoes.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+    <script src="../../js/interacoes.js" defer></script>
+</head>
+
+<body data-modulo="07" data-subtema="01-logica.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-07.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-07.html">Componentes visuais III</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Lógica de preenchimento</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 07 · Seção 7.1</span>
+            <h1>Lógica de preenchimento</h1>
+            <p>Organização das informações solicitadas e construção de uma sequência compreensível de interação.</p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Compreender a atividade antes de construir a interface</h2>
+                <p>Um formulário não deverá ser construído simplesmente reunindo todos os campos disponíveis em um banco de dados. Sua organização deverá considerar a finalidade da atividade, as informações necessárias e a sequência pela qual o usuário poderá fornecê-las.</p>
+                <p>O usuário deverá compreender o que está realizando, quais informações são necessárias e qual será o resultado da ação antes de concluir o preenchimento.</p>
+                <p>O desenvolvedor deverá identificar as dependências entre as informações. Alguns campos poderão depender de escolhas anteriores e não precisarão permanecer visíveis em todas as situações.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Sequência de interação</h2>
+                <div class="iv-laboratorio">
+                    <div class="iv-caixa">
+                        <span class="material-symbols-rounded texto-vermelho">visibility</span>
+                        <h3 class="iv-subtitulo">01. Identificação</h3>
+                        <p>Apresentar um título objetivo e explicar a finalidade da atividade quando necessário.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <span class="material-symbols-rounded texto-vermelho">edit_note</span>
+                        <h3 class="iv-subtitulo">02. Preenchimento</h3>
+                        <p>Solicitar informações em grupos relacionados, utilizando controles compatíveis com cada tipo de dado.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <span class="material-symbols-rounded texto-vermelho">fact_check</span>
+                        <h3 class="iv-subtitulo">03. Verificação</h3>
+                        <p>Identificar informações incompletas, inválidas ou incompatíveis e permitir sua correção.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <span class="material-symbols-rounded texto-vermelho">touch_app</span>
+                        <h3 class="iv-subtitulo">04. Decisão</h3>
+                        <p>Disponibilizar ações claras de conclusão, alteração ou cancelamento.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <span class="material-symbols-rounded texto-vermelho">check_circle</span>
+                        <h3 class="iv-subtitulo">05. Retorno</h3>
+                        <p>Comunicar o resultado efetivo da operação, distinguindo sucesso, falha e processamento.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Agrupamento lógico</h2>
+                <div class="comparacao">
+                    <div class="comparacao-item correto">
+                        <div class="iv-caixa">
+                            <h3 class="iv-subtitulo">Identificação da formação</h3>
+                            <div class="iv-campo">
+                                <span class="iv-rotulo">Nome</span>
+                                <div class="iv-entrada">Formação territorial</div>
+                            </div>
+                            <div class="iv-campo">
+                                <span class="iv-rotulo">Modalidade</span>
+                                <div class="iv-entrada">Presencial</div>
+                            </div>
+                            <div class="iv-divisor"></div>
+                            <h3 class="iv-subtitulo">Organização da turma</h3>
+                            <div class="iv-campo">
+                                <span class="iv-rotulo">Quantidade de vagas</span>
+                                <div class="iv-entrada">30</div>
+                            </div>
+                        </div>
+                        <div class="comparacao-rotulo">Adequado</div>
+                        <p>Informações relacionadas permanecem agrupadas.</p>
+                    </div>
+                    <div class="comparacao-item incorreto">
+                        <div class="iv-caixa">
+                            <div class="iv-entrada">30 vagas</div>
+                            <div class="iv-entrada">Formação territorial</div>
+                            <div class="iv-entrada">Presencial</div>
+                            <div class="iv-entrada">Outras informações</div>
+                        </div>
+                        <div class="comparacao-rotulo">Inadequado</div>
+                        <p>Informações misturadas e apresentadas sem identificação suficiente.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Laboratório de preenchimento em etapas</h2>
+                <p>Experimente preencher uma formação. A demonstração permite avançar, retornar e revisar as informações sem perder os dados preenchidos nas etapas anteriores.</p>
+                <div class="iv-laboratorio">
+                    <div class="iv-etapas">
+                        <div class="iv-etapa ativa" data-iv-etapa><span class="iv-etapa-numero">1</span> Identificação</div>
+                        <div class="iv-etapa" data-iv-etapa><span class="iv-etapa-numero">2</span> Organização</div>
+                        <div class="iv-etapa" data-iv-etapa><span class="iv-etapa-numero">3</span> Revisão</div>
+                    </div>
+                    <form id="iv-logica-form" class="iv-caixa" novalidate>
+                        <div class="iv-coluna" data-iv-passo>
+                            <h3 class="iv-titulo">Identificação da formação</h3>
+                            <div class="iv-campo">
+                                <label for="iv-logica-nome">Nome da formação *</label>
+                                <input class="iv-entrada" id="iv-logica-nome" required maxlength="100" placeholder="Ex.: Formação territorial">
+                            </div>
+                            <div class="iv-campo">
+                                <label for="iv-logica-tipo">Modalidade *</label>
+                                <select class="iv-entrada" id="iv-logica-tipo" required>
+                                    <option value="">Selecione</option>
+                                    <option>Presencial</option>
+                                    <option>Remota</option>
+                                    <option>Híbrida</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="iv-coluna" data-iv-passo hidden>
+                            <h3 class="iv-titulo">Organização da turma</h3>
+                            <div class="iv-campo">
+                                <label for="iv-logica-vagas">Quantidade de vagas *</label>
+                                <input class="iv-entrada" type="number" id="iv-logica-vagas" min="1" max="500" required>
+                            </div>
+                        </div>
+                        <div class="iv-coluna" data-iv-passo hidden>
+                            <h3 class="iv-titulo">Revise as informações</h3>
+                            <div class="iv-resposta" id="iv-logica-revisao"></div>
+                            <p class="iv-texto">Retorne às etapas anteriores se precisar modificar alguma informação.</p>
+                        </div>
+                        <div class="iv-acoes">
+                            <button type="button" class="iv-botao iv-terciario" id="iv-logica-voltar" hidden>Voltar</button>
+                            <button type="button" class="iv-botao iv-primario" id="iv-logica-avancar">Continuar</button>
+                            <button type="submit" class="iv-botao iv-primario" id="iv-logica-concluir" hidden>Concluir</button>
+                        </div>
+                    </form>
+                    <div class="iv-resposta" id="iv-logica-resultado" role="status"></div>
+                    <div class="iv-linha">
+                        <button type="button" class="iv-botao iv-secundario" id="iv-logica-restaurar">Restaurar</button>
+                    </div>
+                </div>
+                <small>O preenchimento em etapas é uma possibilidade de organização para atividades extensas. Formulários simples não precisam ser divididos artificialmente.</small>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Redução de esforço desnecessário</h2>
+                <ul>
+                    <li>Solicitar somente informações necessárias à atividade.</li>
+                    <li>Evitar solicitar novamente dados já disponíveis e confirmados.</li>
+                    <li>Apresentar campos dependentes quando forem pertinentes.</li>
+                    <li>Preservar informações durante a correção de erros.</li>
+                    <li>Permitir retorno e revisão antes de ações relevantes.</li>
+                    <li>Identificar claramente o resultado da operação.</li>
+                </ul>
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">lightbulb</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>Organizar antes de implementar</h3>
+                        <p>A interface deverá acompanhar a lógica da atividade, e não simplesmente reproduzir a estrutura interna do sistema.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+</body>
+</html>

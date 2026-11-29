@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>4.2. Indicador de localização | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/menu-lateral.css">
+    <link rel="stylesheet" href="../../css/cabecalho.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+    <script src="../../js/cabecalho.js" defer></script>
+</head>
+
+<body data-modulo="04" data-subtema="02-localizacao.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-04.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-04.html">Cabeçalho</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Indicador de localização</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 04 · Seção 4.2</span>
+            <h1>Indicador de localização</h1>
+            <p>Identificação textual da página atual e representação de suas subdivisões.</p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Reconhecimento da localização</h2>
+
+                <p>O indicador de localização informa ao usuário qual região do sistema está sendo utilizada. Ele deverá corresponder à página efetivamente acessada e manter relação direta com o estado selecionado do menu lateral.</p>
+
+                <p>Sua composição será exclusivamente textual, utilizando o nome da página principal e, quando existente, o nome da subpágina. Não deverão ser acrescentados símbolos, setas ou elementos decorativos.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Composição do indicador</h2>
+
+                <div class="demonstracao-visual coluna">
+                    <svg viewBox="0 0 600 165" role="img" aria-label="Anatomia do indicador de localização">
+                        <rect x="12" y="15" width="576" height="135" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                        <text x="36" y="70" font-size="26" font-weight="400" fill="#1E1E1E">Formação</text>
+                        <text x="166" y="70" font-size="26" fill="#656565">·</text>
+                        <text x="191" y="70" font-size="26" font-weight="500" fill="#A0191E">Cursos</text>
+                        <path d="M90 83 V108 M170 83 V108 M238 83 V108" stroke="#A0191E" stroke-dasharray="3 3"/>
+                        <text x="36" y="126" font-size="11" fill="#656565">Página principal</text>
+                        <text x="148" y="126" font-size="11" fill="#656565">Ponto</text>
+                        <text x="208" y="126" font-size="11" fill="#656565">Subpágina</text>
+                    </svg>
+
+                    <small>Representação ampliada para identificação dos elementos.</small>
+                </div>
+
+                <div class="tabela-container">
+                    <table class="tabela-didatica">
+                        <thead><tr><th>Elemento</th><th>Padronização</th></tr></thead>
+                        <tbody>
+                            <tr><td>Página principal</td><td>14 px · Regular · #1E1E1E</td></tr>
+                            <tr><td>Separador</td><td>Ponto médio (·)</td></tr>
+                            <tr><td>Página atual</td><td>14 px · Medium · #A0191E</td></tr>
+                            <tr><td>Espaçamento entre elementos</td><td>8 px como referência</td></tr>
+                            <tr><td>Alinhamento</td><td>À esquerda</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>Quando não houver uma subpágina, somente o nome da página acessada será apresentado. O separador deverá ser removido juntamente com o elemento inexistente.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Experimente construir um indicador</h2>
+
+                <p>Altere os campos para observar a relação entre o nome da página, a subpágina e o separador.</p>
+
+                <div class="cabecalho-laboratorio" data-laboratorio>
+                    <div id="cabecalho-localizacao" data-cabecalho data-interativo="false"></div>
+
+                    <div class="cabecalho-laboratorio-corpo">
+                        <div class="campo">
+                            <label for="pagina-principal">Página principal</label>
+                            <input class="entrada" id="pagina-principal" maxlength="40" value="Formação">
+                        </div>
+
+                        <label class="linha">
+                            <input type="checkbox" id="possui-subpagina" checked style="accent-color:var(--vermelho)">
+                            Possui subpágina
+                        </label>
+
+                        <div class="campo">
+                            <label for="pagina-secundaria">Subpágina</label>
+                            <input class="entrada" id="pagina-secundaria" maxlength="40" value="Visão geral">
+                        </div>
+
+                        <div class="linha">
+                            <button type="button" class="botao botao-secundario" id="restaurar-localizacao">
+                                <span class="material-symbols-rounded">restart_alt</span>
+                                Restaurar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Exemplos adequados e inadequados</h2>
+
+                <div class="comparacao">
+                    <div class="comparacao-item correto">
+                        <div class="caixa coluna">
+                            <span style="color:var(--vermelho);font-weight:500">Visão geral</span>
+                            <hr style="margin:0">
+                            <span>Formação · <span style="color:var(--vermelho);font-weight:500">Cursos</span></span>
+                            <hr style="margin:0">
+                            <span>Projetos · <span style="color:var(--vermelho);font-weight:500">Registros</span></span>
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">check_circle</span>
+                            Adequado
+                        </div>
+
+                        <p>Identificação textual consistente, com destaque para a localização atual.</p>
+                    </div>
+
+                    <div class="comparacao-item incorreto">
+                        <div class="caixa coluna">
+                            <span class="linha">
+                                <span class="material-symbols-rounded">home</span>
+                                Visão geral
+                            </span>
+                            <hr style="margin:0">
+                            <span>Formação / Cursos</span>
+                            <hr style="margin:0">
+                            <span>Início > Projetos > Registros</span>
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">cancel</span>
+                            Inadequado
+                        </div>
+
+                        <p>Introdução de símbolos, separadores diferentes e níveis não previstos na composição.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Coerência com a navegação</h2>
+
+                <p>A informação exibida deverá ser atualizada sempre que o usuário acessar outro destino. A seleção do menu, o endereço da página e o indicador do cabeçalho não deverão apresentar informações contraditórias.</p>
+
+                <p>O indicador não substitui o título principal da área de conteúdo. Embora ambos possam apresentar o mesmo nome, possuem funções diferentes: um orienta a localização e o outro introduz o conteúdo.</p>
+
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">info</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>Localização, não decoração</h3>
+                        <p>O indicador deverá comunicar onde o usuário está, sem transformar o cabeçalho em uma segunda região de navegação.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+</body>
+</html>

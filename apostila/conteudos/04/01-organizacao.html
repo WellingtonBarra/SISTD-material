@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>4.1. Organização e dimensões | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/menu-lateral.css">
+    <link rel="stylesheet" href="../../css/cabecalho.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+    <script src="../../js/cabecalho.js" defer></script>
+</head>
+
+<body data-modulo="04" data-subtema="01-organizacao.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-04.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-04.html">Cabeçalho</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Organização e dimensões</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 04 · Seção 4.1</span>
+            <h1>Organização e dimensões</h1>
+            <p>Distribuição horizontal, permanência estrutural e organização dos controles gerais.</p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Finalidade do cabeçalho</h2>
+                <p>O cabeçalho constitui uma das regiões permanentes da interface do SISTID. Sua finalidade é apresentar a localização atual do usuário e disponibilizar os controles gerais relacionados às notificações e ao perfil.</p>
+                <p>Independentemente do módulo acessado, essa região deverá preservar sua estrutura, suas dimensões e sua identidade cromática. A alteração do conteúdo não deverá modificar a organização fundamental do cabeçalho.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Organização horizontal</h2>
+                <p>Os componentes serão distribuídos em dois grupos, posicionados nas extremidades esquerda e direita da região disponível.</p>
+
+                <div class="cabecalho-laboratorio" data-laboratorio>
+                    <div id="cabecalho-organizacao" data-cabecalho data-interativo="false"></div>
+                    <div class="cabecalho-laboratorio-corpo">
+                        <div class="grade grade-2">
+                            <div class="caixa coluna">
+                                <h3 style="font-size:18px;font-weight:500">Extremidade esquerda</h3>
+                                <p>Identificação textual da página e, quando existente, da subpágina acessada.</p>
+                            </div>
+                            <div class="caixa coluna">
+                                <h3 style="font-size:18px;font-weight:500">Extremidade direita</h3>
+                                <p>Notificações, avatar, nome, função e opções adicionais do perfil.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <small>Representação da estrutura do cabeçalho. Os controles desta primeira demonstração são apenas ilustrativos.</small>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Dimensões fundamentais</h2>
+
+                <div class="cabecalho-medidas">
+                    <div class="cabecalho-medida">
+                        <small>Altura desktop</small>
+                        <div class="cabecalho-medida-valor">75 px</div>
+                        <small>Referência estrutural</small>
+                    </div>
+
+                    <div class="cabecalho-medida">
+                        <small>Margens horizontais</small>
+                        <div class="cabecalho-medida-valor">24 px</div>
+                        <small>Espaçamento interno</small>
+                    </div>
+
+                    <div class="cabecalho-medida">
+                        <small>Altura mobile</small>
+                        <div class="cabecalho-medida-valor">64 px</div>
+                        <small>Estrutura compactada</small>
+                    </div>
+                </div>
+
+                <div class="tabela-container">
+                    <table class="tabela-didatica">
+                        <thead>
+                            <tr><th>Propriedade</th><th>Referência</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Fundo</td><td>#FDF8F2</td></tr>
+                            <tr><td>Contorno inferior</td><td>1 px · #DFD4C5</td></tr>
+                            <tr><td>Largura</td><td>Espaço restante após o menu</td></tr>
+                            <tr><td>Distância entre notificações e perfil</td><td>24 px</td></tr>
+                            <tr><td>Tamanho dos símbolos</td><td>24 px</td></tr>
+                            <tr><td>Diâmetro do avatar</td><td>40 px</td></tr>
+                            <tr><td>Distância entre avatar e texto</td><td>12 px</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>As dimensões internas são referências de composição e deverão ser adaptadas quando a largura disponível não permitir sua manutenção, sem modificar a hierarquia dos elementos.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>O que deverá ser evitado</h2>
+
+                <div class="comparacao">
+                    <div class="comparacao-item correto">
+                        <div class="caixa" style="padding:12px">
+                            <div class="linha" style="flex-wrap:nowrap">
+                                <span style="font-size:12px">Formação · Cursos</span>
+                                <span class="espacador"></span>
+                                <span class="material-symbols-rounded texto-vermelho">notifications</span>
+                                <span class="cabecalho-modelo-avatar" style="width:30px;height:30px;font-size:10px">MS</span>
+                                <span class="material-symbols-rounded">more_vert</span>
+                            </div>
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">check_circle</span>
+                            Adequado
+                        </div>
+
+                        <p>Controles essenciais, alinhados e sem elementos adicionais.</p>
+                    </div>
+
+                    <div class="comparacao-item incorreto">
+                        <div class="caixa" style="padding:12px">
+                            <div class="linha">
+                                <img src="../../../assets/logovermelha.png" alt="Exemplo de logotipo repetido indevidamente" style="width:90px">
+                                <span style="font-size:18px;font-weight:600;color:var(--vermelho)">Cursos</span>
+                                <span style="background:var(--amarelo-claro);padding:6px;border-radius:7px">Conectado</span>
+                                <span class="material-symbols-rounded">notifications</span>
+                            </div>
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">cancel</span>
+                            Inadequado
+                        </div>
+
+                        <p>Repetição da marca, excesso de informações e competição visual.</p>
+                    </div>
+                </div>
+
+                <ul>
+                    <li>Não repetir o logotipo presente no menu lateral.</li>
+                    <li>Não adicionar indicadores de conexão à estrutura padronizada.</li>
+                    <li>Não centralizar os grupos de componentes.</li>
+                    <li>Não utilizar sombras, degradês ou efeitos decorativos.</li>
+                    <li>Não transformar o cabeçalho em uma área de indicadores.</li>
+                    <li>Não envolver todo o perfil em uma caixa adicional.</li>
+                </ul>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Permanência durante a rolagem</h2>
+
+                <p>Experimente movimentar verticalmente o conteúdo da demonstração. Observe que o cabeçalho continua na mesma posição.</p>
+
+                <div class="cabecalho-laboratorio cabecalho-laboratorio-rolagem" tabindex="0" aria-label="Demonstração de rolagem">
+                    <div id="cabecalho-rolagem" data-cabecalho data-interativo="false"></div>
+
+                    <div class="cabecalho-laboratorio-corpo">
+                        <h3>Visão geral</h3>
+
+                        <div class="indicador-exemplo">
+                            <span class="indicador-label">Participantes cadastrados</span>
+                            <div class="indicador-valor">128</div>
+                        </div>
+
+                        <div class="indicador-exemplo">
+                            <span class="indicador-label">Formações realizadas</span>
+                            <div class="indicador-valor">46</div>
+                        </div>
+
+                        <div class="indicador-exemplo">
+                            <span class="indicador-label">Materiais disponíveis</span>
+                            <div class="indicador-valor">86</div>
+                        </div>
+
+                        <div class="caixa coluna">
+                            <h4>Atividades recentes</h4>
+                            <p>Formação territorial e comunitária.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <small>Dados fictícios, utilizados exclusivamente para a demonstração da estrutura.</small>
+
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">info</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>Uma referência permanente</h3>
+                        <p>O usuário deverá conseguir identificar sua localização e acessar os controles gerais independentemente da posição de rolagem do conteúdo.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+</body>
+</html>

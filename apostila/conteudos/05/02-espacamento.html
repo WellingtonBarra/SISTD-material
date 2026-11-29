@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>5.2. Hierarquia cromática e espaçamento | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/componentes-visuais.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+    <script src="../../js/componentes-visuais.js" defer></script>
+</head>
+
+<body data-modulo="05" data-subtema="02-espacamento.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-05.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-05.html">Componentes visuais II</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Hierarquia cromática e espaçamento</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 05 · Seção 5.2</span>
+            <h1>Hierarquia cromática e espaçamento</h1>
+            <p>Relações entre cor, proximidade, agrupamento e continuidade da leitura.</p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>A cor como instrumento de hierarquia</h2>
+
+                <p>Além do tamanho e do peso tipográfico, a cor permite estabelecer relações de importância entre as informações. A utilização de tonalidades diferentes deverá acompanhar a finalidade do texto, e não preferências decorativas individuais.</p>
+
+                <div class="cv-caixa" style="gap:24px">
+                    <div class="cv-coluna" style="gap:6px">
+                        <div class="cv-titulo-principal">Informações importantes</div>
+                        <p class="cv-texto">Vermelho institucional — #A0191E</p>
+                    </div>
+
+                    <div class="cv-divisor"></div>
+
+                    <div class="cv-coluna" style="gap:6px">
+                        <div class="cv-subtitulo">Subtítulos e identificação de grupos</div>
+                        <p class="cv-texto">Preto institucional — #1E1E1E</p>
+                    </div>
+
+                    <div class="cv-divisor"></div>
+
+                    <div class="cv-coluna" style="gap:6px">
+                        <div class="cv-texto">Descrições, observações e informações complementares.</div>
+                        <small>Variação mais clara do preto — #656565</small>
+                    </div>
+                </div>
+
+                <p>Essa distribuição cromática corresponde às superfícies claras do sistema. Em caixas personalizadas, as cores dos textos deverão ser adaptadas para preservar contraste e legibilidade.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Proximidade e agrupamento</h2>
+
+                <p>Elementos próximos tendem a ser percebidos como pertencentes ao mesmo grupo. Elementos separados por uma distância maior tendem a ser interpretados como informações distintas.</p>
+
+                <p>Por essa razão, a distância entre um subtítulo e sua descrição deverá ser menor que a distância entre grupos independentes de informação.</p>
+
+                <div class="comparacao">
+                    <div class="comparacao-item correto">
+                        <div class="cv-caixa" style="gap:24px">
+
+                            <div class="cv-coluna" style="gap:6px">
+                                <h3 class="cv-subtitulo">Formação territorial</h3>
+                                <p class="cv-texto">Atividade de acompanhamento comunitário.</p>
+                            </div>
+
+                            <div class="cv-coluna" style="gap:6px">
+                                <h3 class="cv-subtitulo">Gestão de registros</h3>
+                                <p class="cv-texto">Organização dos documentos disponíveis.</p>
+                            </div>
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">check_circle</span>
+                            Adequado
+                        </div>
+                        <p>A proximidade demonstra quais informações estão relacionadas.</p>
+                    </div>
+
+                    <div class="comparacao-item incorreto">
+                        <div class="cv-caixa" style="gap:6px">
+                            <h3 class="cv-subtitulo">Formação territorial</h3>
+                            <div style="height:18px"></div>
+                            <p class="cv-texto">Atividade de acompanhamento comunitário.</p>
+                            <h3 class="cv-subtitulo">Gestão de registros</h3>
+                            <div style="height:18px"></div>
+                            <p class="cv-texto">Organização dos documentos disponíveis.</p>
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">cancel</span>
+                            Inadequado
+                        </div>
+                        <p>As distâncias dificultam a identificação dos grupos relacionados.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Referências de espaçamento</h2>
+
+                <div class="tabela-container">
+                    <table class="tabela-didatica">
+                        <thead>
+                            <tr><th>Relação entre elementos</th><th>Distância sugerida</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Nome e função do perfil</td><td>4 px</td></tr>
+                            <tr><td>Subtítulo e descrição</td><td>4–8 px</td></tr>
+                            <tr><td>Título e subtítulo relacionado</td><td>8 px</td></tr>
+                            <tr><td>Parágrafos relacionados</td><td>12 px</td></tr>
+                            <tr><td>Grupos de informações</td><td>16–24 px</td></tr>
+                            <tr><td>Caixas de informação</td><td>16 px</td></tr>
+                            <tr><td>Seções independentes</td><td>24–32 px</td></tr>
+                            <tr><td>Altura de linha dos textos gerais</td><td>1,5 como referência</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>Os espaçamentos poderão ser ajustados conforme as características dos componentes, desde que a relação entre proximidade e separação seja preservada.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Laboratório de proximidade</h2>
+
+                <p>Modifique separadamente a distância entre os textos de cada grupo e a distância entre os grupos independentes.</p>
+
+                <div class="cv-laboratorio">
+                    <div class="campo">
+                        <label for="cv-distancia-interna">Distância interna: <span id="cv-valor-interno">6 px</span></label>
+                        <input class="cv-faixa-controle" type="range" id="cv-distancia-interna" min="0" max="40" value="6">
+                    </div>
+
+                    <div class="campo">
+                        <label for="cv-distancia-externa">Distância entre grupos: <span id="cv-valor-externo">24 px</span></label>
+                        <input class="cv-faixa-controle" type="range" id="cv-distancia-externa" min="0" max="56" value="24">
+                    </div>
+
+                    <div class="cv-caixa cv-espacamento-amostra" id="cv-espacamento-amostra">
+                        <div class="cv-coluna" data-grupo-texto>
+                            <h3 class="cv-subtitulo">Informações da formação</h3>
+                            <p class="cv-texto">Atividade destinada ao desenvolvimento de competências relacionadas à gestão territorial.</p>
+                        </div>
+
+                        <div class="cv-coluna" data-grupo-texto>
+                            <h3 class="cv-subtitulo">Público participante</h3>
+                            <p class="cv-texto">Participantes vinculados às atividades de formação da comunidade.</p>
+                        </div>
+
+                        <div class="cv-coluna" data-grupo-texto>
+                            <h3 class="cv-subtitulo">Documentação</h3>
+                            <p class="cv-texto">Registros e materiais disponibilizados durante o período de realização.</p>
+                        </div>
+                    </div>
+
+                    <div class="cv-caixa">
+                        <p class="cv-texto" id="cv-estado-espacamento" aria-live="polite"></p>
+                    </div>
+
+                    <div class="linha">
+                        <button class="botao botao-secundario" type="button" id="cv-restaurar-espacamento">
+                            <span class="material-symbols-rounded">restart_alt</span>
+                            Restaurar
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Contraste e continuidade</h2>
+
+                <p>A redução da importância visual de uma informação não deverá comprometer sua leitura. Textos secundários precisam permanecer legíveis, mesmo quando utilizam uma variação mais clara da cor preta.</p>
+
+                <p>As margens e os espaçamentos deverão contribuir para separar os grupos de informações sem produzir espaços vazios excessivos ou uma aparência fragmentada.</p>
+
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">info</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>O espaço também comunica</h3>
+                        <p>Organizar as distâncias entre os elementos é uma maneira de orientar a interpretação das informações sem acrescentar novos componentes visuais.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+</body>
+</html>

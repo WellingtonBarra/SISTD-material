@@ -1,0 +1,138 @@
+
+body.pagina-capa {
+    background: var(--vermelho);
+    color: var(--creme);
+}
+
+.capa {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 34%;
+    min-height: 100dvh;
+}
+
+.capa-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 64px;
+    min-width: 0;
+    padding: 56px 64px 40px;
+}
+
+.capa-identidade {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: var(--espaco-5);
+}
+
+.capa-logo {
+    width: 280px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.capa-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--espaco-5);
+    max-width: 760px;
+}
+
+.capa-categoria {
+    color: var(--amarelo);
+    font-size: 13px;
+    font-weight: var(--medium);
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+.capa h1 {
+    font-size: clamp(38px, 5vw, 76px);
+    line-height: 1.08;
+    font-weight: var(--semibold);
+    color: var(--creme);
+    letter-spacing: -1.5px;
+}
+
+.capa-descricao {
+    font-size: clamp(16px, 1.5vw, 20px);
+    font-weight: var(--regular);
+    color: var(--creme);
+    max-width: 580px;
+    line-height: 1.6;
+}
+
+.capa-acesso {
+    margin-top: var(--espaco-3);
+    min-height: 48px;
+    padding: 12px 22px;
+    gap: var(--espaco-5);
+}
+
+.capa-informacoes {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: var(--espaco-6);
+    width: 100%;
+    border-top: 1px solid rgba(250, 240, 225, 0.25);
+    padding-top: var(--espaco-6);
+}
+
+.capa-autoria {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaco-1);
+}
+
+.capa-autoria-label {
+    color: var(--amarelo);
+    font-size: var(--texto-minimo);
+}
+
+.capa-autor {
+    color: var(--creme);
+    font-size: var(--texto-medio);
+    font-weight: var(--medium);
+}
+
+.capa-instituicao {
+    color: var(--creme);
+    font-size: var(--texto-minimo);
+    line-height: 1.6;
+}
+
+.capa-edicao {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--espaco-1);
+}
+
+.capa-edicao strong {
+    color: var(--amarelo);
+    font-weight: var(--medium);
+}
+
+.capa-edicao span {
+    font-size: var(--texto-minimo);
+    color: var(--creme);
+}
+
+.capa-grafismo {
+    min-height: 100%;
+    background-color: var(--vermelho-escuro);
+    background-image: url('../../assets/Posse Plena - Sistema de Inteligência Socioterritorial - Background 1.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.pagina-capa a:focus-visible {
+    outline-color: var(--amarelo);
+}

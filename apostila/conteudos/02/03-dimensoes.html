@@ -1,0 +1,584 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>2.3. Dimensões e margens | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+</head>
+
+<body data-modulo="02" data-subtema="03-dimensoes.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-02.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-02.html">Layout</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Dimensões e margens</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 02 · Seção 2.3</span>
+            <h1>Dimensões e margens</h1>
+            <p>
+                Definição dos limites espaciais e das proporções
+                fundamentais da estrutura compartilhada.
+            </p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Dimensões estruturais</h2>
+
+                <p>
+                    A padronização das dimensões permite que o menu
+                    lateral e o cabeçalho permaneçam visualmente
+                    consistentes durante a navegação entre os módulos.
+                </p>
+
+                <p>
+                    Enquanto essas regiões possuem dimensões
+                    previamente estabelecidas, a área de conteúdo
+                    deverá ocupar o espaço restante da interface.
+                </p>
+
+                <div class="grade grade-2">
+
+                    <div class="indicador-exemplo">
+                        <span class="indicador-label">Largura do menu lateral</span>
+                        <div class="indicador-valor">258 px</div>
+                        <span class="indicador-descricao">Referência para computadores.</span>
+                    </div>
+
+                    <div class="indicador-exemplo">
+                        <span class="indicador-label">Altura do cabeçalho</span>
+                        <div class="indicador-valor">75 px</div>
+                        <span class="indicador-descricao">Referência para computadores.</span>
+                    </div>
+
+                    <div class="indicador-exemplo">
+                        <span class="indicador-label">Altura do menu</span>
+                        <div class="indicador-valor">100dvh</div>
+                        <span class="indicador-descricao">Altura disponível da janela do navegador.</span>
+                    </div>
+
+                    <div class="indicador-exemplo">
+                        <span class="indicador-label">Área de conteúdo</span>
+                        <div class="indicador-valor" style="font-size:30px">Flexível</div>
+                        <span class="indicador-descricao">Ocupação do espaço restante.</span>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Representação das dimensões</h2>
+
+                <figure class="figura-didatica">
+
+                    <div class="figura-conteudo">
+
+                        <svg viewBox="0 0 720 440" role="img" aria-label="Esquema de dimensões do layout">
+
+                            <defs>
+                                <marker id="seta-dimensao" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+                                    <path d="M0 0 L10 5 L0 10 Z" fill="#A0191E"/>
+                                </marker>
+                            </defs>
+
+                            <rect x="48" y="50" width="610" height="350" fill="#FAF0E1" stroke="#DFD4C5"/>
+
+                            <rect x="48" y="50" width="145" height="350" fill="#A0191E"/>
+
+                            <rect x="193" y="50" width="465" height="44" fill="#FDF8F2" stroke="#DFD4C5"/>
+
+                            <rect x="218" y="115" width="415" height="271" stroke="#A0191E" stroke-dasharray="5 5" fill="none"/>
+
+                            <line x1="48" y1="24" x2="193" y2="24" stroke="#A0191E" marker-start="url(#seta-dimensao)" marker-end="url(#seta-dimensao)"/>
+
+                            <line x1="48" y1="31" x2="48" y2="50" stroke="#A0191E"/>
+
+                            <line x1="193" y1="31" x2="193" y2="50" stroke="#A0191E"/>
+
+                            <text x="120" y="15" text-anchor="middle" font-size="13" fill="#A0191E">
+                                258 px
+                            </text>
+
+                            <line x1="24" y1="50" x2="24" y2="400" stroke="#A0191E" marker-start="url(#seta-dimensao)" marker-end="url(#seta-dimensao)"/>
+
+                            <text x="13" y="225" transform="rotate(-90 13 225)" text-anchor="middle" font-size="13" fill="#A0191E">
+                                100dvh
+                            </text>
+
+                            <line x1="680" y1="50" x2="680" y2="94" stroke="#A0191E" marker-start="url(#seta-dimensao)" marker-end="url(#seta-dimensao)"/>
+
+                            <text x="699" y="72" transform="rotate(-90 699 72)" text-anchor="middle" font-size="11" fill="#A0191E">
+                                75 px
+                            </text>
+
+                            <text x="67" y="205" font-size="15" font-weight="500" fill="#FAF0E1">
+                                Menu lateral
+                            </text>
+
+                            <text x="208" y="77" font-size="14" fill="#1E1E1E">
+                                Cabeçalho
+                            </text>
+
+                            <text x="237" y="148" font-size="23" font-weight="600" fill="#A0191E">
+                                Área de conteúdo
+                            </text>
+
+                            <text x="237" y="169" font-size="12" fill="#656565">
+                                Dimensões flexíveis
+                            </text>
+
+                            <rect x="230" y="190" width="190" height="70" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+
+                            <rect x="433" y="190" width="188" height="70" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+
+                            <rect x="230" y="274" width="391" height="100" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+
+                            <line x1="193" y1="105" x2="218" y2="105" stroke="#A0191E"/>
+
+                            <text x="205" y="100" text-anchor="middle" font-size="9" fill="#A0191E">
+                                42
+                            </text>
+
+                            <line x1="633" y1="105" x2="658" y2="105" stroke="#A0191E"/>
+
+                            <text x="645" y="100" text-anchor="middle" font-size="9" fill="#A0191E">
+                                42
+                            </text>
+
+                            <text x="425" y="424" text-anchor="middle" font-size="12" fill="#656565">
+                                Margens internas preservadas
+                            </text>
+
+                        </svg>
+
+                    </div>
+
+                    <figcaption>
+                        Representação esquemática das dimensões
+                        estruturais. Os elementos não estão em
+                        escala física de pixels.
+                    </figcaption>
+
+                </figure>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Margens internas</h2>
+
+                <p>
+                    As margens internas estabelecem uma distância
+                    entre os limites da área de conteúdo e os
+                    componentes organizados em seu interior.
+                </p>
+
+                <div class="tabela-container">
+
+                    <table class="tabela-didatica">
+
+                        <thead>
+                            <tr>
+                                <th>Propriedade</th>
+                                <th>Referência desktop</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Margem interna esquerda</td>
+                                <td>42 px</td>
+                            </tr>
+                            <tr>
+                                <td>Margem interna direita</td>
+                                <td>42 px</td>
+                            </tr>
+                            <tr>
+                                <td>Margem interna superior</td>
+                                <td>35 px</td>
+                            </tr>
+                            <tr>
+                                <td>Margem interna inferior</td>
+                                <td>24 px</td>
+                            </tr>
+                            <tr>
+                                <td>Distância de referência entre caixas</td>
+                                <td>16 px</td>
+                            </tr>
+                            <tr>
+                                <td>Espaçamento interno de referência das caixas</td>
+                                <td>20 px</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p>
+                    As margens poderão ser reduzidas em dispositivos
+                    com menor espaço disponível, mas nunca deverão
+                    ser completamente eliminadas.
+                </p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Simulador de dimensões</h2>
+
+                <p>
+                    Altere as dimensões da janela para observar
+                    como o menu, o cabeçalho e a área de conteúdo
+                    se relacionam.
+                </p>
+
+                <div class="demonstracao-visual coluna">
+
+                    <div class="grade grade-2">
+
+                        <div class="campo">
+                            <label for="largura-janela">
+                                Largura:
+                                <span id="valor-largura">1440 px</span>
+                            </label>
+
+                            <input
+                                type="range"
+                                id="largura-janela"
+                                min="320"
+                                max="1920"
+                                step="10"
+                                value="1440"
+                                style="width:100%;accent-color:var(--vermelho)"
+                            >
+                        </div>
+
+                        <div class="campo">
+                            <label for="altura-janela">
+                                Altura:
+                                <span id="valor-altura">900 px</span>
+                            </label>
+
+                            <input
+                                type="range"
+                                id="altura-janela"
+                                min="400"
+                                max="1200"
+                                step="10"
+                                value="900"
+                                style="width:100%;accent-color:var(--vermelho)"
+                            >
+                        </div>
+
+                    </div>
+
+                    <div class="linha">
+
+                        <button class="botao botao-secundario" type="button" data-largura="1440" data-altura="900">
+                            <span class="material-symbols-rounded">desktop_windows</span>
+                            Computador
+                        </button>
+
+                        <button class="botao botao-secundario" type="button" data-largura="768" data-altura="1024">
+                            <span class="material-symbols-rounded">tablet_mac</span>
+                            Tablet
+                        </button>
+
+                        <button class="botao botao-secundario" type="button" data-largura="390" data-altura="844">
+                            <span class="material-symbols-rounded">smartphone</span>
+                            Celular
+                        </button>
+
+                    </div>
+
+                    <svg id="layout-simulador" viewBox="0 0 720 450" role="img" aria-label="Representação proporcional das dimensões selecionadas" style="width:100%;max-height:420px"></svg>
+
+                    <div class="grade grade-2">
+
+                        <div class="caixa coluna">
+                            <small>Menu lateral na estrutura</small>
+                            <div class="indicador-valor" id="medida-menu" style="font-size:26px">258 px</div>
+                        </div>
+
+                        <div class="caixa coluna">
+                            <small>Altura do cabeçalho</small>
+                            <div class="indicador-valor" id="medida-header" style="font-size:26px">75 px</div>
+                        </div>
+
+                        <div class="caixa coluna">
+                            <small>Largura da área de conteúdo</small>
+                            <div class="indicador-valor" id="medida-conteudo" style="font-size:26px">1182 px</div>
+                        </div>
+
+                        <div class="caixa coluna">
+                            <small>Altura da área de conteúdo</small>
+                            <div class="indicador-valor" id="medida-altura-conteudo" style="font-size:26px">825 px</div>
+                        </div>
+
+                    </div>
+
+                    <div class="nota-didatica">
+                        <span class="material-symbols-rounded">info</span>
+                        <div class="nota-didatica-conteudo">
+                            <h3 id="titulo-dispositivo">Estrutura desktop</h3>
+                            <p id="descricao-dispositivo">
+                                O menu permanece visível, enquanto
+                                a área de conteúdo ocupa o espaço restante.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <small>
+                    Os cálculos representam as dimensões externas
+                    das regiões, antes da aplicação das margens internas
+                    e da reserva da barra de rolagem.
+                </small>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Adaptação das dimensões</h2>
+
+                <p>
+                    Em telas menores, a manutenção permanente do
+                    menu lateral reduziria excessivamente o espaço
+                    disponível para a apresentação das informações.
+                </p>
+
+                <p>
+                    Por isso, o menu deverá permanecer inicialmente
+                    recolhido em dispositivos móveis, sendo acessado
+                    por meio do botão de navegação no cabeçalho.
+                </p>
+
+                <div class="tabela-container">
+
+                    <table class="tabela-didatica">
+
+                        <thead>
+                            <tr>
+                                <th>Propriedade</th>
+                                <th>Desktop</th>
+                                <th>Mobile</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Menu lateral</td>
+                                <td>258 px</td>
+                                <td>Recolhido inicialmente</td>
+                            </tr>
+
+                            <tr>
+                                <td>Cabeçalho</td>
+                                <td>75 px</td>
+                                <td>64 px</td>
+                            </tr>
+
+                            <tr>
+                                <td>Margens horizontais</td>
+                                <td>42 px</td>
+                                <td>18 px como referência</td>
+                            </tr>
+
+                            <tr>
+                                <td>Área de conteúdo</td>
+                                <td>Espaço restante</td>
+                                <td>Largura disponível da tela</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p>
+                    O limite de 800 px de largura pode ser utilizado
+                    como referência para a transição entre a
+                    estrutura desktop e a estrutura móvel.
+                </p>
+
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">straighten</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>Dimensões coerentes</h3>
+                        <p>
+                            A adaptação das dimensões deverá preservar
+                            o acesso às funcionalidades e a legibilidade,
+                            sem provocar sobreposição de componentes
+                            ou rolagem horizontal da página.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+    <script>
+        const largura = document.getElementById("largura-janela");
+        const altura = document.getElementById("altura-janela");
+        const svg = document.getElementById("layout-simulador");
+
+        function atualizarDimensoes() {
+            const w = Number(largura.value);
+            const h = Number(altura.value);
+            const mobile = w <= 800;
+
+            const menu = mobile ? 0 : 258;
+            const header = mobile ? 64 : 75;
+            const conteudo = w - menu;
+            const alturaConteudo = h - header;
+
+            const margem = mobile ? 18 : 42;
+            const margemSuperior = mobile ? 25 : 35;
+
+            document.getElementById("valor-largura")
+                .textContent = `${w} px`;
+
+            document.getElementById("valor-altura")
+                .textContent = `${h} px`;
+
+            document.getElementById("medida-menu")
+                .textContent = mobile ? "Recolhido" : "258 px";
+
+            document.getElementById("medida-header")
+                .textContent = `${header} px`;
+
+            document.getElementById("medida-conteudo")
+                .textContent = `${conteudo} px`;
+
+            document.getElementById("medida-altura-conteudo")
+                .textContent = `${alturaConteudo} px`;
+
+            document.getElementById("titulo-dispositivo")
+                .textContent = mobile
+                    ? "Estrutura mobile"
+                    : "Estrutura desktop";
+
+            document.getElementById("descricao-dispositivo")
+                .textContent = mobile
+                    ? "O menu permanece recolhido e poderá ser aberto pelo cabeçalho. O conteúdo ocupa toda a largura disponível."
+                    : "O menu permanece visível, enquanto a área de conteúdo ocupa o espaço restante.";
+
+            const x = menu + margem;
+            const y = header + margemSuperior;
+            const larguraInterna = conteudo - margem * 2;
+            const alturaInterna = h - y - 24;
+
+            const colunas = larguraInterna >= 620 ? 3 : larguraInterna >= 380 ? 2 : 1;
+            const gap = 16;
+            const larguraCaixa = (larguraInterna - gap * (colunas - 1)) / colunas;
+
+            let caixas = "";
+
+            const dados = [
+                ["Participantes", "128"],
+                ["Atividades", "46"],
+                ["Registros", "246"]
+            ];
+
+            dados.forEach((item, i) => {
+                const coluna = i % colunas;
+                const linha = Math.floor(i / colunas);
+
+                const cx = x + coluna * (larguraCaixa + gap);
+                const cy = y + 64 + linha * 104;
+
+                if (cy + 88 <= h - 24) {
+                    caixas += `
+                        <rect x="${cx}" y="${cy}" width="${larguraCaixa}" height="88" rx="7" fill="#FDF8F2" stroke="#DFD4C5"/>
+                        <text x="${cx + 12}" y="${cy + 23}" font-size="13" fill="#656565">${item[0]}</text>
+                        <text x="${cx + 12}" y="${cy + 65}" font-size="32" font-weight="500" fill="#A0191E">${item[1]}</text>
+                    `;
+                }
+            });
+
+            const menuVisual = mobile ? "" : `
+                <rect width="258" height="${h}" fill="#A0191E"/>
+                <text x="24" y="53" font-size="27" font-weight="500" fill="#FAF0E1">Menu lateral</text>
+                <text x="24" y="80" font-size="15" fill="#FAF0E1">258 px</text>
+                <rect x="16" y="126" width="226" height="40" rx="7" fill="#FAF0E1" opacity=".12"/>
+                <text x="32" y="151" font-size="14" fill="#FAAA28">Visão geral</text>
+            `;
+
+            const menuMobile = mobile ? `
+                <path d="M18 22 H38 M18 30 H38 M18 38 H38" stroke="#A0191E" stroke-width="2" stroke-linecap="round"/>
+            ` : "";
+
+            svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+
+            svg.innerHTML = `
+                <rect width="${w}" height="${h}" fill="#FAF0E1"/>
+
+                ${menuVisual}
+
+                <rect x="${menu}" width="${conteudo}" height="${header}" fill="#FDF8F2"/>
+
+                <line x1="${menu}" y1="${header}" x2="${w}" y2="${header}" stroke="#DFD4C5"/>
+
+                ${menuMobile}
+
+                <text x="${mobile ? 54 : menu + 24}" y="${header / 2 + 5}" font-size="14" fill="#1E1E1E">Visão geral</text>
+
+                <rect x="${x}" y="${y}" width="${larguraInterna}" height="${alturaInterna}" fill="none" stroke="#A0191E" stroke-dasharray="5 5" opacity=".55"/>
+
+                <text x="${x + 1}" y="${y + 30}" font-size="28" font-weight="600" fill="#A0191E">Visão geral</text>
+
+                ${caixas}
+            `;
+        }
+
+        largura.addEventListener("input", atualizarDimensoes);
+        altura.addEventListener("input", atualizarDimensoes);
+
+        document.querySelectorAll("[data-largura]").forEach(botao => {
+            botao.addEventListener("click", () => {
+                largura.value = botao.dataset.largura;
+                altura.value = botao.dataset.altura;
+                atualizarDimensoes();
+            });
+        });
+
+        atualizarDimensoes();
+    </script>
+
+</body>
+</html>

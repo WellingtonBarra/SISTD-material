@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>7.3. Botões e ações | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/componentes-visuais.css">
+    <link rel="stylesheet" href="../../css/interacoes.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+    <script src="../../js/interacoes.js" defer></script>
+</head>
+
+<body data-modulo="07" data-subtema="03-botoes.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-07.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-07.html">Componentes visuais III</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Botões e ações</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 07 · Seção 7.3</span>
+            <h1>Botões e ações</h1>
+            <p>Hierarquia funcional, estados de interação e identificação clara das ações disponíveis.</p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Finalidade dos botões</h2>
+                <p>Os botões permitem que o usuário execute operações, confirme informações, acesse controles ou modifique o estado da interface.</p>
+                <p>O destaque visual deverá acompanhar a importância da ação dentro do contexto, evitando que todos os controles sejam apresentados com a mesma intensidade.</p>
+                <p>Para a navegação entre páginas, deverão ser utilizados links com destinos válidos. Para operações que modificam informações ou estados, deverão ser utilizados botões apropriados.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Três níveis de ação</h2>
+                <div class="iv-laboratorio">
+                    <div class="iv-caixa">
+                        <h3 class="iv-subtitulo">Primário</h3>
+                        <div class="iv-linha"><span class="iv-botao iv-primario">Salvar registro</span></div>
+                        <p>Utilizado para representar a ação prioritária de um grupo. Fundo vermelho institucional e texto creme.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <h3 class="iv-subtitulo">Secundário</h3>
+                        <div class="iv-linha"><span class="iv-botao iv-secundario">Cancelar</span></div>
+                        <p>Utilizado para alternativas relevantes. Superfície transparente, contorno e texto vermelhos.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <h3 class="iv-subtitulo">Terciário</h3>
+                        <div class="iv-linha"><span class="iv-botao iv-terciario">Ver detalhes</span></div>
+                        <p>Utilizado para ações complementares de menor destaque, sem preenchimento ou contorno permanente.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <h3 class="iv-subtitulo">Indisponível</h3>
+                        <div class="iv-linha"><button type="button" class="iv-botao iv-primario" disabled>Continuar</button></div>
+                        <p>Estado de indisponibilidade, não um quarto nível de importância. O motivo da indisponibilidade deverá ser compreensível.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Características visuais</h2>
+                <div class="tabela-container">
+                    <table class="tabela-didatica">
+                        <thead><tr><th>Propriedade</th><th>Referência</th></tr></thead>
+                        <tbody>
+                            <tr><td>Altura mínima sugerida</td><td>44 px</td></tr>
+                            <tr><td>Arredondamento</td><td>7 px</td></tr>
+                            <tr><td>Texto</td><td>Google Sans · 14 px · Medium 500</td></tr>
+                            <tr><td>Símbolo opcional</td><td>Material Symbols Rounded · 20 px</td></tr>
+                            <tr><td>Contorno</td><td>1 px quando aplicável</td></tr>
+                            <tr><td>Espaçamento entre símbolo e texto</td><td>8 px</td></tr>
+                            <tr><td>Efeitos decorativos</td><td>Não permitidos</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>A largura deverá acompanhar o conteúdo e o contexto de utilização. Em dispositivos móveis, poderá ser ampliada para facilitar o acionamento.</p>
+                <p>O estado de foco deverá permanecer visível para possibilitar a utilização por teclado. A indicação de foco não constitui um efeito decorativo.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Laboratório de botões</h2>
+                <p>Altere a identificação, a categoria visual e a disponibilidade do botão.</p>
+                <div class="iv-laboratorio">
+                    <div class="iv-caixa">
+                        <div class="iv-linha">
+                            <button type="button" id="iv-botao-amostra" class="iv-botao iv-primario">
+                                <span class="material-symbols-rounded" id="iv-botao-icone-visual" aria-hidden="true">check</span>
+                                <span id="iv-botao-texto-visual">Salvar registro</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="iv-campo">
+                        <label for="iv-botao-texto">Identificação da ação</label>
+                        <input class="iv-entrada" id="iv-botao-texto" value="Salvar registro" maxlength="50">
+                    </div>
+                    <div class="iv-campo">
+                        <label for="iv-botao-tipo">Hierarquia</label>
+                        <select class="iv-entrada" id="iv-botao-tipo">
+                            <option value="primario">Primário</option>
+                            <option value="secundario">Secundário</option>
+                            <option value="terciario">Terciário</option>
+                        </select>
+                    </div>
+                    <label class="iv-opcao">
+                        <input type="checkbox" id="iv-botao-simbolo" checked>
+                        <span>Apresentar símbolo</span>
+                    </label>
+                    <label class="iv-opcao">
+                        <input type="checkbox" id="iv-botao-desabilitado">
+                        <span>Desabilitar ação</span>
+                    </label>
+                    <div class="iv-resposta" id="iv-botao-resultado" role="status"></div>
+                    <div class="iv-linha">
+                        <button type="button" class="iv-botao iv-secundario" id="iv-botao-restaurar">Restaurar</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Identificação textual</h2>
+                <div class="tabela-container">
+                    <table class="tabela-didatica">
+                        <thead><tr><th>Evitar quando ambíguo</th><th>Preferir</th></tr></thead>
+                        <tbody>
+                            <tr><td>OK</td><td>Salvar alterações</td></tr>
+                            <tr><td>Sim</td><td>Confirmar participação</td></tr>
+                            <tr><td>Enviar</td><td>Enviar relatório</td></tr>
+                            <tr><td>Fazer</td><td>Cadastrar turma</td></tr>
+                            <tr><td>Não</td><td>Manter registro</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>A utilização de verbos relacionados ao resultado da operação reduz a necessidade de interpretação adicional.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Ações irreversíveis</h2>
+                <p>Operações de exclusão, encerramento ou descarte deverão ser tratadas conforme suas consequências reais.</p>
+                <div class="iv-caixa">
+                    <h3 class="iv-titulo">Excluir registro?</h3>
+                    <p class="iv-texto">Esta operação removerá o registro definitivamente.</p>
+                    <div class="iv-acoes">
+                        <span class="iv-botao iv-secundario">Excluir registro</span>
+                        <span class="iv-botao iv-primario">Manter registro</span>
+                    </div>
+                </div>
+                <small>Exemplo estático de confirmação, priorizando a alternativa segura.</small>
+                <p>O sistema deverá explicar as consequências da operação e evitar execuções repetidas enquanto uma solicitação estiver sendo processada.</p>
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">info</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>Uma prioridade por contexto</h3>
+                        <p>A ação visualmente dominante deverá corresponder à finalidade legítima da atividade, considerando também a segurança da operação.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+</body>
+</html>

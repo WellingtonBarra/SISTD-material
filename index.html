@@ -1,0 +1,1232 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1E1E1E">
+
+    <title>SISTID — Padronização Visual</title>
+
+    <meta name="description" content="Ambiente de orientação, experimentação e desenvolvimento da identidade visual do SISTID.">
+
+    <link rel="icon" href="assets/simbolobranco.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --preto: #1E1E1E;
+            --vermelho: #A0191E;
+            --amarelo: #FAAA28;
+            --laranja: #EB5A23;
+            --creme: #FAF0E1;
+            --superficie: #FDF8F2;
+            --secundario: #B8ADA1;
+            --contorno: #49433D;
+            --raio: 7px;
+            --fonte: "Google Sans", sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scrollbar-color: #756D64 var(--preto);
+            scrollbar-width: thin;
+        }
+
+        body {
+            min-height: 100dvh;
+            background: var(--preto);
+            color: var(--creme);
+            font-family: var(--fonte);
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 1.5;
+            display: flex;
+            flex-direction: column;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        .material-symbols-rounded {
+            font-family: "Material Symbols Rounded";
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            direction: ltr;
+            font-feature-settings: "liga";
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .cabecalho {
+            width: 100%;
+            border-bottom: 1px solid var(--contorno);
+        }
+
+        .cabecalho-interno {
+            max-width: 1440px;
+            min-height: 105px;
+            margin-inline: auto;
+            padding: 20px 56px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .logo {
+            width: 190px;
+            height: auto;
+        }
+
+        .cabecalho-edicao {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 4px;
+        }
+
+        .cabecalho-edicao span:first-child {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--creme);
+        }
+
+        .cabecalho-edicao span:last-child {
+            font-size: 12px;
+            color: var(--secundario);
+        }
+
+        .principal {
+            flex: 1;
+            width: 100%;
+            max-width: 1440px;
+            margin-inline: auto;
+            padding: 64px 56px 64px;
+        }
+
+        .apresentacao {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            max-width: 800px;
+            margin-bottom: 56px;
+        }
+
+        .identificador {
+            color: var(--amarelo);
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+        }
+
+        .apresentacao h1 {
+            color: var(--creme);
+            font-size: clamp(38px, 5.5vw, 76px);
+            font-weight: 600;
+            line-height: 1.08;
+            letter-spacing: -2px;
+        }
+
+        .apresentacao p {
+            max-width: 610px;
+            color: var(--secundario);
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .materiais-topo {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .materiais-topo h2 {
+            font-size: 24px;
+            font-weight: 500;
+            color: var(--creme);
+        }
+
+        .materiais-topo p {
+            color: var(--secundario);
+            font-size: 13px;
+        }
+
+        .materiais-grade {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 28px;
+        }
+
+        .material {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            min-width: 0;
+            border-radius: var(--raio);
+        }
+
+        .material:focus-visible {
+            outline: 2px solid var(--amarelo);
+            outline-offset: 7px;
+        }
+
+        .capa-container {
+            width: 100%;
+            border-radius: var(--raio);
+            overflow: hidden;
+        }
+
+        .capa {
+            position: relative;
+            isolation: isolate;
+            width: 100%;
+            aspect-ratio: 4 / 5;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: clamp(20px, 2.6vw, 38px);
+            border-radius: var(--raio);
+            overflow: hidden;
+            transition: transform 240ms ease;
+        }
+
+        .material:hover .capa {
+            transform: scale(1.035);
+        }
+
+        .capa-apostila {
+            background: var(--vermelho);
+            color: var(--creme);
+        }
+
+        .capa-catalogo {
+            background: var(--amarelo);
+            color: var(--preto);
+        }
+
+        .capa-apresentacao {
+            background: var(--creme);
+            color: var(--vermelho);
+        }
+
+        .grafismo {
+            position: absolute;
+            z-index: -1;
+            pointer-events: none;
+            object-fit: cover;
+        }
+
+        .capa-apostila .grafismo {
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            opacity: .28;
+        }
+
+        .capa-catalogo .grafismo {
+            width: 100%;
+            height: 24%;
+            bottom: 0;
+            right: 0;
+            object-position: center;
+            opacity: .18;
+        }
+
+        .capa-apresentacao .grafismo {
+            top: 0;
+            right: 0;
+            width: 27%;
+            height: 100%;
+            opacity: .16;
+        }
+
+        .capa-topo {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        .capa-logo {
+            width: 128px;
+            height: auto;
+        }
+
+        .capa-numero {
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .capa-visual {
+            flex: 1;
+            min-height: 110px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px 0;
+        }
+
+        .capa-visual svg {
+            width: 100%;
+            max-width: 245px;
+            height: auto;
+        }
+
+        .capa-textos {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .capa-textos span {
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        .capa-textos h3 {
+            font-size: clamp(26px, 3vw, 44px);
+            font-weight: 600;
+            line-height: 1.1;
+            letter-spacing: -1px;
+        }
+
+        .capa-textos p {
+            font-size: 13px;
+            line-height: 1.5;
+            opacity: .85;
+        }
+
+        .material-informacoes {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 2px 0;
+        }
+
+        .material-textos {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            min-width: 0;
+        }
+
+        .material-textos h2 {
+            font-size: 21px;
+            color: var(--creme);
+            font-weight: 500;
+            line-height: 1.3;
+            transition: color 180ms ease;
+        }
+
+        .material-textos p {
+            font-size: 14px;
+            color: var(--secundario);
+            line-height: 1.5;
+        }
+
+        .material-acesso {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            flex-shrink: 0;
+            border: 1px solid var(--contorno);
+            border-radius: 50%;
+            color: var(--creme);
+            transition:
+                color 180ms ease,
+                background-color 180ms ease,
+                border-color 180ms ease;
+        }
+
+        .material-acesso .material-symbols-rounded {
+            font-size: 20px;
+        }
+
+        .material:hover .material-acesso,
+        .material:focus-visible .material-acesso {
+            color: var(--preto);
+            background: var(--amarelo);
+            border-color: var(--amarelo);
+        }
+
+        .material:hover .material-textos h2 {
+            color: var(--amarelo);
+        }
+
+        .material-meta {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 12px;
+            color: var(--secundario);
+        }
+
+        .material-meta .material-symbols-rounded {
+            font-size: 16px;
+            color: var(--amarelo);
+        }
+
+        .rodape {
+            width: 100%;
+            border-top: 1px solid var(--contorno);
+        }
+
+        .rodape-interno {
+            width: 100%;
+            max-width: 1440px;
+            margin-inline: auto;
+            padding: 28px 56px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .rodape-instituicao {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .rodape-instituicao strong {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--creme);
+        }
+
+        .rodape-instituicao span {
+            font-size: 12px;
+            color: var(--secundario);
+        }
+
+        .rodape-autoria {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 4px;
+        }
+
+        .rodape-autoria span {
+            font-size: 12px;
+            color: var(--secundario);
+        }
+
+        .rodape-autoria strong {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--creme);
+        }
+
+        @media (max-width: 1000px) {
+            .cabecalho-interno {
+                padding-inline: 32px;
+            }
+
+            .principal {
+                padding: 48px 32px;
+            }
+
+            .rodape-interno {
+                padding-inline: 32px;
+            }
+
+            .materiais-grade {
+                gap: 18px;
+            }
+
+            .capa-logo {
+                width: 100px;
+            }
+
+            .capa {
+                padding: 20px;
+            }
+
+            .capa-visual {
+                min-height: 70px;
+                padding: 16px 0;
+            }
+
+            .capa-textos h3 {
+                font-size: 27px;
+            }
+
+            .capa-textos p {
+                font-size: 11px;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .cabecalho-interno {
+                min-height: 84px;
+                padding: 16px 24px;
+            }
+
+            .logo {
+                width: 150px;
+            }
+
+            .principal {
+                padding: 40px 24px;
+            }
+
+            .apresentacao {
+                gap: 14px;
+                margin-bottom: 36px;
+            }
+
+            .apresentacao h1 {
+                font-size: clamp(34px, 7.5vw, 54px);
+                letter-spacing: -1px;
+            }
+
+            .apresentacao p {
+                font-size: 15px;
+            }
+
+            .materiais-grade {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 28px 16px;
+            }
+
+            .materiais-topo h2 {
+                font-size: 20px;
+            }
+
+            .materiais-topo p {
+                font-size: 12px;
+            }
+
+            .material-textos h2 {
+                font-size: 17px;
+            }
+
+            .material-textos p {
+                font-size: 13px;
+            }
+
+            .capa-textos h3 {
+                font-size: 24px;
+            }
+
+            .rodape-interno {
+                padding: 24px;
+            }
+        }
+
+        @media (max-width: 460px) {
+            .cabecalho-interno {
+                padding: 16px 18px;
+            }
+
+            .logo {
+                width: 132px;
+            }
+
+            .cabecalho-edicao span:first-child {
+                font-size: 12px;
+            }
+
+            .cabecalho-edicao span:last-child {
+                font-size: 10px;
+            }
+
+            .principal {
+                padding: 36px 18px;
+            }
+
+            .materiais-grade {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 32px;
+            }
+
+            .capa {
+                aspect-ratio: 4 / 3;
+                padding: 24px;
+            }
+
+            .capa-logo {
+                width: 110px;
+            }
+
+            .capa-visual svg {
+                max-width: 160px;
+            }
+
+            .capa-textos h3 {
+                font-size: 32px;
+            }
+
+            .capa-textos p {
+                font-size: 13px;
+            }
+
+            .material-textos h2 {
+                font-size: 20px;
+            }
+
+            .materiais-topo {
+                align-items: flex-start;
+            }
+
+            .rodape-interno {
+                padding: 24px 18px;
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .rodape-autoria {
+                align-items: flex-start;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                transition: none !important;
+                animation: none !important;
+            }
+
+            .material:hover .capa {
+                transform: none;
+            }
+        }
+
+.capa-apostila .grafismo {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: .28;
+}
+
+.capa-catalogo .grafismo,
+.capa-apresentacao .grafismo {
+    display: none;
+}
+
+@media (max-width: 1000px) {
+    .capa {
+        aspect-ratio: auto;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        gap: 20px;
+        min-height: 350px;
+        height: 100%;
+    }
+
+    .capa-topo {
+        align-items: flex-start;
+    }
+
+    .capa-visual {
+        min-height: 0;
+        padding: 12px 0;
+        width: 100%;
+    }
+
+    .capa-visual svg {
+        display: block;
+        width: 100%;
+        max-width: 190px;
+        height: auto;
+        flex-shrink: 0;
+    }
+
+    .capa-textos {
+        min-width: 0;
+        gap: 6px;
+    }
+
+    .capa-textos h3 {
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 700px) {
+    .materiais-topo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        margin-bottom: 24px;
+    }
+
+    .materiais-topo h2 {
+        font-size: 24px;
+    }
+
+    .materiais-topo p {
+        font-size: 13px;
+    }
+
+    .capa {
+        padding: 22px;
+        gap: 20px;
+    }
+
+    .capa-visual svg {
+        max-width: 170px;
+    }
+
+    .capa-textos h3 {
+        font-size: clamp(23px, 4.5vw, 32px);
+    }
+}
+
+@media (max-width: 540px) {
+    .materiais-grade {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 36px;
+    }
+
+    .material {
+        gap: 16px;
+    }
+
+    .capa {
+        aspect-ratio: auto;
+        height: auto;
+        min-height: 350px;
+        padding: 24px;
+        gap: 20px;
+        grid-template-rows: auto minmax(120px, 1fr) auto;
+    }
+
+    .capa-logo {
+        width: 110px;
+        height: auto;
+    }
+
+    .capa-numero {
+        font-size: 12px;
+    }
+
+    .capa-visual {
+        min-height: 120px;
+        padding: 8px 0;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .capa-visual svg {
+        width: 100%;
+        max-width: 175px;
+        height: auto;
+    }
+
+    .capa-textos {
+        gap: 7px;
+    }
+
+    .capa-textos span {
+        font-size: 12px;
+    }
+
+    .capa-textos h3 {
+        font-size: clamp(28px, 8vw, 36px);
+        line-height: 1.15;
+        letter-spacing: -1px;
+    }
+
+    .capa-textos p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .material-textos h2 {
+        font-size: 20px;
+    }
+
+    .material-textos p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .material-meta {
+        margin-top: 2px;
+    }
+
+    .material-acesso {
+        width: 38px;
+        height: 38px;
+    }
+}
+
+@media (max-width: 350px) {
+    .capa {
+        padding: 20px;
+        gap: 16px;
+    }
+
+    .capa-visual svg {
+        max-width: 150px;
+    }
+
+    .capa-textos h3 {
+        font-size: 28px;
+    }
+}
+
+@media (hover: none) {
+    .material:hover .capa {
+        transform: none;
+    }
+
+    .material:hover .material-textos h2 {
+        color: var(--creme);
+    }
+
+    .material:hover .material-acesso {
+        background: transparent;
+        border-color: var(--contorno);
+        color: var(--creme);
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="cabecalho-interno">
+            <img class="logo"
+                src="assets/logoregular.png"
+                alt="SISTID — Sistema de Inteligência Socioterritorial das Terras Indígenas Desintrusadas">
+
+            <div class="cabecalho-edicao">
+                <span>Padronização Visual</span>
+                <span>1ª edição · 2026</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="principal">
+
+        <section class="apresentacao">
+            <span class="identificador">
+                Ambiente de desenvolvimento
+            </span>
+
+            <h1>
+                Uma identidade.<br>
+                Diferentes possibilidades.
+            </h1>
+
+            <p>
+                Conheça, explore e implemente as diretrizes de
+                padronização visual do SISTID. Um ambiente de
+                aprendizagem, experimentação e criação destinado
+                à construção de uma identidade compartilhada.
+            </p>
+        </section>
+
+        <section aria-labelledby="titulo-materiais">
+
+            <div class="materiais-topo">
+                <h2 id="titulo-materiais">Explore os materiais</h2>
+                <p>3 materiais disponíveis no projeto</p>
+            </div>
+
+            <div class="materiais-grade">
+
+                <a class="material" href="apostila/index.html"
+                    aria-label="Acessar apostila interativa">
+
+                    <div class="capa-container">
+                        <div class="capa capa-apostila">
+
+                            <img class="grafismo"
+                                src="assets/Posse Plena - Sistema de Inteligência Socioterritorial - Background 1.png"
+                                alt=""
+                                aria-hidden="true">
+
+                            <div class="capa-topo">
+                                <img class="capa-logo"
+                                    src="assets/logoregular.png"
+                                    alt="SISTID">
+
+                                <span class="capa-numero">01</span>
+                            </div>
+
+                            <div class="capa-visual">
+                                <svg viewBox="0 0 240 180"
+                                    fill="none"
+                                    aria-hidden="true">
+
+                                    <rect x="40" y="18" width="160"
+                                        height="145" rx="7"
+                                        stroke="#FAF0E1"
+                                        stroke-width="2"/>
+
+                                    <rect x="40" y="18" width="35"
+                                        height="145" rx="3"
+                                        fill="#FAF0E1"
+                                        fill-opacity=".16"/>
+
+                                    <path d="M75 18 V163"
+                                        stroke="#FAF0E1"
+                                        stroke-width="1.5"/>
+
+                                    <path d="M93 44 H175"
+                                        stroke="#FAF0E1"
+                                        stroke-width="5"
+                                        stroke-linecap="round"/>
+
+                                    <path d="M93 60 H153"
+                                        stroke="#FAF0E1"
+                                        stroke-width="2"
+                                        stroke-linecap="round"/>
+
+                                    <rect x="93" y="76" width="82"
+                                        height="36" rx="5"
+                                        fill="#FAAA28"/>
+
+                                    <path d="M104 88 H164 M104 99 H146"
+                                        stroke="#A0191E"
+                                        stroke-width="2"
+                                        stroke-linecap="round"/>
+
+                                    <path d="M93 128 H175 M93 140 H160"
+                                        stroke="#FAF0E1"
+                                        stroke-width="2"
+                                        stroke-linecap="round"/>
+
+                                    <path d="M50 36 H65 M50 53 H65
+                                        M50 70 H65 M50 87 H65"
+                                        stroke="#FAF0E1"
+                                        stroke-width="3"
+                                        stroke-linecap="round"/>
+
+                                </svg>
+                            </div>
+
+                            <div class="capa-textos">
+                                <span>Manual de padronização visual</span>
+                                <h3>Aprenda.</h3>
+                                <p>Fundamentos, diretrizes e experiências de interface.</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="material-informacoes">
+
+                        <div class="material-textos">
+                            <h2>Apostila interativa</h2>
+                            <p>Aprenda as regras da identidade visual do SISTID.</p>
+                        </div>
+
+                        <span class="material-acesso">
+                            <span class="material-symbols-rounded"
+                                aria-hidden="true">arrow_outward</span>
+                        </span>
+
+                    </div>
+
+                    <div class="material-meta">
+                        <span class="material-symbols-rounded"
+                            aria-hidden="true">menu_book</span>
+
+                        <span>7 módulos · 40 subtemas</span>
+                    </div>
+
+                </a>
+
+                <a class="material" href="catalogo/index.html"
+                    aria-label="Acessar catálogo de componentes">
+
+                    <div class="capa-container">
+                        <div class="capa capa-catalogo">
+
+                            <img class="grafismo"
+                                src="assets/Posse Plena - Sistema de Inteligência Socioterritorial - Background 2.png"
+                                alt=""
+                                aria-hidden="true">
+
+                            <div class="capa-topo">
+                                <img class="capa-logo"
+                                    src="assets/logovermelha.png"
+                                    alt="SISTID">
+
+                                <span class="capa-numero">02</span>
+                            </div>
+
+                            <div class="capa-visual">
+                                <svg viewBox="0 0 240 180"
+                                    fill="none"
+                                    aria-hidden="true">
+
+                                    <rect x="14" y="14" width="102"
+                                        height="72" rx="7"
+                                        fill="#FAF0E1"/>
+
+                                    <rect x="124" y="14" width="102"
+                                        height="72" rx="7"
+                                        fill="#A0191E"/>
+
+                                    <rect x="14" y="94" width="102"
+                                        height="72" rx="7"
+                                        fill="#1E1E1E"/>
+
+                                    <rect x="124" y="94" width="102"
+                                        height="72" rx="7"
+                                        fill="#FAF0E1"/>
+
+                                    <path d="M27 28 H72"
+                                        stroke="#A0191E"
+                                        stroke-width="3"
+                                        stroke-linecap="round"/>
+
+                                    <rect x="28" y="53" width="12"
+                                        height="20" rx="2"
+                                        fill="#A0191E"/>
+
+                                    <rect x="48" y="43" width="12"
+                                        height="30" rx="2"
+                                        fill="#EB5A23"/>
+
+                                    <rect x="68" y="35" width="12"
+                                        height="38" rx="2"
+                                        fill="#A0191E"/>
+
+                                    <rect x="88" y="47" width="12"
+                                        height="26" rx="2"
+                                        fill="#FAAA28"/>
+
+                                    <circle cx="175" cy="50" r="23"
+                                        stroke="#801419"
+                                        stroke-width="9"/>
+
+                                    <circle cx="175" cy="50" r="23"
+                                        stroke="#FAAA28"
+                                        stroke-width="9"
+                                        stroke-dasharray="107 144.51"
+                                        transform="rotate(-90 175 50)"/>
+
+                                    <path d="M26 145 L42 132 L59 139
+                                        L78 112 L100 120"
+                                        stroke="#FAAA28"
+                                        stroke-width="3"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"/>
+
+                                    <text x="139" y="130"
+                                        font-size="27"
+                                        font-weight="500"
+                                        fill="#A0191E">300</text>
+
+                                    <rect x="139" y="141" width="72"
+                                        height="5" rx="2.5"
+                                        fill="#DFD4C5"/>
+
+                                    <rect x="139" y="141" width="54"
+                                        height="5" rx="2.5"
+                                        fill="#A0191E"/>
+
+                                </svg>
+                            </div>
+
+                            <div class="capa-textos">
+                                <span>Catálogo de componentes</span>
+                                <h3>Experimente.</h3>
+                                <p>Personalize, desenvolva e explore novas composições.</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="material-informacoes">
+
+                        <div class="material-textos">
+                            <h2>Catálogo de indicadores</h2>
+                            <p>Explore possibilidades e leve os componentes ao seu projeto.</p>
+                        </div>
+
+                        <span class="material-acesso">
+                            <span class="material-symbols-rounded"
+                                aria-hidden="true">arrow_outward</span>
+                        </span>
+
+                    </div>
+
+                    <div class="material-meta">
+                        <span class="material-symbols-rounded"
+                            aria-hidden="true">dashboard</span>
+
+                        <span>300 modelos · Laboratórios interativos</span>
+                    </div>
+
+                </a>
+
+                <a class="material" href="apresentacao/index.html"
+                    aria-label="Acessar apresentação de padronização visual">
+
+                    <div class="capa-container">
+                        <div class="capa capa-apresentacao">
+
+                            <img class="grafismo"
+                                src="assets/Posse Plena - Sistema de Inteligência Socioterritorial - Background 3.png"
+                                alt=""
+                                aria-hidden="true">
+
+                            <div class="capa-topo">
+                                <img class="capa-logo"
+                                    src="assets/logovermelha.png"
+                                    alt="SISTID">
+
+                                <span class="capa-numero">03</span>
+                            </div>
+
+                            <div class="capa-visual">
+                                <svg viewBox="0 0 240 180"
+                                    fill="none"
+                                    aria-hidden="true">
+
+                                    <rect x="14" y="24" width="212"
+                                        height="128" rx="7"
+                                        fill="#FDF8F2"
+                                        stroke="#A0191E"
+                                        stroke-width="2"/>
+
+                                    <path d="M14 44 H226"
+                                        stroke="#A0191E"
+                                        stroke-width="2"/>
+
+                                    <circle cx="26" cy="34" r="3"
+                                        fill="#A0191E"/>
+
+                                    <circle cx="36" cy="34" r="3"
+                                        fill="#EB5A23"/>
+
+                                    <circle cx="46" cy="34" r="3"
+                                        fill="#FAAA28"/>
+
+                                    <rect x="26" y="56" width="54"
+                                        height="84" rx="4"
+                                        fill="#A0191E"/>
+
+                                    <path d="M35 71 H66 M35 84 H66
+                                        M35 97 H66 M35 110 H58"
+                                        stroke="#FAF0E1"
+                                        stroke-width="2"
+                                        stroke-linecap="round"/>
+
+                                    <path d="M92 63 H201"
+                                        stroke="#A0191E"
+                                        stroke-width="5"
+                                        stroke-linecap="round"/>
+
+                                    <path d="M92 76 H172"
+                                        stroke="#C7B8A7"
+                                        stroke-width="2"
+                                        stroke-linecap="round"/>
+
+                                    <rect x="92" y="90" width="52"
+                                        height="50" rx="5"
+                                        fill="#F1D5D6"/>
+
+                                    <rect x="152" y="90" width="60"
+                                        height="22" rx="5"
+                                        fill="#FAAA28"/>
+
+                                    <rect x="152" y="120" width="60"
+                                        height="20" rx="5"
+                                        fill="#EADFD1"/>
+
+                                    <path d="M120 153 V165 M85 166 H155"
+                                        stroke="#A0191E"
+                                        stroke-width="2"
+                                        stroke-linecap="round"/>
+
+                                </svg>
+                            </div>
+
+                            <div class="capa-textos">
+                                <span>Apresentação institucional</span>
+                                <h3>Conheça.</h3>
+                                <p>Uma visão integrada da proposta de padronização.</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="material-informacoes">
+
+                        <div class="material-textos">
+                            <h2>Apresentação</h2>
+                            <p>Conheça os fundamentos e objetivos da identidade compartilhada.</p>
+                        </div>
+
+                        <span class="material-acesso">
+                            <span class="material-symbols-rounded"
+                                aria-hidden="true">arrow_outward</span>
+                        </span>
+
+                    </div>
+
+                    <div class="material-meta">
+                        <span class="material-symbols-rounded"
+                            aria-hidden="true">co_present</span>
+
+                        <span>Apresentação visual · 7 módulos</span>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="rodape-interno">
+
+            <div class="rodape-instituicao">
+                <strong>Universidade Federal do Pará</strong>
+                <span>Campus Universitário de Tucuruí</span>
+                <span>Engenharia de Computação</span>
+            </div>
+
+            <div class="rodape-autoria">
+                <span>Elaboração e desenvolvimento</span>
+                <strong>Wellington Pinto Barra</strong>
+                <span>SISTID · Novembro de 2026</span>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap');
+
+:root {
+    --vermelho: #A0191E;
+    --amarelo: #FAAA28;
+    --laranja: #EB5A23;
+    --creme: #FAF0E1;
+    --preto: #1E1E1E;
+
+    --vermelho-escuro: #801419;
+    --vermelho-claro: #F1D5D6;
+    --vermelho-suave: #D9A3A5;
+
+    --amarelo-claro: #FCE6B8;
+    --amarelo-escuro: #D58D1C;
+    --laranja-claro: #F8D4C5;
+
+    --superficie: #FDF8F2;
+    --contorno: #DFD4C5;
+    --contorno-escuro: #C7B8A7;
+    --creme-escuro: #EADFD1;
+
+    --texto-principal: #1E1E1E;
+    --texto-secundario: #656565;
+    --texto-inativo: #92887C;
+
+    --fonte: 'Google Sans', sans-serif;
+
+    --regular: 400;
+    --medium: 500;
+    --semibold: 600;
+
+    --texto-minimo: 12px;
+    --texto-pequeno: 14px;
+    --texto-medio: 16px;
+    --subtitulo: 18px;
+    --titulo-secao: 24px;
+    --titulo-pagina: 36px;
+    --indicador: 40px;
+
+    --altura-linha: 1.5;
+
+    --espaco-1: 4px;
+    --espaco-2: 8px;
+    --espaco-3: 12px;
+    --espaco-4: 16px;
+    --espaco-5: 20px;
+    --espaco-6: 24px;
+    --espaco-7: 32px;
+    --espaco-8: 40px;
+
+    --raio: 7px;
+    --borda: 1px solid var(--contorno);
+
+    --margem-horizontal: 42px;
+    --margem-superior: 35px;
+    --margem-inferior: 24px;
+
+    --largura-maxima: 1440px;
+    --largura-leitura: 1080px;
+
+    --altura-cabecalho: 75px;
+    --largura-menu: 258px;
+
+    --altura-botao: 44px;
+    --altura-campo: 44px;
+
+    --largura-scroll: 8px;
+
+    --duracao-toast: 4000ms;
+    --sobreposicao: rgba(30, 30, 30, 0.22);
+}

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>7.8. Localização geográfica | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/componentes-visuais.css">
+    <link rel="stylesheet" href="../../css/interacoes.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+    <script src="../../js/interacoes.js" defer></script>
+</head>
+
+<body data-modulo="07" data-subtema="08-localizacao.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-07.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-07.html">Componentes visuais III</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Localização geográfica</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 07 · Seção 7.8</span>
+            <h1>Localização geográfica</h1>
+            <p>Entrada e apresentação de referências espaciais, coordenadas e informações territoriais.</p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>A localização como informação</h2>
+                <p>Considerando a natureza socioterritorial do SISTID, determinadas funcionalidades poderão exigir a identificação de locais, coordenadas, áreas ou referências geográficas.</p>
+                <p>Essas informações deverão ser apresentadas em componentes adequados à sua natureza, permitindo que o usuário compreenda o que está selecionando e como essa informação será utilizada.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Possibilidades de preenchimento</h2>
+                <div class="iv-grade">
+                    <div class="iv-caixa">
+                        <span class="material-symbols-rounded texto-vermelho">search</span>
+                        <h3 class="iv-subtitulo">Pesquisa textual</h3>
+                        <p>Localização de lugares por nomes ou referências disponíveis no sistema.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <span class="material-symbols-rounded texto-vermelho">location_on</span>
+                        <h3 class="iv-subtitulo">Seleção no mapa</h3>
+                        <p>Identificação visual de um ponto ou área em uma representação geográfica.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <span class="material-symbols-rounded texto-vermelho">pin_drop</span>
+                        <h3 class="iv-subtitulo">Coordenadas</h3>
+                        <p>Entrada de latitude e longitude, acompanhada da identificação do formato utilizado.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <span class="material-symbols-rounded texto-vermelho">my_location</span>
+                        <h3 class="iv-subtitulo">Localização do dispositivo</h3>
+                        <p>Possibilidade dependente de autorização explícita, disponibilidade e condições de precisão.</p>
+                    </div>
+                </div>
+                <p>Os mecanismos disponíveis deverão ser escolhidos conforme a finalidade da atividade. Não será obrigatório apresentar todos eles em cada formulário.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Identidade visual e representação cartográfica</h2>
+                <p>Os mapas possuem características próprias relacionadas à representação de rios, vegetação, vias, áreas e limites geográficos. Suas cores informativas não deverão ser substituídas indiscriminadamente pelas cores institucionais.</p>
+                <p>A padronização deverá ser aplicada à caixa que contém o mapa, aos títulos, aos campos, aos controles da interface e às demais regiões estruturais.</p>
+                <p>Marcadores e sobreposições criados especificamente para a interface poderão utilizar cores institucionais, desde que não prejudiquem a interpretação geográfica.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Laboratório de coordenadas</h2>
+                <p>Clique na representação esquemática ou modifique manualmente os valores de latitude e longitude. Observe a relação entre os campos e o marcador.</p>
+                <div class="iv-laboratorio">
+                    <form class="iv-caixa" id="iv-localizacao-form">
+                        <h3 class="iv-titulo">Selecionar localização</h3>
+                        <svg class="iv-mapa" id="iv-mapa" viewBox="0 0 600 360" role="img" aria-label="Mapa esquemático interativo, também operável pelos campos de coordenadas">
+                            <defs>
+                                <pattern id="iv-mapa-grade" width="60" height="60" patternUnits="userSpaceOnUse">
+                                    <path d="M60 0 H0 V60" fill="none" stroke="#CFD6C6" stroke-width="1"/>
+                                </pattern>
+                            </defs>
+                            <rect width="600" height="360" fill="#E9EBDD"/>
+                            <path d="M0 0 H230 L180 110 L240 230 L110 360 H0 Z" fill="#CCD9BE"/>
+                            <path d="M390 0 H600 V360 H465 L400 260 L470 160 Z" fill="#D9E1C8"/>
+                            <path d="M310 -10 C200 80 430 140 300 220 S200 310 330 380" fill="none" stroke="#96C5D8" stroke-width="35"/>
+                            <path d="M0 260 L150 185 L280 190 L440 75 L600 80" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+                            <path d="M0 260 L150 185 L280 190 L440 75 L600 80" fill="none" stroke="#C5BFAE" stroke-width="2"/>
+                            <rect width="600" height="360" fill="url(#iv-mapa-grade)"/>
+                            <text x="18" y="27" font-size="13" fill="#1E1E1E">Representação esquemática</text>
+                            <text x="18" y="344" font-size="12" fill="#656565">Sem correspondência com um mapa territorial real</text>
+                            <g id="iv-marcador" transform="translate(300 180)">
+                                <path d="M0 0 C-5 -10 -17 -20 -17 -33 A17 17 0 1 1 17 -33 C17 -20 5 -10 0 0 Z" fill="#A0191E" stroke="#FAF0E1" stroke-width="2"/>
+                                <circle cy="-33" r="6" fill="#FAF0E1"/>
+                            </g>
+                        </svg>
+                        <div class="iv-grade">
+                            <div class="iv-campo">
+                                <label for="iv-latitude">Latitude *</label>
+                                <input class="iv-entrada" id="iv-latitude" type="number" min="-90" max="90" step="any" value="-4.000000" required>
+                                <span class="iv-menor">Graus decimais: -90 a 90.</span>
+                            </div>
+                            <div class="iv-campo">
+                                <label for="iv-longitude">Longitude *</label>
+                                <input class="iv-entrada" id="iv-longitude" type="number" min="-180" max="180" step="any" value="-49.000000" required>
+                                <span class="iv-menor">Graus decimais: -180 a 180.</span>
+                            </div>
+                        </div>
+                        <div class="iv-campo">
+                            <label for="iv-local-referencia">Referência complementar</label>
+                            <input class="iv-entrada" id="iv-local-referencia" placeholder="Ex.: Local de realização da atividade" maxlength="120">
+                        </div>
+                        <div class="iv-acoes">
+                            <button type="button" class="iv-botao iv-secundario" id="iv-localizacao-restaurar">Restaurar</button>
+                            <button type="submit" class="iv-botao iv-primario">Confirmar localização</button>
+                        </div>
+                    </form>
+                    <div class="iv-resposta" id="iv-localizacao-resultado" role="status"></div>
+                </div>
+                <small>O desenho não representa dados geográficos reais. Sua relação com as coordenadas é uma simulação linear destinada a explicar a interação. Não há serviço de busca, GPS ou transferência de dados conectado.</small>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Cuidados com as informações territoriais</h2>
+                <ul>
+                    <li>Identificar o sistema de referência e o formato das coordenadas quando aplicável.</li>
+                    <li>Permitir correção ou confirmação da posição selecionada.</li>
+                    <li>Não apresentar uma posição aproximada como localização exata.</li>
+                    <li>Não solicitar acesso à localização do dispositivo sem finalidade clara.</li>
+                    <li>Respeitar as permissões de acesso às informações geográficas.</li>
+                    <li>Evitar a exposição de coordenadas sensíveis sem autorização adequada.</li>
+                </ul>
+                <p>A utilização de mapas reais dependerá da integração com serviços cartográficos, das regras de acesso e das definições técnicas do SISTID.</p>
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">info</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>Representar com responsabilidade</h3>
+                        <p>A precisão, a origem e a sensibilidade das informações geográficas deverão ser consideradas na construção das funcionalidades territoriais.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+</body>
+</html>

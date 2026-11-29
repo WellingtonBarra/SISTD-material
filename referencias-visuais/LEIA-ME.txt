@@ -1,0 +1,6 @@
+SISTID — Biblioteca de referências visuais (versão para aprovação)
+Abra index.html no navegador. Cada página é uma referência didática independente.
+Os dados são fictícios. Não há backend. O cadastro, a revisão, o modal e os filtros são demonstrações locais.
+Os indicadores são produzidos pelos arquivos modelos.js e indicadores.js copiados integralmente do catálogo enviado. Cada indicador informa seu ID, nome e variante. A largura e, quando indicado, o layout são adaptados ao espaço.
+Não substitua a apostila, apresentação, catálogo ou Prompt Mestre por esta pasta. Esta entrega é uma etapa de aprovação visual, não o kit final.
+As fontes Google Sans e Material Symbols Rounded dependem de acesso ao Google Fonts.

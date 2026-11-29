@@ -1,0 +1,483 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>1.5. Animações | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+</head>
+
+<body data-modulo="01" data-subtema="05-animacoes.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-01.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-01.html">Componentes visuais I</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Animações</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 01 · Seção 1.5</span>
+            <h1>Animações</h1>
+            <p>
+                Movimentações funcionais, transições discretas
+                e comunicação de mudanças na interface.
+            </p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Finalidade das animações</h2>
+
+                <p>
+                    A utilização de animações poderá contribuir para
+                    a compreensão das mudanças que ocorrem na interface.
+                    O surgimento de uma janela, a expansão de um menu
+                    ou a atualização de uma informação são exemplos
+                    de situações em que uma movimentação discreta
+                    pode auxiliar a experiência do usuário.
+                </p>
+
+                <p>
+                    A implementação desses recursos será opcional
+                    e permanecerá sob responsabilidade do desenvolvedor,
+                    considerando a finalidade e a complexidade
+                    de cada componente.
+                </p>
+
+                <p>
+                    As animações não deverão transformar a interface
+                    em um ambiente de movimentações constantes.
+                    A prioridade continuará sendo a apresentação
+                    clara e objetiva das informações.
+                </p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Possibilidades de movimentação</h2>
+
+                <div class="grade grade-2">
+
+                    <div class="caixa coluna">
+                        <span class="material-symbols-rounded texto-vermelho" style="font-size:32px">visibility</span>
+                        <h3>Fade In</h3>
+                        <p>
+                            Surgimento gradual de um elemento
+                            por meio da alteração de sua opacidade.
+                        </p>
+                        <small>Exemplo: apresentação de uma janela.</small>
+                    </div>
+
+                    <div class="caixa coluna">
+                        <span class="material-symbols-rounded texto-vermelho" style="font-size:32px">visibility_off</span>
+                        <h3>Fade Out</h3>
+                        <p>
+                            Desaparecimento gradual de um elemento
+                            quando sua apresentação é encerrada.
+                        </p>
+                        <small>Exemplo: encerramento de uma notificação.</small>
+                    </div>
+
+                    <div class="caixa coluna">
+                        <span class="material-symbols-rounded texto-vermelho" style="font-size:32px">arrow_upward</span>
+                        <h3>Slide In</h3>
+                        <p>
+                            Surgimento acompanhado de um
+                            pequeno deslocamento espacial.
+                        </p>
+                        <small>Exemplo: abertura de uma região complementar.</small>
+                    </div>
+
+                    <div class="caixa coluna">
+                        <span class="material-symbols-rounded texto-vermelho" style="font-size:32px">arrow_downward</span>
+                        <h3>Slide Out</h3>
+                        <p>
+                            Encerramento acompanhado de um
+                            pequeno deslocamento espacial.
+                        </p>
+                        <small>Exemplo: recolhimento de um componente.</small>
+                    </div>
+
+                    <div class="caixa coluna">
+                        <span class="material-symbols-rounded texto-vermelho" style="font-size:32px">open_in_full</span>
+                        <h3>Scale In</h3>
+                        <p>
+                            Surgimento com uma discreta alteração
+                            das dimensões do elemento.
+                        </p>
+                        <small>Exemplo: apresentação de uma janela de interação.</small>
+                    </div>
+
+                    <div class="caixa coluna">
+                        <span class="material-symbols-rounded texto-vermelho" style="font-size:32px">swap_horiz</span>
+                        <h3>Transition</h3>
+                        <p>
+                            Mudança gradual entre duas propriedades
+                            visuais ou estados de um componente.
+                        </p>
+                        <small>Exemplo: alteração de cor durante uma interação.</small>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Experimente as animações</h2>
+
+                <p>
+                    Utilize os controles abaixo para observar
+                    como um mesmo componente pode apresentar
+                    diferentes movimentações.
+                </p>
+
+                <div class="demonstracao">
+
+                    <div class="demonstracao-visual coluna">
+
+                        <div class="grade grade-2">
+
+                            <div class="campo">
+                                <label for="tipo-animacao">Tipo de animação</label>
+
+                                <select class="entrada" id="tipo-animacao">
+                                    <option value="animacao-fade-in">Fade In</option>
+                                    <option value="animacao-fade-out">Fade Out</option>
+                                    <option value="animacao-slide-in">Slide In</option>
+                                    <option value="animacao-slide-out">Slide Out</option>
+                                    <option value="animacao-scale-in">Scale In</option>
+                                    <option value="transition">Transition</option>
+                                </select>
+                            </div>
+
+                            <div class="campo">
+                                <label for="duracao-animacao">
+                                    Duração:
+                                    <span id="valor-duracao">250 ms</span>
+                                </label>
+
+                                <input
+                                    id="duracao-animacao"
+                                    type="range"
+                                    min="100"
+                                    max="1000"
+                                    step="50"
+                                    value="250"
+                                    style="width:100%;accent-color:var(--vermelho)"
+                                >
+                            </div>
+
+                        </div>
+
+                        <div class="demo-animacao" style="min-height:190px">
+
+                            <div class="indicador-exemplo" id="indicador-animado" style="width:100%;max-width:340px">
+
+                                <div class="linha">
+                                    <span class="indicador-label">Participantes</span>
+                                    <span class="espacador"></span>
+                                    <span class="material-symbols-rounded texto-vermelho">groups</span>
+                                </div>
+
+                                <div class="indicador-valor">128</div>
+
+                                <span class="indicador-descricao">
+                                    Participantes cadastrados no período.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="linha">
+
+                            <button type="button" class="botao botao-primario" id="executar-animacao">
+                                <span class="material-symbols-rounded">play_arrow</span>
+                                Executar animação
+                            </button>
+
+                            <button type="button" class="botao botao-secundario" id="restaurar-animacao">
+                                <span class="material-symbols-rounded">restart_alt</span>
+                                Restaurar
+                            </button>
+
+                        </div>
+
+                        <small id="estado-animacao" aria-live="polite">
+                            Selecione uma animação para começar.
+                        </small>
+
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Duração e intensidade</h2>
+
+                <p>
+                    Recomenda-se que as animações funcionais possuam
+                    duração reduzida, suficiente para comunicar a
+                    mudança sem atrasar a execução das atividades.
+                </p>
+
+                <div class="coluna">
+
+                    <div class="caixa coluna">
+                        <div class="linha">
+                            <h3>100 ms</h3>
+                            <span class="espacador"></span>
+                            <small>Resposta rápida</small>
+                        </div>
+
+                        <div class="progresso">
+                            <div class="progresso-preenchimento" style="width:10%"></div>
+                        </div>
+                    </div>
+
+                    <div class="caixa coluna">
+                        <div class="linha">
+                            <h3>250 ms</h3>
+                            <span class="espacador"></span>
+                            <small>Transição discreta</small>
+                        </div>
+
+                        <div class="progresso">
+                            <div class="progresso-preenchimento" style="width:25%"></div>
+                        </div>
+                    </div>
+
+                    <div class="caixa coluna">
+                        <div class="linha">
+                            <h3>400 ms</h3>
+                            <span class="espacador"></span>
+                            <small>Movimentação mais perceptível</small>
+                        </div>
+
+                        <div class="progresso">
+                            <div class="progresso-preenchimento" style="width:40%"></div>
+                        </div>
+                    </div>
+
+                    <div class="caixa coluna">
+                        <div class="linha">
+                            <h3>1000 ms</h3>
+                            <span class="espacador"></span>
+                            <small>Movimentação prolongada</small>
+                        </div>
+
+                        <div class="progresso">
+                            <div class="progresso-preenchimento" style="width:100%"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p>
+                    O intervalo de 100 a 400 milissegundos pode ser
+                    utilizado como referência inicial para transições
+                    comuns. A duração deverá considerar a natureza
+                    da interação e não constitui uma regra fixa.
+                </p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Movimentação funcional e decoração</h2>
+
+                <p>
+                    Existe uma diferença entre utilizar uma animação
+                    para comunicar uma mudança e utilizar uma animação
+                    apenas para chamar a atenção do usuário.
+                </p>
+
+                <div class="comparacao">
+
+                    <div class="comparacao-item correto">
+
+                        <div class="comparacao-exemplo coluna">
+
+                            <span class="material-symbols-rounded texto-vermelho" style="font-size:32px">check_circle</span>
+
+                            <h3>Movimentação funcional</h3>
+
+                            <p>
+                                Surgimento discreto de uma janela,
+                                expansão de uma lista ou transição
+                                entre estados de seleção.
+                            </p>
+
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">check_circle</span>
+                            Adequado
+                        </div>
+
+                    </div>
+
+                    <div class="comparacao-item incorreto">
+
+                        <div class="comparacao-exemplo coluna">
+
+                            <span class="material-symbols-rounded texto-vermelho" style="font-size:32px">auto_awesome</span>
+
+                            <h3>Movimentação decorativa</h3>
+
+                            <p>
+                                Elementos pulsando continuamente,
+                                brilhos, oscilações e movimentos
+                                sem finalidade informativa.
+                            </p>
+
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">cancel</span>
+                            Inadequado
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Orientações de utilização</h2>
+
+                <ul>
+                    <li>Utilizar animações somente quando contribuírem para a interação.</li>
+                    <li>Priorizar movimentações discretas e de curta duração.</li>
+                    <li>Evitar movimentos repetitivos sem finalidade funcional.</li>
+                    <li>Não adicionar sombras, brilhos ou efeitos decorativos.</li>
+                    <li>Não prejudicar a leitura ou a execução de uma atividade.</li>
+                    <li>Respeitar as preferências de movimento reduzido do dispositivo.</li>
+                    <li>Garantir que as funcionalidades continuem disponíveis sem animações.</li>
+                </ul>
+
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">lightbulb</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>A simplicidade permanece como prioridade</h3>
+                        <p>
+                            Uma interface não precisa possuir animações
+                            para ser considerada adequada. A movimentação
+                            deverá ser utilizada como recurso complementar,
+                            nunca como requisito estético.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Conclusão do Módulo 01</h2>
+
+                <p>
+                    A identidade visual do SISTID será estabelecida
+                    pela aplicação consistente de seus elementos
+                    fundamentais: logotipo, cores, tipografia e símbolos.
+                </p>
+
+                <p>
+                    Com esses recursos definidos, podemos avançar
+                    para a organização estrutural da interface,
+                    estabelecendo a relação entre menu lateral,
+                    cabeçalho e área de conteúdo.
+                </p>
+            </section>
+
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+    <script>
+        const indicador = document.getElementById("indicador-animado");
+        const tipo = document.getElementById("tipo-animacao");
+        const duracao = document.getElementById("duracao-animacao");
+        const estado = document.getElementById("estado-animacao");
+        const executar = document.getElementById("executar-animacao");
+
+        let temporizador = null;
+
+        function restaurarIndicador() {
+            clearTimeout(temporizador);
+            indicador.className = "indicador-exemplo";
+            indicador.style.animationDuration = "";
+            indicador.style.transition = "";
+            indicador.style.backgroundColor = "";
+            indicador.style.opacity = "";
+            executar.disabled = false;
+            estado.textContent = "Componente restaurado.";
+        }
+
+        function executarAnimacao() {
+            restaurarIndicador();
+
+            executar.disabled = true;
+
+            const movimentoReduzido = window.matchMedia(
+                "(prefers-reduced-motion: reduce)"
+            ).matches;
+
+            const tempo = movimentoReduzido ? 0 : Number(duracao.value);
+
+            estado.textContent = "Executando animação...";
+
+            void indicador.offsetWidth;
+
+            if (tipo.value === "transition") {
+                indicador.style.transition = `background-color ${tempo}ms ease`;
+                indicador.style.backgroundColor = "var(--amarelo-claro)";
+            } else {
+                indicador.style.animationDuration = `${tempo}ms`;
+                indicador.classList.add(tipo.value);
+            }
+
+            temporizador = setTimeout(() => {
+                executar.disabled = false;
+                estado.textContent = "Animação concluída.";
+            }, tempo);
+        }
+
+        executar.addEventListener("click", executarAnimacao);
+
+        document.getElementById("restaurar-animacao")
+            .addEventListener("click", restaurarIndicador);
+
+        duracao.addEventListener("input", () => {
+            document.getElementById("valor-duracao")
+                .textContent = `${duracao.value} ms`;
+        });
+    </script>
+
+</body>
+</html>

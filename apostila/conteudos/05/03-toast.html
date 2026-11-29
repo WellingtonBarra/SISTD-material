@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>5.3. Notificações temporárias | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/componentes-visuais.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+    <script src="../../js/componentes-visuais.js" defer></script>
+</head>
+
+<body data-modulo="05" data-subtema="03-toast.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-05.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-05.html">Componentes visuais II</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Notificações temporárias</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 05 · Seção 5.3</span>
+            <h1>Notificações temporárias</h1>
+            <p>Comunicação imediata de resultados e acontecimentos por meio de mensagens Toast.</p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>O que é um Toast?</h2>
+
+                <p>Toast é uma mensagem temporária apresentada sobre a interface para comunicar uma informação imediata, geralmente relacionada ao resultado de uma interação do usuário.</p>
+
+                <p>Não constitui uma janela modal de preenchimento ou confirmação. Sua finalidade é informar, sem exigir que o usuário interrompa a atividade que está realizando.</p>
+
+                <p>No SISTID, essas mensagens deverão possuir aparência padronizada, independentemente de comunicarem sucesso, falha, ausência de permissão ou outra situação.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Estrutura visual</h2>
+
+                <div class="cv-laboratorio">
+                    <div class="cv-toast" style="max-width:100%">
+                        <div class="cv-toast-textos">
+                            <span class="cv-toast-titulo">Sem acesso</span>
+                            <span class="cv-toast-descricao">Seu perfil não possui permissão para realizar esta ação.</span>
+                        </div>
+
+                        <span class="material-symbols-rounded" style="font-size:20px">close</span>
+                    </div>
+
+                    <div class="cv-grade">
+                        <div class="cv-caixa">
+                            <h3 class="cv-subtitulo">Título</h3>
+                            <p class="cv-texto">Mensagem curta que identifica imediatamente a situação apresentada.</p>
+                        </div>
+
+                        <div class="cv-caixa">
+                            <h3 class="cv-subtitulo">Descrição</h3>
+                            <p class="cv-texto">Texto complementar que explica o acontecimento de forma objetiva.</p>
+                        </div>
+
+                        <div class="cv-caixa">
+                            <h3 class="cv-subtitulo">Encerramento</h3>
+                            <p class="cv-texto">Símbolo X alinhado ao título, permitindo dispensar a mensagem manualmente.</p>
+                        </div>
+
+                        <div class="cv-caixa">
+                            <h3 class="cv-subtitulo">Superfície</h3>
+                            <p class="cv-texto">Amarelo claro institucional, sem sombras ou efeitos decorativos.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Padronização do componente</h2>
+
+                <div class="tabela-container">
+                    <table class="tabela-didatica">
+                        <thead><tr><th>Propriedade</th><th>Referência</th></tr></thead>
+                        <tbody>
+                            <tr><td>Posição</td><td>Canto inferior direito</td></tr>
+                            <tr><td>Tempo de exibição</td><td>4 segundos</td></tr>
+                            <tr><td>Encerramento manual</td><td>Botão X</td></tr>
+                            <tr><td>Fundo</td><td>#FCE6B8</td></tr>
+                            <tr><td>Contorno</td><td>1 px · #E5CB94</td></tr>
+                            <tr><td>Arredondamento</td><td>7 px</td></tr>
+                            <tr><td>Largura sugerida</td><td>320–360 px</td></tr>
+                            <tr><td>Espaçamento interno</td><td>16 px</td></tr>
+                            <tr><td>Distância das extremidades</td><td>24 px desktop · 16 px mobile</td></tr>
+                            <tr><td>Título</td><td>16 px · Medium 500 · Preto</td></tr>
+                            <tr><td>Descrição</td><td>14 px · Regular 400 · #656565</td></tr>
+                            <tr><td>Símbolo de fechamento</td><td>close · 20 px</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>A duração e a posição constituem diretrizes do comportamento. As dimensões poderão ser adaptadas para telas menores, mantendo margens adequadas e a legibilidade da mensagem.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Laboratório de notificações temporárias</h2>
+
+                <p>Selecione uma situação para exibir sua mensagem. Observe que todas utilizam a mesma superfície amarela clara e desaparecem automaticamente após quatro segundos.</p>
+
+                <div class="cv-laboratorio">
+                    <div class="cv-toast-acoes">
+                        <button type="button" class="botao botao-secundario" data-cv-toast="sucesso">Sucesso</button>
+                        <button type="button" class="botao botao-secundario" data-cv-toast="erro">Falha</button>
+                        <button type="button" class="botao botao-secundario" data-cv-toast="acesso">Sem acesso</button>
+                        <button type="button" class="botao botao-secundario" data-cv-toast="incompleto">Incompleto</button>
+                        <button type="button" class="botao botao-secundario" data-cv-toast="inexistente">Não encontrado</button>
+                        <button type="button" class="botao botao-secundario" data-cv-toast="informacao">Informação</button>
+                    </div>
+
+                    <div class="cv-toast-palco">
+                        <div class="cv-coluna" style="gap:20px">
+                            <div class="cv-titulo-principal">Registros</div>
+
+                            <div class="cv-caixa">
+                                <h3 class="cv-subtitulo">Informações cadastradas</h3>
+                                <p class="cv-texto">Área fictícia utilizada para demonstrar o comportamento das mensagens temporárias.</p>
+                            </div>
+
+                            <div class="cv-caixa">
+                                <p class="cv-texto">O conteúdo permanece disponível durante a apresentação da mensagem.</p>
+                            </div>
+                        </div>
+
+                        <div class="cv-toast" id="cv-toast-demonstracao" hidden>
+                            <div class="cv-toast-textos">
+                                <span class="cv-toast-titulo" id="cv-toast-titulo"></span>
+                                <span class="cv-toast-descricao" id="cv-toast-descricao"></span>
+                            </div>
+
+                            <button type="button" id="cv-toast-fechar" class="cv-toast-fechar" aria-label="Fechar mensagem">
+                                <span class="material-symbols-rounded" aria-hidden="true">close</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <p id="cv-toast-anuncio" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
+
+                    <div class="cv-caixa">
+                        <h3 class="cv-subtitulo">Estado da demonstração</h3>
+                        <p class="cv-texto" id="cv-toast-estado">Selecione uma situação para exibir uma mensagem.</p>
+                    </div>
+
+                    <div class="linha">
+                        <button type="button" class="botao botao-secundario" id="cv-restaurar-toast">
+                            <span class="material-symbols-rounded">restart_alt</span>
+                            Restaurar
+                        </button>
+                    </div>
+                </div>
+
+                <small>O posicionamento está limitado à área da demonstração. No sistema, a mensagem deverá aparecer no canto inferior direito da região de visualização.</small>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>O que não deverá ser acrescentado</h2>
+
+                <div class="comparacao">
+                    <div class="comparacao-item correto">
+                        <div class="cv-toast" style="width:100%;max-width:100%">
+                            <div class="cv-toast-textos">
+                                <span class="cv-toast-titulo">Registro concluído</span>
+                                <span class="cv-toast-descricao">As informações foram salvas com sucesso.</span>
+                            </div>
+                            <span class="material-symbols-rounded">close</span>
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">check_circle</span>
+                            Adequado
+                        </div>
+                        <p>Mensagem objetiva, superfície padronizada e opção de encerramento.</p>
+                    </div>
+
+                    <div class="comparacao-item incorreto">
+                        <div style="padding:16px;background:#D9F5DE;border:2px solid #26884B;border-radius:20px;box-shadow:0 5px 14px #0003;color:#185E30">
+                            <div style="font-weight:700">SUCESSO!</div>
+                            <p style="color:#185E30">Seu registro foi concluído.</p>
+                            <div style="display:flex;gap:8px;margin-top:10px">
+                                <span style="background:#26884B;color:white;padding:7px 12px;border-radius:12px">Confirmar</span>
+                                <span style="padding:7px">Cancelar</span>
+                            </div>
+                        </div>
+
+                        <div class="comparacao-rotulo">
+                            <span class="material-symbols-rounded">cancel</span>
+                            Inadequado
+                        </div>
+                        <p>Cores externas, efeitos decorativos e ações adicionais que descaracterizam o componente.</p>
+                    </div>
+                </div>
+
+                <ul>
+                    <li>Não modificar a cor conforme o tipo de mensagem.</li>
+                    <li>Não utilizar sombras, degradês, brilhos ou desfoques.</li>
+                    <li>Não acrescentar botões de confirmação, envio ou cancelamento.</li>
+                    <li>Não bloquear o restante da interface.</li>
+                    <li>Não centralizar a mensagem na tela.</li>
+                    <li>Não utilizar o Toast como substituto de formulários ou confirmações.</li>
+                </ul>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Limites de utilização</h2>
+
+                <p>Mensagens que exigem uma decisão do usuário deverão utilizar componentes de confirmação apropriados. Informações essenciais para a conclusão de uma atividade deverão permanecer disponíveis no próprio contexto da ação.</p>
+
+                <p>Por exemplo, quando um formulário estiver incompleto, o Toast poderá comunicar a situação imediatamente. Entretanto, os campos inválidos também deverão permanecer identificados no formulário após o desaparecimento da mensagem.</p>
+
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">info</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>Informar, não interromper</h3>
+                        <p>A mensagem temporária complementa a comunicação da interface, mas não deverá constituir a única forma de apresentar uma informação essencial.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+</body>
+</html>

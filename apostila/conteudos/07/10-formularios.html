@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>7.10. Formulários completos | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/componentes-visuais.css">
+    <link rel="stylesheet" href="../../css/interacoes.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+    <script src="../../js/interacoes.js" defer></script>
+</head>
+
+<body data-modulo="07" data-subtema="10-formularios.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-07.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-07.html">Componentes visuais III</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Formulários completos</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 07 · Seção 7.10</span>
+            <h1>Formulários completos</h1>
+            <p>Aplicação integrada das diretrizes visuais e funcionais em atividades de cadastramento.</p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Integração das diretrizes</h2>
+                <p>Os formulários representam uma aplicação integrada dos princípios desenvolvidos ao longo deste manual. Sua construção reúne identidade cromática, hierarquia, proximidade, superfícies, campos, seletores, botões e mecanismos de retorno.</p>
+                <p>A organização deverá considerar a finalidade da atividade e as informações realmente necessárias, permitindo que o usuário compreenda, preencha, verifique e conclua a operação.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Organização de um formulário</h2>
+                <div class="iv-laboratorio">
+                    <h3 class="cv-titulo-principal">Cadastrar formação</h3>
+                    <div class="iv-caixa">
+                        <h4 class="iv-subtitulo">Identificação</h4>
+                        <div class="iv-campo"><span class="iv-rotulo">Nome da formação</span><div class="iv-entrada">Formação territorial</div></div>
+                        <div class="iv-campo"><span class="iv-rotulo">Modalidade</span><div class="iv-entrada">Presencial</div></div>
+                    </div>
+                    <div class="iv-caixa">
+                        <h4 class="iv-subtitulo">Organização</h4>
+                        <div class="iv-grade">
+                            <div class="iv-campo"><span class="iv-rotulo">Quantidade de vagas</span><div class="iv-entrada">30</div></div>
+                            <div class="iv-campo"><span class="iv-rotulo">Data de início</span><div class="iv-entrada">15/03/2027</div></div>
+                        </div>
+                    </div>
+                    <div class="iv-acoes">
+                        <span class="iv-botao iv-secundario">Cancelar</span>
+                        <span class="iv-botao iv-primario">Revisar informações</span>
+                    </div>
+                </div>
+                <small>Representação estática da organização geral de um formulário.</small>
+                <p>As caixas poderão separar grupos de informações ou conter todo o formulário quando a atividade for simples. A escolha deverá preservar a compreensão das relações entre os campos.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Laboratório de cadastro completo</h2>
+                <p>Preencha as informações de uma formação fictícia e avance para a revisão. Será possível retornar, corrigir os dados e confirmar a operação.</p>
+                <div class="iv-laboratorio">
+                    <div class="iv-caixa" id="iv-form-campos">
+                        <h3 class="iv-titulo">Cadastrar formação</h3>
+                        <p class="iv-texto">Os campos identificados com asterisco são obrigatórios.</p>
+                        <form class="iv-formulario" id="iv-form-completo" novalidate>
+                            <fieldset class="iv-grupo">
+                                <legend>Identificação da formação</legend>
+                                <div class="iv-campo">
+                                    <label for="iv-form-nome">Nome da formação *</label>
+                                    <input class="iv-entrada" id="iv-form-nome" name="Nome da formação" minlength="3" maxlength="100" required aria-describedby="iv-form-erro-nome">
+                                    <span class="iv-erro" id="iv-form-erro-nome" data-iv-erro="iv-form-nome"></span>
+                                </div>
+                                <div class="iv-campo">
+                                    <label for="iv-form-tipo">Modalidade *</label>
+                                    <select class="iv-entrada" id="iv-form-tipo" name="Modalidade" required aria-describedby="iv-form-erro-tipo">
+                                        <option value="">Selecione</option>
+                                        <option>Presencial</option>
+                                        <option>Remota</option>
+                                        <option>Híbrida</option>
+                                    </select>
+                                    <span class="iv-erro" id="iv-form-erro-tipo" data-iv-erro="iv-form-tipo"></span>
+                                </div>
+                                <div class="iv-campo">
+                                    <label for="iv-form-descricao">Descrição *</label>
+                                    <textarea class="iv-entrada" id="iv-form-descricao" name="Descrição" required maxlength="500" aria-describedby="iv-form-erro-descricao"></textarea>
+                                    <span class="iv-erro" id="iv-form-erro-descricao" data-iv-erro="iv-form-descricao"></span>
+                                </div>
+                            </fieldset>
+                            <div class="iv-divisor"></div>
+                            <fieldset class="iv-grupo">
+                                <legend>Organização da atividade</legend>
+                                <div class="iv-grade">
+                                    <div class="iv-campo">
+                                        <label for="iv-form-vagas">Quantidade de vagas *</label>
+                                        <input class="iv-entrada" id="iv-form-vagas" name="Vagas" type="number" min="1" max="500" required aria-describedby="iv-form-erro-vagas">
+                                        <span class="iv-erro" id="iv-form-erro-vagas" data-iv-erro="iv-form-vagas"></span>
+                                    </div>
+                                    <div class="iv-campo">
+                                        <label for="iv-form-data">Data de início *</label>
+                                        <input class="iv-entrada" id="iv-form-data" name="Data de início" type="date" required aria-describedby="iv-form-erro-data">
+                                        <span class="iv-erro" id="iv-form-erro-data" data-iv-erro="iv-form-data"></span>
+                                    </div>
+                                </div>
+                                <div class="iv-campo">
+                                    <label for="iv-form-hora">Horário *</label>
+                                    <input class="iv-entrada" id="iv-form-hora" name="Horário" type="time" required aria-describedby="iv-form-erro-hora">
+                                    <span class="iv-erro" id="iv-form-erro-hora" data-iv-erro="iv-form-hora"></span>
+                                </div>
+                                <div class="iv-campo">
+                                    <label for="iv-form-local">Local ou referência de acesso</label>
+                                    <input class="iv-entrada" id="iv-form-local" name="Local ou acesso" maxlength="120">
+                                </div>
+                            </fieldset>
+                            <div class="iv-divisor"></div>
+                            <fieldset class="iv-grupo">
+                                <legend>Informações complementares</legend>
+                                <div class="iv-campo">
+                                    <label for="iv-form-email">E-mail de contato *</label>
+                                    <input class="iv-entrada" id="iv-form-email" name="E-mail" type="email" required aria-describedby="iv-form-erro-email">
+                                    <span class="iv-erro" id="iv-form-erro-email" data-iv-erro="iv-form-email"></span>
+                                </div>
+                                <label class="iv-opcao">
+                                    <input type="checkbox" name="Disponibilização de materiais" value="Sim">
+                                    <span class="iv-opcao-texto"><strong>Disponibilizar materiais</strong><span class="iv-menor">Indicar que a formação contará com recursos complementares.</span></span>
+                                </label>
+                            </fieldset>
+                            <div class="iv-acoes">
+                                <button type="reset" class="iv-botao iv-secundario">Limpar formulário</button>
+                                <button type="submit" class="iv-botao iv-primario">Revisar informações</button>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="iv-caixa" id="iv-form-revisao" hidden>
+                        <h3 class="iv-titulo">Revise o cadastro</h3>
+                        <p class="iv-texto">Confira as informações antes de confirmar a operação.</p>
+                        <dl class="iv-resumo-dados" id="iv-form-resumo"></dl>
+                        <div class="iv-acoes">
+                            <button type="button" class="iv-botao iv-secundario" id="iv-form-editar">Voltar e editar</button>
+                            <button type="button" class="iv-botao iv-primario" id="iv-form-confirmar">Confirmar cadastro</button>
+                        </div>
+                    </div>
+                    <div class="iv-resposta" id="iv-form-resultado" role="status"></div>
+                </div>
+                <small>Este formulário demonstra a lógica de interação. Não representa os requisitos definitivos de cadastramento de formações e não envia informações ao servidor.</small>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Aplicação em diferentes funcionalidades</h2>
+                <div class="iv-grade">
+                    <div class="iv-caixa">
+                        <span class="material-symbols-rounded texto-vermelho">school</span>
+                        <h3 class="iv-subtitulo">Cadastro de turmas</h3>
+                        <p>Organização dos dados de identificação, quantidade de vagas e informações relacionadas à formação.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <span class="material-symbols-rounded texto-vermelho">upload_file</span>
+                        <h3 class="iv-subtitulo">Envio de materiais</h3>
+                        <p>Identificação do recurso, seleção de arquivos, definição de acesso e retorno da transferência.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <span class="material-symbols-rounded texto-vermelho">location_on</span>
+                        <h3 class="iv-subtitulo">Registros territoriais</h3>
+                        <p>Descrição da ocorrência, referências espaciais e anexos quando pertinentes.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <span class="material-symbols-rounded texto-vermelho">assignment</span>
+                        <h3 class="iv-subtitulo">Relatórios</h3>
+                        <p>Organização das informações, identificação do período e revisão antes da disponibilização.</p>
+                    </div>
+                </div>
+                <p>Os componentes poderão ser combinados conforme as necessidades de cada atividade. Não será obrigatório inserir todos os tipos de campos em cada formulário.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Verificação antes da conclusão</h2>
+                <div class="tabela-container">
+                    <table class="tabela-didatica">
+                        <thead><tr><th>Aspecto</th><th>Pergunta de verificação</th></tr></thead>
+                        <tbody>
+                            <tr><td>Finalidade</td><td>O usuário compreende o objetivo do preenchimento?</td></tr>
+                            <tr><td>Organização</td><td>Os campos relacionados permanecem agrupados?</td></tr>
+                            <tr><td>Identificação</td><td>Todos os campos possuem rótulos claros?</td></tr>
+                            <tr><td>Obrigatoriedade</td><td>É possível reconhecer quais informações são necessárias?</td></tr>
+                            <tr><td>Hierarquia</td><td>A ação principal diferencia-se das demais?</td></tr>
+                            <tr><td>Validação</td><td>As mensagens orientam a correção das informações?</td></tr>
+                            <tr><td>Retorno</td><td>O usuário consegue revisar ou retornar sem perda indevida?</td></tr>
+                            <tr><td>Resultado</td><td>A interface comunica o estado real da operação?</td></tr>
+                            <tr><td>Adaptação</td><td>Os controles permanecem acessíveis em diferentes telas?</td></tr>
+                            <tr><td>Segurança</td><td>As permissões e regras também são verificadas no servidor?</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Conclusão do Módulo 07</h2>
+                <p>Os componentes de interação deverão oferecer uma experiência consistente, compreensível e respeitosa com as decisões do usuário.</p>
+                <p>A identidade visual deverá acompanhar a lógica das funcionalidades, auxiliando a interpretação das informações e a execução das operações.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Considerações finais do manual</h2>
+                <p>Ao longo dos sete módulos, foram estabelecidos os fundamentos da identidade visual do SISTID, a organização das regiões permanentes da interface, a apresentação das informações e as diretrizes de interação com o usuário.</p>
+                <p>Este manual não pretende eliminar as diferenças funcionais entre os oito módulos do sistema. Seu objetivo é oferecer uma base compartilhada que permita integrar diferentes soluções em uma experiência visual reconhecível e coerente.</p>
+                <p>A criatividade dos desenvolvedores deverá ser exercida na construção de componentes, na organização das informações e na solução das necessidades específicas de cada funcionalidade, preservando as diretrizes estabelecidas.</p>
+                <p>Os exemplos e laboratórios apresentados constituem referências didáticas. A implementação definitiva deverá considerar os requisitos funcionais, as permissões, a segurança das informações e as particularidades das comunidades atendidas pelo sistema.</p>
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">lightbulb</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>Uma identidade compartilhada</h3>
+                        <p>Padronizar é construir uma linguagem comum para que diferentes soluções sejam reconhecidas como partes de um mesmo sistema.</p>
+                    </div>
+                </div>
+                <div class="iv-linha">
+                    <a class="iv-botao iv-secundario" href="../../modulos.html"><span class="material-symbols-rounded">menu_book</span> Retornar ao sumário</a>
+                    <a class="iv-botao iv-primario" href="../../index.html"><span class="material-symbols-rounded">home</span> Retornar à capa</a>
+                </div>
+            </section>
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+</body>
+</html>

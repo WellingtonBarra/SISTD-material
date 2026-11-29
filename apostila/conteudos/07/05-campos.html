@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>7.5. Campos de preenchimento | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/componentes-visuais.css">
+    <link rel="stylesheet" href="../../css/interacoes.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+    <script src="../../js/interacoes.js" defer></script>
+</head>
+
+<body data-modulo="07" data-subtema="05-campos.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-07.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-07.html">Componentes visuais III</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Campos de preenchimento</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 07 · Seção 7.5</span>
+            <h1>Campos de preenchimento</h1>
+            <p>Representação e comportamento dos controles destinados à entrada de informações.</p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Um campo para cada natureza de informação</h2>
+                <p>Os campos deverão ser escolhidos conforme o tipo de informação solicitada. A utilização de controles apropriados facilita o preenchimento, reduz incompatibilidades e permite que o navegador ofereça recursos adequados de entrada.</p>
+                <p>Um campo numérico não deverá ser utilizado para informações que, embora compostas por dígitos, constituam identificadores e não quantidades, como códigos e documentos.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Anatomia de um campo</h2>
+                <div class="iv-caixa">
+                    <div class="iv-campo">
+                        <span class="iv-rotulo">Nome da formação <span class="iv-obrigatorio">*</span></span>
+                        <div class="iv-entrada" style="color:#756D64">Ex.: Formação territorial</div>
+                        <span class="iv-menor">Informe o nome pelo qual a formação será identificada.</span>
+                    </div>
+                </div>
+                <div class="iv-grade">
+                    <div class="iv-caixa">
+                        <h3 class="iv-subtitulo">Rótulo</h3>
+                        <p>Identifica a informação solicitada e deverá permanecer visível durante o preenchimento.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <h3 class="iv-subtitulo">Área de entrada</h3>
+                        <p>Região na qual o usuário insere ou modifica a informação.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <h3 class="iv-subtitulo">Exemplo</h3>
+                        <p>Texto auxiliar opcional dentro do campo. Não deverá substituir o rótulo permanente.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <h3 class="iv-subtitulo">Orientação</h3>
+                        <p>Informação complementar sobre formato, limite ou finalidade, quando necessária.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Referências de apresentação</h2>
+                <div class="tabela-container">
+                    <table class="tabela-didatica">
+                        <thead><tr><th>Propriedade</th><th>Referência</th></tr></thead>
+                        <tbody>
+                            <tr><td>Rótulo</td><td>14 px · Medium 500</td></tr>
+                            <tr><td>Informação preenchida</td><td>14 px · Regular 400</td></tr>
+                            <tr><td>Altura mínima</td><td>44 px</td></tr>
+                            <tr><td>Arredondamento</td><td>7 px</td></tr>
+                            <tr><td>Superfície</td><td>#FDF8F2</td></tr>
+                            <tr><td>Contorno normal</td><td>1 px · #C7B8A7</td></tr>
+                            <tr><td>Foco</td><td>Contorno vermelho identificável</td></tr>
+                            <tr><td>Orientação complementar</td><td>12 px · Regular 400</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Laboratório de campos</h2>
+                <p>Experimente os diferentes controles. Observe como cada campo oferece recursos específicos para sua natureza de informação.</p>
+                <div class="iv-laboratorio">
+                    <form class="iv-caixa iv-formulario" id="iv-campos-form">
+                        <div class="iv-campo">
+                            <label for="iv-campo-nome">Nome da atividade *</label>
+                            <input class="iv-entrada" id="iv-campo-nome" name="Atividade" required maxlength="100" placeholder="Nome da atividade">
+                            <span class="iv-menor">Entrada textual de uma linha.</span>
+                        </div>
+                        <div class="iv-campo">
+                            <label for="iv-campo-email">E-mail de contato</label>
+                            <input class="iv-entrada" id="iv-campo-email" name="E-mail" type="email" placeholder="exemplo@dominio.com">
+                        </div>
+                        <div class="iv-campo">
+                            <label for="iv-campo-telefone">Telefone</label>
+                            <input class="iv-entrada" id="iv-campo-telefone" name="Telefone" type="tel" placeholder="(00) 00000-0000">
+                        </div>
+                        <div class="iv-campo">
+                            <label for="iv-campo-numero">Quantidade de participantes *</label>
+                            <input class="iv-entrada" id="iv-campo-numero" name="Participantes" type="number" min="1" max="500" required>
+                        </div>
+                        <div class="iv-grade">
+                            <div class="iv-campo">
+                                <label for="iv-campo-data">Data da atividade</label>
+                                <input class="iv-entrada" id="iv-campo-data" name="Data" type="date">
+                            </div>
+                            <div class="iv-campo">
+                                <label for="iv-campo-hora">Horário</label>
+                                <input class="iv-entrada" id="iv-campo-hora" name="Horário" type="time">
+                            </div>
+                        </div>
+                        <div class="iv-campo">
+                            <label for="iv-campo-descricao">Descrição</label>
+                            <textarea class="iv-entrada" id="iv-campo-descricao" name="Descrição" maxlength="200" placeholder="Descreva a atividade"></textarea>
+                            <div class="iv-contador" id="iv-campo-contador">0/200 caracteres</div>
+                        </div>
+                        <div class="iv-campo">
+                            <label for="iv-campo-codigo">Código atribuído pelo sistema</label>
+                            <input class="iv-entrada" id="iv-campo-codigo" value="FORM-001" readonly>
+                            <span class="iv-menor">Exemplo de campo somente para leitura.</span>
+                        </div>
+                        <div class="iv-acoes">
+                            <button type="reset" class="iv-botao iv-secundario">Limpar</button>
+                            <button type="submit" class="iv-botao iv-primario">Consultar preenchimento</button>
+                        </div>
+                    </form>
+                    <div class="iv-resposta" id="iv-campos-resultado" role="status"></div>
+                </div>
+                <small>Os seletores nativos de data e hora poderão apresentar diferenças visuais conforme o navegador e o sistema operacional.</small>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Estados de preenchimento</h2>
+                <div class="iv-grade">
+                    <div class="iv-caixa">
+                        <h3 class="iv-subtitulo">Disponível</h3>
+                        <label class="iv-campo">Nome<input class="iv-entrada" placeholder="Digite o nome"></label>
+                    </div>
+                    <div class="iv-caixa">
+                        <h3 class="iv-subtitulo">Somente leitura</h3>
+                        <label class="iv-campo">Código<input class="iv-entrada" value="REG-001" readonly></label>
+                    </div>
+                    <div class="iv-caixa">
+                        <h3 class="iv-subtitulo">Indisponível</h3>
+                        <label class="iv-campo">Turma<input class="iv-entrada" value="Selecione uma formação" disabled></label>
+                        <p class="iv-menor">A escolha da formação é necessária primeiro.</p>
+                    </div>
+                    <div class="iv-caixa">
+                        <h3 class="iv-subtitulo">Informação inválida</h3>
+                        <label class="iv-campo">E-mail<input class="iv-entrada" value="exemplo" aria-invalid="true" readonly></label>
+                        <span class="iv-erro">Informe um endereço de e-mail válido.</span>
+                    </div>
+                </div>
+                <p>Os estados deverão possuir significado funcional. Um campo bloqueado por permissão, por exemplo, não deverá ser confundido com um campo que apresenta erro de preenchimento.</p>
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">lightbulb</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>O rótulo permanece</h3>
+                        <p>O usuário deverá conseguir identificar a finalidade do campo antes, durante e depois de preencher a informação.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A0191E">
+    <title>4.5. Adaptação mobile | SISTID</title>
+
+    <link rel="icon" href="../../../assets/simbolobranco.png">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/navegacao.css">
+    <link rel="stylesheet" href="../../css/leitura.css">
+    <link rel="stylesheet" href="../../css/demonstracoes.css">
+    <link rel="stylesheet" href="../../css/menu-lateral.css">
+    <link rel="stylesheet" href="../../css/cabecalho.css">
+    <link rel="stylesheet" href="../../css/responsividade.css">
+
+    <script src="../../js/navegacao.js" defer></script>
+    <script src="../../js/cabecalho.js" defer></script>
+</head>
+
+<body data-modulo="04" data-subtema="05-mobile.html">
+
+    <header class="cabecalho-apostila">
+        <div class="cabecalho-interno">
+            <div class="cabecalho-identidade">
+                <img class="cabecalho-logo" src="../../../assets/logovermelha.png" alt="SISTID">
+                <span class="cabecalho-divisor"></span>
+                <span class="cabecalho-texto">Manual de Padronização Visual</span>
+            </div>
+
+            <a class="botao-voltar" href="../../modulos/modulo-04.html">
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-interna pagina-leitura">
+
+        <nav class="navegacao-localizacao" aria-label="Localização na apostila">
+            <a href="../../modulos.html">Módulos</a>
+            <span>·</span>
+            <a href="../../modulos/modulo-04.html">Cabeçalho</a>
+            <span>·</span>
+            <span class="atual" aria-current="page">Adaptação mobile</span>
+        </nav>
+
+        <section class="leitura-cabecalho">
+            <span class="identificador-modulo">Módulo 04 · Seção 4.5</span>
+            <h1>Adaptação mobile</h1>
+            <p>Compactação dos componentes e preservação dos controles em dispositivos móveis.</p>
+        </section>
+
+        <article class="leitura-conteudo">
+
+            <section class="bloco-leitura">
+                <h2>Adaptação ao espaço disponível</h2>
+
+                <p>A redução da largura da tela exige a reorganização de determinados componentes do cabeçalho. Essa adaptação deverá preservar a identidade visual e o acesso aos controles fundamentais.</p>
+
+                <p>Em dispositivos móveis, será acrescentado o símbolo de três traços na extremidade esquerda, responsável pela abertura do menu lateral.</p>
+
+                <p>O nome e a função poderão ser ocultados quando não houver espaço suficiente, mantendo o avatar e o acesso às opções do perfil.</p>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Comparação entre estruturas</h2>
+
+                <div class="coluna">
+                    <h3>Desktop</h3>
+
+                    <div class="cabecalho-laboratorio">
+                        <div id="referencia-desktop" data-cabecalho data-interativo="false"></div>
+                    </div>
+
+                    <p>Identificação textual completa, notificações, avatar, nome, função e opções.</p>
+
+                    <h3>Mobile</h3>
+
+                    <div class="cabecalho-laboratorio mobile">
+                        <div id="referencia-mobile" data-cabecalho data-interativo="false"></div>
+                    </div>
+
+                    <p>Inclusão do controle de abertura do menu, compactação dos espaçamentos e ocultação das informações textuais do perfil quando necessário.</p>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Laboratório desktop e mobile</h2>
+
+                <p>Alterne entre os modos de visualização, abra o menu lateral e selecione diferentes destinos. Experimente também os controles de notificações e as opções do perfil.</p>
+
+                <div class="demonstracao" data-laboratorio>
+
+                    <div class="demonstracao-controles">
+                        <button type="button" class="botao botao-primario" id="header-desktop" aria-pressed="true">
+                            <span class="material-symbols-rounded">desktop_windows</span>
+                            Desktop
+                        </button>
+
+                        <button type="button" class="botao botao-secundario" id="header-mobile" aria-pressed="false">
+                            <span class="material-symbols-rounded">smartphone</span>
+                            Mobile
+                        </button>
+                    </div>
+
+                    <div class="cabecalho-mobile-shell" id="laboratorio-cabecalho-mobile">
+
+                        <button type="button" class="cabecalho-mobile-fundo" id="fundo-sidebar" aria-label="Fechar menu"></button>
+
+                        <aside class="menu-modelo" id="sidebar-cabecalho" tabindex="0" aria-label="Menu lateral">
+
+                            <button type="button" class="menu-modelo-fechar" id="fechar-sidebar" aria-label="Fechar menu lateral">
+                                <span class="material-symbols-rounded">close</span>
+                            </button>
+
+                            <img class="menu-modelo-logo" src="../../../assets/logoregular.png" alt="SISTID">
+
+                            <div class="menu-modelo-perfil">
+                                <div class="menu-modelo-avatar">MS</div>
+                                <div class="menu-modelo-identificacao">
+                                    <span class="menu-modelo-nome">Maria Silva</span>
+                                    <span class="menu-modelo-funcao">Facilitadora</span>
+                                </div>
+                            </div>
+
+                            <div class="menu-modelo-nav">
+
+                                <button type="button" class="menu-modelo-atalho ativo" data-destino="Visão geral" aria-current="page">
+                                    <span class="material-symbols-rounded">dashboard</span>
+                                    Visão geral
+                                </button>
+
+                                <button type="button" class="menu-modelo-atalho" data-destino="Cursos">
+                                    <span class="material-symbols-rounded">school</span>
+                                    Cursos
+                                </button>
+
+                                <button type="button" class="menu-modelo-atalho" data-destino="Participantes">
+                                    <span class="material-symbols-rounded">groups</span>
+                                    Participantes
+                                </button>
+
+                                <button type="button" class="menu-modelo-atalho" data-destino="Materiais">
+                                    <span class="material-symbols-rounded">folder</span>
+                                    Materiais
+                                </button>
+
+                                <button type="button" class="menu-modelo-atalho" data-destino="Frequência">
+                                    <span class="material-symbols-rounded">checklist</span>
+                                    Frequência
+                                </button>
+                            </div>
+
+                            <div class="menu-modelo-inferior">
+                                <div class="menu-modelo-atalho">
+                                    <span class="material-symbols-rounded">logout</span>
+                                    Sair da conta
+                                </div>
+                                <div class="menu-modelo-rodape">Rodapé aqui</div>
+                            </div>
+                        </aside>
+
+                        <div class="cabecalho-mobile-principal" id="principal-cabecalho">
+
+                            <div id="cabecalho-mobile" data-cabecalho></div>
+
+                            <div class="cabecalho-mobile-conteudo" tabindex="0" aria-label="Área de conteúdo">
+                                <h3 id="titulo-mobile">Visão geral</h3>
+
+                                <div class="indicador-exemplo">
+                                    <span class="indicador-label">Registros disponíveis</span>
+                                    <div class="indicador-valor">128</div>
+                                </div>
+
+                                <div class="indicador-exemplo">
+                                    <span class="indicador-label">Atividades recentes</span>
+                                    <div class="indicador-valor">46</div>
+                                </div>
+
+                                <div class="caixa coluna">
+                                    <h4>Informações do módulo</h4>
+                                    <p>Registros fictícios utilizados para simular a navegação.</p>
+                                </div>
+
+                                <div class="caixa coluna">
+                                    <h4>Acompanhamento</h4>
+                                    <p>O cabeçalho permanece visível durante a movimentação do conteúdo.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="caixa coluna">
+                        <h3>Comportamento atual</h3>
+                        <p id="estado-mobile" aria-live="polite"></p>
+                        <p data-opcao-selecionada aria-live="polite"></p>
+                    </div>
+
+                    <small>A demonstração reproduz a organização funcional em dimensões reduzidas. O menu lateral aparece menor no modo desktop para caber no espaço da apostila.</small>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Elementos que deverão permanecer acessíveis</h2>
+
+                <div class="tabela-container">
+                    <table class="tabela-didatica">
+                        <thead><tr><th>Componente</th><th>Desktop</th><th>Mobile</th></tr></thead>
+                        <tbody>
+                            <tr><td>Altura</td><td>75 px</td><td>64 px</td></tr>
+                            <tr><td>Abertura do menu</td><td>Não necessária</td><td>Símbolo menu</td></tr>
+                            <tr><td>Indicador de localização</td><td>Visível</td><td>Visível e adaptado</td></tr>
+                            <tr><td>Notificações</td><td>Visível</td><td>Visível</td></tr>
+                            <tr><td>Avatar</td><td>40 px</td><td>32 px como referência</td></tr>
+                            <tr><td>Nome e função</td><td>Visíveis</td><td>Ocultáveis quando necessário</td></tr>
+                            <tr><td>Opções do perfil</td><td>Visíveis</td><td>Visíveis</td></tr>
+                            <tr><td>Fundo</td><td>#FDF8F2</td><td>#FDF8F2</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Orientações de adaptação</h2>
+
+                <ul>
+                    <li>Não alterar a identidade cromática do cabeçalho.</li>
+                    <li>Não permitir que os componentes se sobreponham.</li>
+                    <li>Preservar o acesso às notificações e às opções do perfil.</li>
+                    <li>Garantir que o botão de abertura do menu seja facilmente acionável.</li>
+                    <li>Priorizar a reorganização dos elementos em vez da redução excessiva da tipografia.</li>
+                    <li>Evitar a rolagem horizontal do cabeçalho.</li>
+                </ul>
+            </section>
+
+            <section class="bloco-leitura">
+                <h2>Conclusão do Módulo 04</h2>
+
+                <p>O cabeçalho e o menu lateral constituem as regiões permanentes de identificação e navegação do SISTID. Sua consistência permite que o usuário reconheça a organização do sistema ao acessar diferentes funcionalidades.</p>
+
+                <p>Com essas regiões estabelecidas, avançaremos para a organização visual das informações, abordando a hierarquia tipográfica, as caixas, as notificações temporárias e as possibilidades de composição.</p>
+
+                <div class="nota-didatica">
+                    <span class="material-symbols-rounded">lightbulb</span>
+                    <div class="nota-didatica-conteudo">
+                        <h3>Continuidade da experiência</h3>
+                        <p>A adaptação de uma interface não deverá representar a criação de uma nova identidade. Os componentes poderão reorganizar-se, mas deverão preservar suas finalidades e características fundamentais.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+
+        <nav id="navegacao-leitura" class="navegacao-leitura" aria-label="Navegação entre assuntos"></nav>
+
+    </main>
+
+</body>
+</html>

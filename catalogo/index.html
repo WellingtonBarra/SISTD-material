@@ -23,12 +23,12 @@
     <div>
       <span class="sobretitulo">Biblioteca de implementação</span>
       <h1>Indicadores</h1>
-      <p>Modelos visuais para explorar, experimentar e implementar indicadores com dados institucionais.</p>
+      <p>Biblioteca de visualizações individuais e composições analíticas com dados editáveis.</p>
     </div>
     <div class="numeros">
-      <div><strong>30</strong><span>modelos reais</span></div>
-      <div><strong>10</strong><span>famílias</span></div>
-      <div><strong>3</strong><span>tipos por família</span></div>
+      <div><strong id="total-modelos">—</strong><span>indicadores</span></div>
+      <div><strong id="total-familias">—</strong><span>famílias</span></div>
+      <div><strong>3</strong><span>modelos por família</span></div>
     </div>
   </section>
 
@@ -49,15 +49,15 @@
         <option value="elaborado">Elaborados</option>
       </select>
     </div>
-    <label class="favoritos"><input type="checkbox" id="favoritos"> Só favoritos</label>
+    <div class="campo"><label for="estrutura">Estrutura</label><select id="estrutura"><option value="">Todas</option><option value="individual">Individual</option><option value="composta">Composta</option></select></div><label class="favoritos"><input type="checkbox" id="favoritos"> Só favoritos</label>
   </section>
 
   <div class="resultado">
-    <p id="contagem" role="status"></p>
+    <div><p id="contagem" role="status"></p><p class="nota" id="contagem-tipos"></p></div>
     <button class="botao terciario" id="limpar">Limpar filtros</button>
   </div>
 
-  <section id="galeria" class="galeria" aria-label="Galeria de indicadores"></section>
+  <section id="galeria" class="galeria" aria-label="Galeria de indicadores"></section><div class="mais"><button class="botao secundario" id="mais">Mostrar mais indicadores</button></div>
 </main>
 
 <dialog id="laboratorio" aria-labelledby="lab-titulo">
@@ -74,7 +74,7 @@
     <section class="lab-painel">
       <h3>Prévia ao vivo</h3>
       <div id="preview" class="preview"></div>
-      <p id="lab-nota" class="nota"></p>
+      <div class="campo"><label>Paleta de superfície</label><div id="paleta" class="paleta-escolha"></div><p id="cor-atual" class="nota"></p></div><p id="lab-nota" class="nota"></p>
     </section>
 
     <section class="lab-painel">
@@ -84,10 +84,6 @@
       <div class="campo"><label for="unidade">Unidade (opcional)</label><input id="unidade" maxlength="15" placeholder="Ex.: pessoas, km²"></div>
 
       <div class="trio trio-lab">
-        <div class="campo">
-          <label>Paleta de superfície</label>
-          <div id="paleta" class="paleta-escolha"></div>
-        </div>
         <div class="campo">
           <label for="layout">Posição</label>
           <select id="layout">
@@ -107,10 +103,10 @@
       </div>
 
       <h3>Dados do laboratório</h3>
-      <p class="nota">Use até 12 linhas. O campo “referência” pode representar meta, valor anterior ou segunda série, conforme o tipo.</p>
+      <p class="nota">Cada tipo possui campos próprios. Campos numéricos vazios significam ausência de dados, não zero. Até 64 linhas.</p>
       <div class="dados-wrap">
         <table>
-          <thead><tr><th>Categoria / período</th><th>Valor</th><th>Referência</th><th><span class="sr">Remover</span></th></tr></thead>
+          <thead id="dados-cabecalho"></thead>
           <tbody id="dados"></tbody>
         </table>
       </div>

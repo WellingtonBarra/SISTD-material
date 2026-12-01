@@ -1,0 +1,376 @@
+# PADRONIZAÇÃO OBRIGATÓRIA — SELETOR DE PERFIS DO SISTID
+
+## 1. Objetivo
+
+O seletor de perfis é um componente institucional compartilhado e obrigatório para os protótipos do SISTID que possibilitam a alternância entre diferentes perfis de usuário.
+
+Sua aparência, estrutura, dimensões, tipografia, cores, espaçamentos e comportamento devem ser replicados fielmente em todos os módulos, utilizando como referência o seletor aprovado dos módulos de Formação e Comunicação.
+
+Não existe liberdade criativa para redesenhar esse componente. As únicas informações personalizáveis são os nomes dos usuários, suas iniciais, seus cargos e os perfis disponíveis, conforme os documentos de requisitos e casos de uso de cada módulo.
+
+## 2. Posicionamento e estrutura
+
+O seletor deve estar localizado no extremo direito do cabeçalho institucional, imediatamente após o botão de notificações.
+
+Sua estrutura deve conter, obrigatoriamente, da esquerda para a direita:
+
+- Avatar circular com as iniciais do usuário.
+- Bloco textual contendo nome e função do usuário.
+- Ícone de três pontos verticais (`more_vert`).
+
+Todos os elementos devem estar centralizados verticalmente.
+
+O seletor inteiro deve funcionar como uma única área clicável, e não apenas o ícone de três pontos.
+
+Não adicionar divisores verticais, caixas externas, indicadores de conexão, etiquetas de simulação ou elementos decorativos.
+
+## 3. Dimensões do botão principal
+
+Aplicar rigorosamente as seguintes propriedades:
+
+| Propriedade | Valor |
+|---|---|
+| Display | flex |
+| Alinhamento vertical | center |
+| Espaçamento entre elementos | 12px |
+| Padding interno | 6px |
+| Largura máxima | 245px |
+| Arredondamento | 7px |
+| Espessura do contorno | 1px |
+| Cor do contorno padrão | transparente |
+| Fundo padrão | transparente |
+| Alinhamento do texto | esquerda |
+| Flex-shrink | 0 |
+| Cursor | pointer |
+
+A largura deve se adaptar naturalmente ao conteúdo, respeitando o limite máximo estabelecido.
+
+Não definir um fundo vermelho, amarelo ou preto para o botão principal.
+
+## 4. Avatar do usuário
+
+O avatar deve ser circular, preenchido com o amarelo institucional e conter exclusivamente as iniciais do usuário.
+
+| Propriedade | Valor |
+|---|---|
+| Largura | 40px |
+| Altura | 40px |
+| Border-radius | 50% |
+| Cor de fundo | #FAAA28 |
+| Cor das iniciais | #1E1E1E |
+| Família tipográfica | Google Sans |
+| Tamanho da fonte | 14px |
+| Peso da fonte | 500 |
+| Alinhamento horizontal | centralizado |
+| Alinhamento vertical | centralizado |
+| Flex-shrink | 0 |
+
+Não utilizar sombras, degradês, contornos decorativos, efeitos tridimensionais ou transparências no avatar.
+
+As iniciais devem corresponder ao usuário atualmente selecionado.
+
+## 5. Identificação textual do usuário
+
+A identificação deve ser organizada em duas linhas, alinhadas à esquerda.
+
+**Primeira linha — Nome do usuário**
+
+- Fonte: Google Sans.
+- Tamanho: 14px.
+- Peso: 500 — Medium.
+- Cor: #1E1E1E.
+- Quebra de linha: desabilitada.
+- Text-overflow: ellipsis.
+- Overflow: hidden.
+
+**Segunda linha — Cargo ou função**
+
+- Fonte: Google Sans.
+- Tamanho: 12px.
+- Peso: 400 — Regular.
+- Cor: #656565.
+- Largura máxima: 155px.
+- Quebra de linha: desabilitada.
+- Text-overflow: ellipsis.
+- Overflow: hidden.
+
+As duas linhas devem formar um bloco compacto, sem margens ou espaçamentos verticais exagerados.
+
+Não apresentar o nome do módulo como substituto do cargo do usuário.
+
+## 6. Ícone de abertura
+
+Utilizar exclusivamente o ícone `more_vert` da biblioteca Material Symbols Rounded.
+
+| Propriedade | Valor |
+|---|---|
+| Tamanho | 24px |
+| Cor | #656565 |
+| Rotação | 0 graus |
+| Fundo | transparente |
+| Preenchimento | padrão da biblioteca |
+
+O ícone deve permanecer com a mesma aparência quando o seletor estiver aberto ou fechado.
+
+É proibido substituí-lo por uma seta, chevron, engrenagem, ícone de usuário ou qualquer outro símbolo.
+
+## 7. Estados do botão principal
+
+### Estado padrão
+
+- Fundo transparente.
+- Contorno transparente de 1px.
+- Nome na cor #1E1E1E.
+- Cargo e ícone na cor #656565.
+- Avatar amarelo #FAAA28.
+
+### Estado hover
+
+- Fundo: #FDF8F2.
+- Contorno: 1px sólido #DFD4C5.
+- Manter as demais cores e dimensões.
+
+### Estado aberto
+
+- Fundo: #FDF8F2.
+- Contorno: 1px sólido #DFD4C5.
+- Manter a aparência original do avatar, dos textos e do ícone.
+
+O estado aberto deve possuir uma aparência neutra e discreta.
+
+É expressamente proibido aplicar fundo vermelho, vermelho suave, amarelo ou preto ao botão principal quando o menu estiver aberto.
+
+A mudança de estado não deve provocar deslocamento, aumento ou redução de tamanho do componente.
+
+## 8. Caixa suspensa de seleção
+
+Ao clicar no seletor, deve ser aberta uma caixa suspensa imediatamente abaixo do botão principal.
+
+| Propriedade | Valor |
+|---|---|
+| Position | absolute |
+| Alinhamento à direita | 0px |
+| Distância abaixo do botão | 9px |
+| Largura padrão | 300px |
+| Largura responsiva | min(300px, calc(100vw - 24px)) |
+| Fundo | #FDF8F2 |
+| Contorno | 1px solid #DFD4C5 |
+| Border-radius | 7px |
+| Padding interno | 9px |
+| Z-index de referência | 50 |
+| Box-shadow | none |
+
+A caixa deve ser posicionada em relação ao próprio seletor, e não ao centro da página.
+
+Não utilizar sombras, efeitos de vidro, desfoque, degradês, setas decorativas ou animações exageradas.
+
+O menu não deve alterar a altura do cabeçalho nem deslocar o conteúdo da página.
+
+## 9. Título da caixa suspensa
+
+O título deve ser exclusivamente:
+
+**SELECIONAR PERFIL**
+
+| Propriedade | Valor |
+|---|---|
+| Fonte | Google Sans |
+| Tamanho | 10px |
+| Peso | 600 — SemiBold |
+| Cor | #656565 |
+| Letter-spacing | 0.5px |
+| Text-transform | uppercase |
+| Padding superior | 10px |
+| Padding lateral | 11px |
+| Padding inferior | 7px |
+
+Não utilizar títulos como “Simulação de perfis”, “Modo demonstrativo”, “Escolha sua experiência” ou outras variações.
+
+Não adicionar ícones ou divisores ao título.
+
+## 10. Opções de perfis
+
+As opções devem ser apresentadas em uma lista vertical simples, constituída exclusivamente pelos nomes dos perfis disponíveis.
+
+Cada opção deve ocupar toda a largura interna da caixa suspensa.
+
+| Propriedade | Valor |
+|---|---|
+| Display | block |
+| Largura | 100% |
+| Fundo padrão | transparente |
+| Contorno | none |
+| Border-radius | 7px |
+| Padding vertical | 11px |
+| Padding horizontal | 10px |
+| Fonte | Google Sans |
+| Tamanho | 12px |
+| Peso padrão | 400 |
+| Cor padrão | #1E1E1E |
+| Alinhamento | esquerda |
+
+É proibido adicionar às opções:
+
+- Avatares individuais.
+- Ícones de identificação.
+- Descrições de cargos.
+- Subtítulos.
+- Caixas independentes.
+- Botões de confirmação.
+- Checkboxes ou círculos de seleção visíveis.
+- Divisores entre os perfis.
+- Avisos sobre dados simulados.
+
+A seleção deve ocorrer imediatamente após clicar no nome do perfil.
+
+## 11. Estados das opções
+
+**Opção padrão:**
+
+- Fundo: transparente.
+- Texto: #1E1E1E.
+- Peso: 400.
+
+**Opção sob o cursor:**
+
+- Fundo: #FDF8F2.
+- Texto: #1E1E1E.
+- Peso: 400.
+- Sem movimentação ou mudança de tamanho.
+
+**Perfil atualmente selecionado:**
+
+- Fundo: #F1D5D6.
+- Texto: #A0191E.
+- Peso: 600.
+- Arredondamento: 7px.
+
+Somente a opção correspondente ao perfil ativo deve apresentar o destaque vermelho suave.
+
+O destaque da opção selecionada não deve ser confundido com o estado aberto do botão principal, que permanece neutro.
+
+## 12. Paleta cromática exclusiva
+
+| Aplicação | HEX |
+|---|---|
+| Amarelo do avatar | #FAAA28 |
+| Texto principal | #1E1E1E |
+| Texto secundário e ícone | #656565 |
+| Superfície da caixa suspensa | #FDF8F2 |
+| Contorno | #DFD4C5 |
+| Fundo do perfil selecionado | #F1D5D6 |
+| Texto do perfil selecionado | #A0191E |
+| Vermelho escuro institucional | #801419 |
+
+Não introduzir cores de outros módulos ou variações arbitrárias.
+
+## 13. Responsividade
+
+### Desktop — acima de 800px
+
+Exibir integralmente o avatar, o nome, o cargo e o ícone de três pontos.
+
+Preservar o avatar de 40 × 40px, o espaçamento de 12px e a largura máxima de 245px.
+
+### Mobile — até 800px
+
+Ocultar apenas o bloco textual contendo nome e cargo.
+
+Manter:
+
+- Avatar de 40 × 40px.
+- Ícone de três pontos verticais.
+- Espaçamento interno entre elementos de 4px.
+- Caixa suspensa alinhada à direita.
+- Todos os perfis disponíveis.
+
+A caixa suspensa deve continuar utilizável sem provocar rolagem horizontal.
+
+### Mobile compacto — até 420px
+
+- Avatar: 36 × 36px.
+- Padding do botão: 3px.
+- Espaçamento entre avatar e ícone: 4px.
+- Largura da caixa suspensa: limitada à largura disponível na tela, preservando as margens de segurança.
+
+Não criar uma versão alternativa do seletor para dispositivos móveis. Apenas adaptar as dimensões e ocultar a identificação textual conforme as regras anteriores.
+
+## 14. Comportamento funcional
+
+O seletor deve permitir:
+
+1. Abrir a caixa suspensa ao clicar no botão principal.
+2. Fechá-la ao clicar novamente no mesmo botão.
+3. Fechá-la ao clicar fora do componente.
+4. Fechá-la ao pressionar Escape.
+5. Identificar visualmente o perfil ativo.
+6. Alternar o perfil imediatamente após selecionar uma opção.
+7. Atualizar o avatar, o nome e o cargo apresentados no cabeçalho.
+8. Sincronizar a identificação do usuário no painel lateral.
+9. Atualizar os conteúdos, indicadores, permissões e ações de acordo com o perfil selecionado.
+10. Preservar a página atual quando o novo perfil possuir autorização para acessá-la.
+
+Caso o novo perfil não possua autorização para acessar a página atual, encaminhá-lo para uma página permitida, preferencialmente a Visão geral.
+
+Preservar o mecanismo de persistência de perfil existente no projeto.
+
+Em aplicações reais, a troca de perfil deve respeitar as autorizações concedidas ao usuário autenticado. O seletor não pode atribuir privilégios administrativos por conta própria.
+
+## 15. Acessibilidade
+
+O botão principal deve utilizar atributos acessíveis equivalentes a:
+
+- type="button"
+- aria-label="Alternar perfil"
+- aria-haspopup="true"
+- aria-expanded
+- aria-controls
+
+A caixa suspensa deve possuir role="menu".
+
+Cada opção deve possuir role="menuitemradio" e aria-checked correspondente ao perfil ativo.
+
+Garantir navegação por teclado, indicação visível de foco, seleção por Enter ou Espaço e fechamento por Escape, retornando o foco ao botão principal quando apropriado.
+
+O estado de foco não pode ser removido sem uma alternativa visual acessível.
+
+## 16. Regras de preservação
+
+A implementação deste componente não autoriza alterações em:
+
+- Menu lateral institucional.
+- Logotipo.
+- Estrutura geral do cabeçalho.
+- Identidade visual das páginas.
+- Indicadores.
+- Formulários.
+- Rotas.
+- Regras de negócio.
+- Permissões previamente estabelecidas.
+- Demais componentes funcionais.
+
+Remover apenas os estilos e estruturas antigas que entrem em conflito direto com o seletor institucional.
+
+Não sobrepor dois seletores, não duplicar elementos e não manter versões alternativas escondidas no código.
+
+Em caso de conflito com regras CSS existentes, corrigir a cascata de estilos para garantir que as propriedades deste componente sejam efetivamente aplicadas.
+
+## 17. Critérios obrigatórios de aprovação
+
+Antes de concluir a implementação, verificar:
+
+- Avatar amarelo nas dimensões estabelecidas.
+- Tipografia Google Sans nos tamanhos e pesos definidos.
+- Ícone `more_vert` de 24px.
+- Botão principal com fundo neutro quando aberto.
+- Caixa suspensa com largura padrão de 300px.
+- Arredondamentos de 7px.
+- Opções apresentadas exclusivamente em texto.
+- Destaque vermelho suave somente no perfil selecionado.
+- Ausência de sombras e elementos decorativos.
+- Funcionamento da troca de perfil.
+- Sincronização da identificação no menu lateral.
+- Comportamento responsivo.
+- Ausência de modificações indevidas nos demais componentes.
+
+**REGRA FUNDAMENTAL:** o seletor de perfis deve ser replicado, não reinterpretado. As informações podem variar conforme o módulo, mas sua identidade visual, estrutura, dimensões, estados e comportamento devem permanecer institucionalmente padronizados.
